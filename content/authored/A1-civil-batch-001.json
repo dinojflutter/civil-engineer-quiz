@@ -1,0 +1,2282 @@
+{
+ "source": "authoring/parta_civil_batch1.py",
+ "questions": [
+  {
+   "id": "A1-CIV-001",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Constitution (Parts 1–5)",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The Constitution of Nepal was promulgated on:",
+   "options": [
+    {
+     "id": "A1-CIV-001_O1",
+     "text": "1 Magh 2072 BS"
+    },
+    {
+     "id": "A1-CIV-001_O2",
+     "text": "3 Asoj 2072 BS"
+    },
+    {
+     "id": "A1-CIV-001_O3",
+     "text": "15 Jestha 2065 BS"
+    },
+    {
+     "id": "A1-CIV-001_O4",
+     "text": "7 Falgun 2007 BS"
+    }
+   ],
+   "answer": 1,
+   "explanation": "The Constitution of Nepal was promulgated by the second Constituent Assembly on 3 Asoj 2072 (20 September 2015).",
+   "source": "Authored from the Constitution of Nepal 2072, Civil Service Act 2049/Regulation 2050, Good Governance Act 2064, RTI Act 2064, FPFRA 2076, NPC plan documents, Census 2078",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV-002",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Constitution (Parts 1–5)",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Part 3 of the Constitution of Nepal deals with:",
+   "options": [
+    {
+     "id": "A1-CIV-002_O1",
+     "text": "Directive Principles, Policies and Obligations of the State"
+    },
+    {
+     "id": "A1-CIV-002_O2",
+     "text": "Citizenship"
+    },
+    {
+     "id": "A1-CIV-002_O3",
+     "text": "Fundamental Rights and Duties"
+    },
+    {
+     "id": "A1-CIV-002_O4",
+     "text": "Structure of State and Distribution of State Power"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Part 1 Preliminary, Part 2 Citizenship, Part 3 Fundamental Rights and Duties (Art. 16–48), Part 4 Directive Principles, Policies and Obligations (Art. 49–55), Part 5 Structure of State and Distribution of State Power (Art. 56–60).",
+   "source": "Authored from the Constitution of Nepal 2072, Civil Service Act 2049/Regulation 2050, Good Governance Act 2064, RTI Act 2064, FPFRA 2076, NPC plan documents, Census 2078",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV-003",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Constitution (Parts 1–5)",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Which Part of the Constitution of Nepal deals with the structure of the State and distribution of State power?",
+   "options": [
+    {
+     "id": "A1-CIV-003_O1",
+     "text": "Part 6"
+    },
+    {
+     "id": "A1-CIV-003_O2",
+     "text": "Part 4"
+    },
+    {
+     "id": "A1-CIV-003_O3",
+     "text": "Part 3"
+    },
+    {
+     "id": "A1-CIV-003_O4",
+     "text": "Part 5"
+    }
+   ],
+   "answer": 3,
+   "explanation": "Part 5 (Articles 56–60) sets up the federation, provinces and local levels and the distribution of state power and revenue.",
+   "source": "Authored from the Constitution of Nepal 2072, Civil Service Act 2049/Regulation 2050, Good Governance Act 2064, RTI Act 2064, FPFRA 2076, NPC plan documents, Census 2078",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV-004",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Constitution (Parts 1–5)",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "How many fundamental rights are listed in the Constitution of Nepal (Articles 16 to 46)?",
+   "options": [
+    {
+     "id": "A1-CIV-004_O1",
+     "text": "28"
+    },
+    {
+     "id": "A1-CIV-004_O2",
+     "text": "31"
+    },
+    {
+     "id": "A1-CIV-004_O3",
+     "text": "26"
+    },
+    {
+     "id": "A1-CIV-004_O4",
+     "text": "35"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Articles 16–46 list 31 fundamental rights. Article 47 deals with their implementation and Article 48 with duties of citizens.",
+   "source": "Authored from the Constitution of Nepal 2072, Civil Service Act 2049/Regulation 2050, Good Governance Act 2064, RTI Act 2064, FPFRA 2076, NPC plan documents, Census 2078",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV-005",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Constitution (Parts 1–5)",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The right to a clean environment is guaranteed by which Article of the Constitution of Nepal?",
+   "options": [
+    {
+     "id": "A1-CIV-005_O1",
+     "text": "Article 51"
+    },
+    {
+     "id": "A1-CIV-005_O2",
+     "text": "Article 30"
+    },
+    {
+     "id": "A1-CIV-005_O3",
+     "text": "Article 35"
+    },
+    {
+     "id": "A1-CIV-005_O4",
+     "text": "Article 27"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Art. 30: right to clean environment. Art. 27: right to information. Art. 35: right to health. Art. 51: policies of the State.",
+   "source": "Authored from the Constitution of Nepal 2072, Civil Service Act 2049/Regulation 2050, Good Governance Act 2064, RTI Act 2064, FPFRA 2076, NPC plan documents, Census 2078",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV-006",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Constitution (Parts 1–5)",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The right to information is a fundamental right under:",
+   "options": [
+    {
+     "id": "A1-CIV-006_O1",
+     "text": "Article 27"
+    },
+    {
+     "id": "A1-CIV-006_O2",
+     "text": "Article 17"
+    },
+    {
+     "id": "A1-CIV-006_O3",
+     "text": "Article 30"
+    },
+    {
+     "id": "A1-CIV-006_O4",
+     "text": "Article 19"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Art. 27: every citizen has the right to demand and receive information on matters of public interest. Art. 19 is the right to communication.",
+   "source": "Authored from the Constitution of Nepal 2072, Civil Service Act 2049/Regulation 2050, Good Governance Act 2064, RTI Act 2064, FPFRA 2076, NPC plan documents, Census 2078",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV-007",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Constitution (Parts 1–5)",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "According to Article 7 of the Constitution, the official language of Nepal is:",
+   "options": [
+    {
+     "id": "A1-CIV-007_O1",
+     "text": "all mother tongues spoken in Nepal"
+    },
+    {
+     "id": "A1-CIV-007_O2",
+     "text": "Nepali and Maithili"
+    },
+    {
+     "id": "A1-CIV-007_O3",
+     "text": "Nepali and English"
+    },
+    {
+     "id": "A1-CIV-007_O4",
+     "text": "Nepali language in Devanagari script"
+    }
+   ],
+   "answer": 3,
+   "explanation": "Art. 7(1): Nepali in Devanagari script is the official language. A province may adopt one or more additional languages spoken by a majority in it.",
+   "source": "Authored from the Constitution of Nepal 2072, Civil Service Act 2049/Regulation 2050, Good Governance Act 2064, RTI Act 2064, FPFRA 2076, NPC plan documents, Census 2078",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV-008",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Constitution (Parts 1–5)",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The duties of citizens are provided in:",
+   "options": [
+    {
+     "id": "A1-CIV-008_O1",
+     "text": "Article 50"
+    },
+    {
+     "id": "A1-CIV-008_O2",
+     "text": "Article 48"
+    },
+    {
+     "id": "A1-CIV-008_O3",
+     "text": "Article 47"
+    },
+    {
+     "id": "A1-CIV-008_O4",
+     "text": "Article 46"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Art. 48: duties of citizens, including safeguarding nationality and sovereignty, abiding by the Constitution and law, and protecting public property.",
+   "source": "Authored from the Constitution of Nepal 2072, Civil Service Act 2049/Regulation 2050, Good Governance Act 2064, RTI Act 2064, FPFRA 2076, NPC plan documents, Census 2078",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV-009",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Constitution (Parts 1–5)",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The national flower and the national bird of Nepal, as per Article 9, are respectively:",
+   "options": [
+    {
+     "id": "A1-CIV-009_O1",
+     "text": "lotus and Danfe"
+    },
+    {
+     "id": "A1-CIV-009_O2",
+     "text": "lotus and peacock"
+    },
+    {
+     "id": "A1-CIV-009_O3",
+     "text": "rhododendron and Danfe (Impeyan pheasant)"
+    },
+    {
+     "id": "A1-CIV-009_O4",
+     "text": "rhododendron and peacock"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Art. 9: national flower rhododendron (lali gurans), national colour crimson, national animal cow, national bird Danfe.",
+   "source": "Authored from the Constitution of Nepal 2072, Civil Service Act 2049/Regulation 2050, Good Governance Act 2064, RTI Act 2064, FPFRA 2076, NPC plan documents, Census 2078",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV-010",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Constitution (Parts 1–5)",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Article 56 of the Constitution provides that the main structure of the Federal Democratic Republic of Nepal shall be of:",
+   "options": [
+    {
+     "id": "A1-CIV-010_O1",
+     "text": "two levels: Federation and Province"
+    },
+    {
+     "id": "A1-CIV-010_O2",
+     "text": "three levels: Federation, Province and Local level"
+    },
+    {
+     "id": "A1-CIV-010_O3",
+     "text": "four levels including districts"
+    },
+    {
+     "id": "A1-CIV-010_O4",
+     "text": "Federation and local level only"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Art. 56(1): three levels. The local level comprises villages, municipalities and the district assembly.",
+   "source": "Authored from the Constitution of Nepal 2072, Civil Service Act 2049/Regulation 2050, Good Governance Act 2064, RTI Act 2064, FPFRA 2076, NPC plan documents, Census 2078",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV-011",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Schedules",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Schedule 5 of the Constitution of Nepal lists:",
+   "options": [
+    {
+     "id": "A1-CIV-011_O1",
+     "text": "the powers of the local level"
+    },
+    {
+     "id": "A1-CIV-011_O2",
+     "text": "the powers of the Provinces"
+    },
+    {
+     "id": "A1-CIV-011_O3",
+     "text": "the concurrent powers of the Federation and Provinces"
+    },
+    {
+     "id": "A1-CIV-011_O4",
+     "text": "the powers of the Federation"
+    }
+   ],
+   "answer": 3,
+   "explanation": "Schedule 5 federal, 6 provincial, 7 concurrent federal–provincial, 8 local, 9 concurrent of all three levels.",
+   "source": "Authored from the Constitution of Nepal 2072, Civil Service Act 2049/Regulation 2050, Good Governance Act 2064, RTI Act 2064, FPFRA 2076, NPC plan documents, Census 2078",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV-012",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Schedules",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The concurrent powers of the Federation, Province and Local level are listed in:",
+   "options": [
+    {
+     "id": "A1-CIV-012_O1",
+     "text": "Schedule 8"
+    },
+    {
+     "id": "A1-CIV-012_O2",
+     "text": "Schedule 7"
+    },
+    {
+     "id": "A1-CIV-012_O3",
+     "text": "Schedule 9"
+    },
+    {
+     "id": "A1-CIV-012_O4",
+     "text": "Schedule 6"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Schedule 9 lists powers shared by all three levels. Schedule 7 is federal–provincial concurrent.",
+   "source": "Authored from the Constitution of Nepal 2072, Civil Service Act 2049/Regulation 2050, Good Governance Act 2064, RTI Act 2064, FPFRA 2076, NPC plan documents, Census 2078",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV-013",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Schedules",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Schedule 8 of the Constitution of Nepal lists:",
+   "options": [
+    {
+     "id": "A1-CIV-013_O1",
+     "text": "the national anthem"
+    },
+    {
+     "id": "A1-CIV-013_O2",
+     "text": "the provinces and their districts"
+    },
+    {
+     "id": "A1-CIV-013_O3",
+     "text": "the powers of the Federation"
+    },
+    {
+     "id": "A1-CIV-013_O4",
+     "text": "the powers of the local level"
+    }
+   ],
+   "answer": 3,
+   "explanation": "Schedule 8: local level powers (e.g. local roads, basic and secondary education, water supply, local taxes).",
+   "source": "Authored from the Constitution of Nepal 2072, Civil Service Act 2049/Regulation 2050, Good Governance Act 2064, RTI Act 2064, FPFRA 2076, NPC plan documents, Census 2078",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV-014",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Schedules",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The list of provinces and the districts within them is given in:",
+   "options": [
+    {
+     "id": "A1-CIV-014_O1",
+     "text": "Schedule 4"
+    },
+    {
+     "id": "A1-CIV-014_O2",
+     "text": "Schedule 6"
+    },
+    {
+     "id": "A1-CIV-014_O3",
+     "text": "Schedule 3"
+    },
+    {
+     "id": "A1-CIV-014_O4",
+     "text": "Schedule 1"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Schedule 1 national flag, 2 national anthem, 3 coat of arms, 4 provinces and districts.",
+   "source": "Authored from the Constitution of Nepal 2072, Civil Service Act 2049/Regulation 2050, Good Governance Act 2064, RTI Act 2064, FPFRA 2076, NPC plan documents, Census 2078",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV-015",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Schedules",
+   "level": 2,
+   "format": "match",
+   "difficulty": "hard",
+   "question": "Match the Schedule of the Constitution with its content: (P) Schedule 1 (Q) Schedule 2 (R) Schedule 3. 1. Coat of arms 2. National flag 3. National anthem",
+   "options": [
+    {
+     "id": "A1-CIV-015_O1",
+     "text": "P-2, Q-1, R-3"
+    },
+    {
+     "id": "A1-CIV-015_O2",
+     "text": "P-1, Q-2, R-3"
+    },
+    {
+     "id": "A1-CIV-015_O3",
+     "text": "P-3, Q-1, R-2"
+    },
+    {
+     "id": "A1-CIV-015_O4",
+     "text": "P-2, Q-3, R-1"
+    }
+   ],
+   "answer": 3,
+   "explanation": "Schedule 1: national flag (with method of drawing); Schedule 2: national anthem; Schedule 3: coat of arms.",
+   "source": "Authored from the Constitution of Nepal 2072, Civil Service Act 2049/Regulation 2050, Good Governance Act 2064, RTI Act 2064, FPFRA 2076, NPC plan documents, Census 2078",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV-016",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Constitution (Parts 1–5)",
+   "level": 2,
+   "format": "statements",
+   "difficulty": "hard",
+   "question": "Consider the following statements:\nI. Nepal is declared a secular state in Article 4 of the Constitution.\nII. The Directive Principles of the State in Part 4 are enforceable in any court.\nWhich of the statements given above is/are correct?",
+   "options": [
+    {
+     "id": "A1-CIV-016_O1",
+     "text": "Both I and II"
+    },
+    {
+     "id": "A1-CIV-016_O2",
+     "text": "I only"
+    },
+    {
+     "id": "A1-CIV-016_O3",
+     "text": "Neither I nor II"
+    },
+    {
+     "id": "A1-CIV-016_O4",
+     "text": "II only"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Art. 4 describes Nepal as an independent, indivisible, sovereign, secular, inclusive, democratic, socialism-oriented federal democratic republican state. Art. 55: matters in Part 4 shall not be questioned in any court.",
+   "source": "Authored from the Constitution of Nepal 2072, Civil Service Act 2049/Regulation 2050, Good Governance Act 2064, RTI Act 2064, FPFRA 2076, NPC plan documents, Census 2078",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV-017",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Federal governance",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The number of local levels in Nepal is:",
+   "options": [
+    {
+     "id": "A1-CIV-017_O1",
+     "text": "744"
+    },
+    {
+     "id": "A1-CIV-017_O2",
+     "text": "761"
+    },
+    {
+     "id": "A1-CIV-017_O3",
+     "text": "753"
+    },
+    {
+     "id": "A1-CIV-017_O4",
+     "text": "77"
+    }
+   ],
+   "answer": 2,
+   "explanation": "753 local levels: 6 metropolitan cities, 11 sub-metropolitan cities, 276 municipalities and 460 rural municipalities. There are 77 districts.",
+   "source": "Authored from the Constitution of Nepal 2072, Civil Service Act 2049/Regulation 2050, Good Governance Act 2064, RTI Act 2064, FPFRA 2076, NPC plan documents, Census 2078",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV-018",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Federal governance",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The number of rural municipalities (gaunpalika) in Nepal is:",
+   "options": [
+    {
+     "id": "A1-CIV-018_O1",
+     "text": "481"
+    },
+    {
+     "id": "A1-CIV-018_O2",
+     "text": "276"
+    },
+    {
+     "id": "A1-CIV-018_O3",
+     "text": "460"
+    },
+    {
+     "id": "A1-CIV-018_O4",
+     "text": "293"
+    }
+   ],
+   "answer": 2,
+   "explanation": "753 local levels = 6 metropolitan + 11 sub-metropolitan + 276 municipalities + 460 rural municipalities.",
+   "source": "Authored from the Constitution of Nepal 2072, Civil Service Act 2049/Regulation 2050, Good Governance Act 2064, RTI Act 2064, FPFRA 2076, NPC plan documents, Census 2078",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV-019",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Federal governance",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The House of Representatives of Nepal has 275 members, of whom ___ are elected by the first-past-the-post system.",
+   "options": [
+    {
+     "id": "A1-CIV-019_O1",
+     "text": "140"
+    },
+    {
+     "id": "A1-CIV-019_O2",
+     "text": "165"
+    },
+    {
+     "id": "A1-CIV-019_O3",
+     "text": "110"
+    },
+    {
+     "id": "A1-CIV-019_O4",
+     "text": "175"
+    }
+   ],
+   "answer": 1,
+   "explanation": "165 FPTP + 110 proportional representation = 275.",
+   "source": "Authored from the Constitution of Nepal 2072, Civil Service Act 2049/Regulation 2050, Good Governance Act 2064, RTI Act 2064, FPFRA 2076, NPC plan documents, Census 2078",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV-020",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Federal governance",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The National Assembly of Nepal consists of:",
+   "options": [
+    {
+     "id": "A1-CIV-020_O1",
+     "text": "60 members, all elected"
+    },
+    {
+     "id": "A1-CIV-020_O2",
+     "text": "56 members elected by provincial assemblies only"
+    },
+    {
+     "id": "A1-CIV-020_O3",
+     "text": "59 members, all nominated"
+    },
+    {
+     "id": "A1-CIV-020_O4",
+     "text": "59 members: 56 elected and 3 nominated by the President"
+    }
+   ],
+   "answer": 3,
+   "explanation": "Each of the 7 provinces elects 8 (incl. 3 women, 1 Dalit, 1 person with disability or minority) = 56; 3 are nominated by the President on the Government's recommendation.",
+   "source": "Authored from the Constitution of Nepal 2072, Civil Service Act 2049/Regulation 2050, Good Governance Act 2064, RTI Act 2064, FPFRA 2076, NPC plan documents, Census 2078",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV-021",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Federal governance",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The chief executive of a District Coordination Committee is the:",
+   "options": [
+    {
+     "id": "A1-CIV-021_O1",
+     "text": "Chief District Officer"
+    },
+    {
+     "id": "A1-CIV-021_O2",
+     "text": "Provincial Chief Minister"
+    },
+    {
+     "id": "A1-CIV-021_O3",
+     "text": "Mayor of the largest municipality"
+    },
+    {
+     "id": "A1-CIV-021_O4",
+     "text": "Chief of the District Coordination Committee elected by the District Assembly"
+    }
+   ],
+   "answer": 3,
+   "explanation": "The District Assembly elects the DCC chief. The CDO is a federal civil servant responsible mainly for law and order.",
+   "source": "Authored from the Constitution of Nepal 2072, Civil Service Act 2049/Regulation 2050, Good Governance Act 2064, RTI Act 2064, FPFRA 2076, NPC plan documents, Census 2078",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV-022",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Civil Service Act",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The Civil Service Act and Civil Service Regulation currently governing Nepal's federal civil service are respectively of the years:",
+   "options": [
+    {
+     "id": "A1-CIV-022_O1",
+     "text": "2063 BS and 2064 BS"
+    },
+    {
+     "id": "A1-CIV-022_O2",
+     "text": "2055 BS and 2056 BS"
+    },
+    {
+     "id": "A1-CIV-022_O3",
+     "text": "2074 BS and 2075 BS"
+    },
+    {
+     "id": "A1-CIV-022_O4",
+     "text": "2049 BS and 2050 BS"
+    }
+   ],
+   "answer": 3,
+   "explanation": "Civil Service Act 2049 (1993) and Civil Service Regulation 2050 (1993), as amended.",
+   "source": "Authored from the Constitution of Nepal 2072, Civil Service Act 2049/Regulation 2050, Good Governance Act 2064, RTI Act 2064, FPFRA 2076, NPC plan documents, Census 2078",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV-023",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Civil Service Act",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The compulsory retirement age of a civil servant in Nepal under the Civil Service Act is:",
+   "options": [
+    {
+     "id": "A1-CIV-023_O1",
+     "text": "60 years"
+    },
+    {
+     "id": "A1-CIV-023_O2",
+     "text": "58 years"
+    },
+    {
+     "id": "A1-CIV-023_O3",
+     "text": "55 years"
+    },
+    {
+     "id": "A1-CIV-023_O4",
+     "text": "63 years"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Civil servants retire at 58. (Judges and some constitutional positions have different ages.)",
+   "source": "Authored from the Constitution of Nepal 2072, Civil Service Act 2049/Regulation 2050, Good Governance Act 2064, RTI Act 2064, FPFRA 2076, NPC plan documents, Census 2078",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV-024",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Civil Service Act",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Under the Civil Service Act, a civil servant becomes eligible for pension after a minimum service of:",
+   "options": [
+    {
+     "id": "A1-CIV-024_O1",
+     "text": "15 years"
+    },
+    {
+     "id": "A1-CIV-024_O2",
+     "text": "20 years"
+    },
+    {
+     "id": "A1-CIV-024_O3",
+     "text": "25 years"
+    },
+    {
+     "id": "A1-CIV-024_O4",
+     "text": "10 years"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Pension is available after 20 years of service; a gratuity applies to service of 5 years or more but less than 20 years.",
+   "source": "Authored from the Constitution of Nepal 2072, Civil Service Act 2049/Regulation 2050, Good Governance Act 2064, RTI Act 2064, FPFRA 2076, NPC plan documents, Census 2078",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV-025",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Civil Service Act",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The difference between 'removal' and 'dismissal' from service as departmental punishments is that:",
+   "options": [
+    {
+     "id": "A1-CIV-025_O1",
+     "text": "dismissal disqualifies the person from future government service, while removal does not"
+    },
+    {
+     "id": "A1-CIV-025_O2",
+     "text": "neither affects future eligibility"
+    },
+    {
+     "id": "A1-CIV-025_O3",
+     "text": "removal disqualifies the person from future government service, while dismissal does not"
+    },
+    {
+     "id": "A1-CIV-025_O4",
+     "text": "both disqualify the person from future government service"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Both are special punishments. Removal from service: not disqualified for future appointment. Dismissal: generally disqualified.",
+   "source": "Authored from the Constitution of Nepal 2072, Civil Service Act 2049/Regulation 2050, Good Governance Act 2064, RTI Act 2064, FPFRA 2076, NPC plan documents, Census 2078",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV-026",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Civil Service Act",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Which of the following is a special (not ordinary) departmental punishment under the Civil Service Act?",
+   "options": [
+    {
+     "id": "A1-CIV-026_O1",
+     "text": "Withholding of promotion"
+    },
+    {
+     "id": "A1-CIV-026_O2",
+     "text": "Withholding of grade increment"
+    },
+    {
+     "id": "A1-CIV-026_O3",
+     "text": "Censure"
+    },
+    {
+     "id": "A1-CIV-026_O4",
+     "text": "Removal from service without disqualification for future government service"
+    }
+   ],
+   "answer": 3,
+   "explanation": "Ordinary punishments: censure, withholding of promotion or grade increment for a period. Special: removal or dismissal from service.",
+   "source": "Authored from the Constitution of Nepal 2072, Civil Service Act 2049/Regulation 2050, Good Governance Act 2064, RTI Act 2064, FPFRA 2076, NPC plan documents, Census 2078",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV-027",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Civil Service Act",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Civil service posts in Nepal are classified as:",
+   "options": [
+    {
+     "id": "A1-CIV-027_O1",
+     "text": "permanent and contract only"
+    },
+    {
+     "id": "A1-CIV-027_O2",
+     "text": "federal and provincial only"
+    },
+    {
+     "id": "A1-CIV-027_O3",
+     "text": "gazetted, non-gazetted and classless"
+    },
+    {
+     "id": "A1-CIV-027_O4",
+     "text": "technical and administrative only"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Gazetted (special, first, second, third class), non-gazetted (first to fifth class) and classless posts.",
+   "source": "Authored from the Constitution of Nepal 2072, Civil Service Act 2049/Regulation 2050, Good Governance Act 2064, RTI Act 2064, FPFRA 2076, NPC plan documents, Census 2078",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV-028",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Civil Service Act",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Under the Civil Service Regulation, the annual sick leave entitlement of a civil servant is:",
+   "options": [
+    {
+     "id": "A1-CIV-028_O1",
+     "text": "15 days"
+    },
+    {
+     "id": "A1-CIV-028_O2",
+     "text": "6 days"
+    },
+    {
+     "id": "A1-CIV-028_O3",
+     "text": "30 days"
+    },
+    {
+     "id": "A1-CIV-028_O4",
+     "text": "12 days"
+    }
+   ],
+   "answer": 3,
+   "explanation": "Sick leave 12 days per year (cumulative). Casual leave 6 days and festival leave 6 days per year.",
+   "source": "Authored from the Constitution of Nepal 2072, Civil Service Act 2049/Regulation 2050, Good Governance Act 2064, RTI Act 2064, FPFRA 2076, NPC plan documents, Census 2078",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV-029",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Civil Service Act",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Casual leave and festival leave available to a civil servant per year are respectively:",
+   "options": [
+    {
+     "id": "A1-CIV-029_O1",
+     "text": "10 days and 5 days"
+    },
+    {
+     "id": "A1-CIV-029_O2",
+     "text": "6 days and 12 days"
+    },
+    {
+     "id": "A1-CIV-029_O3",
+     "text": "6 days and 6 days"
+    },
+    {
+     "id": "A1-CIV-029_O4",
+     "text": "12 days and 6 days"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Casual leave: 6 days. Festival leave: 6 days. Neither can be accumulated.",
+   "source": "Authored from the Constitution of Nepal 2072, Civil Service Act 2049/Regulation 2050, Good Governance Act 2064, RTI Act 2064, FPFRA 2076, NPC plan documents, Census 2078",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV-030",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Public Service Commission",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Which constitutional body conducts examinations for appointment to the civil service of Nepal?",
+   "options": [
+    {
+     "id": "A1-CIV-030_O1",
+     "text": "National Vigilance Centre"
+    },
+    {
+     "id": "A1-CIV-030_O2",
+     "text": "Ministry of Federal Affairs and General Administration"
+    },
+    {
+     "id": "A1-CIV-030_O3",
+     "text": "Public Service Commission"
+    },
+    {
+     "id": "A1-CIV-030_O4",
+     "text": "Commission for the Investigation of Abuse of Authority"
+    }
+   ],
+   "answer": 2,
+   "explanation": "The PSC is a constitutional body that conducts examinations and gives consent on civil service appointments and departmental action.",
+   "source": "Authored from the Constitution of Nepal 2072, Civil Service Act 2049/Regulation 2050, Good Governance Act 2064, RTI Act 2064, FPFRA 2076, NPC plan documents, Census 2078",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV-031",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Public Service Charter",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A Public Service (Citizen) Charter displayed in a government office should mainly contain:",
+   "options": [
+    {
+     "id": "A1-CIV-031_O1",
+     "text": "services provided, required documents, fees, time taken and the responsible officer, plus how to complain"
+    },
+    {
+     "id": "A1-CIV-031_O2",
+     "text": "the office's annual budget only"
+    },
+    {
+     "id": "A1-CIV-031_O3",
+     "text": "the personal details of all staff"
+    },
+    {
+     "id": "A1-CIV-031_O4",
+     "text": "the political programme of the government"
+    }
+   ],
+   "answer": 0,
+   "explanation": "The charter tells service seekers what to expect, so they can hold the office accountable.",
+   "source": "Authored from the Constitution of Nepal 2072, Civil Service Act 2049/Regulation 2050, Good Governance Act 2064, RTI Act 2064, FPFRA 2076, NPC plan documents, Census 2078",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV-032",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Public Service Charter",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The legal requirement for government offices to display a citizen charter in Nepal comes from the:",
+   "options": [
+    {
+     "id": "A1-CIV-032_O1",
+     "text": "Local Government Operation Act, 2074"
+    },
+    {
+     "id": "A1-CIV-032_O2",
+     "text": "Civil Service Act, 2049"
+    },
+    {
+     "id": "A1-CIV-032_O3",
+     "text": "Right to Information Act, 2064"
+    },
+    {
+     "id": "A1-CIV-032_O4",
+     "text": "Good Governance (Management and Operation) Act, 2064"
+    }
+   ],
+   "answer": 3,
+   "explanation": "The Good Governance Act 2064 requires every public office to display a citizen charter (nagarik badapatra) with service details.",
+   "source": "Authored from the Constitution of Nepal 2072, Civil Service Act 2049/Regulation 2050, Good Governance Act 2064, RTI Act 2064, FPFRA 2076, NPC plan documents, Census 2078",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV-033",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Good governance",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Under the Right to Information Act 2064, the information officer must normally provide requested information:",
+   "options": [
+    {
+     "id": "A1-CIV-033_O1",
+     "text": "immediately, or within 15 days at the latest"
+    },
+    {
+     "id": "A1-CIV-033_O2",
+     "text": "within 7 working days only"
+    },
+    {
+     "id": "A1-CIV-033_O3",
+     "text": "within 3 months"
+    },
+    {
+     "id": "A1-CIV-033_O4",
+     "text": "within 30 days"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Information should be given immediately or within 15 days. The National Information Commission hears appeals.",
+   "source": "Authored from the Constitution of Nepal 2072, Civil Service Act 2049/Regulation 2050, Good Governance Act 2064, RTI Act 2064, FPFRA 2076, NPC plan documents, Census 2078",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV-034",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Good governance",
+   "level": 2,
+   "format": "odd",
+   "difficulty": "hard",
+   "question": "Which of the following is NOT generally considered a characteristic of good governance?",
+   "options": [
+    {
+     "id": "A1-CIV-034_O1",
+     "text": "Secrecy in decision-making"
+    },
+    {
+     "id": "A1-CIV-034_O2",
+     "text": "Rule of law"
+    },
+    {
+     "id": "A1-CIV-034_O3",
+     "text": "Transparency"
+    },
+    {
+     "id": "A1-CIV-034_O4",
+     "text": "Accountability"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Good governance stresses participation, rule of law, transparency, responsiveness, equity, effectiveness and accountability.",
+   "source": "Authored from the Constitution of Nepal 2072, Civil Service Act 2049/Regulation 2050, Good Governance Act 2064, RTI Act 2064, FPFRA 2076, NPC plan documents, Census 2078",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV-035",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Public service delivery",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Delivering public services through a single location where several agencies provide services together is called:",
+   "options": [
+    {
+     "id": "A1-CIV-035_O1",
+     "text": "decentralisation"
+    },
+    {
+     "id": "A1-CIV-035_O2",
+     "text": "outsourcing"
+    },
+    {
+     "id": "A1-CIV-035_O3",
+     "text": "one-door (one-stop) service"
+    },
+    {
+     "id": "A1-CIV-035_O4",
+     "text": "privatisation"
+    }
+   ],
+   "answer": 2,
+   "explanation": "One-stop shops reduce the time and cost for citizens by co-locating services.",
+   "source": "Authored from the Constitution of Nepal 2072, Civil Service Act 2049/Regulation 2050, Good Governance Act 2064, RTI Act 2064, FPFRA 2076, NPC plan documents, Census 2078",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV-036",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Public policy",
+   "level": 2,
+   "format": "order",
+   "difficulty": "hard",
+   "question": "The correct sequence of the public policy cycle is:",
+   "options": [
+    {
+     "id": "A1-CIV-036_O1",
+     "text": "implementation → formulation → adoption → evaluation → agenda setting"
+    },
+    {
+     "id": "A1-CIV-036_O2",
+     "text": "agenda setting → formulation → adoption → implementation → evaluation"
+    },
+    {
+     "id": "A1-CIV-036_O3",
+     "text": "adoption → agenda setting → implementation → formulation → evaluation"
+    },
+    {
+     "id": "A1-CIV-036_O4",
+     "text": "formulation → agenda setting → evaluation → implementation → adoption"
+    }
+   ],
+   "answer": 1,
+   "explanation": "A problem first gets onto the agenda, then options are formulated, one is adopted, implemented, and finally evaluated (feeding back into the agenda).",
+   "source": "Authored from the Constitution of Nepal 2072, Civil Service Act 2049/Regulation 2050, Good Governance Act 2064, RTI Act 2064, FPFRA 2076, NPC plan documents, Census 2078",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV-037",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Public policy",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Public policy is best described as:",
+   "options": [
+    {
+     "id": "A1-CIV-037_O1",
+     "text": "the manifesto of a political party"
+    },
+    {
+     "id": "A1-CIV-037_O2",
+     "text": "the budget speech of the finance minister"
+    },
+    {
+     "id": "A1-CIV-037_O3",
+     "text": "a law passed by parliament only"
+    },
+    {
+     "id": "A1-CIV-037_O4",
+     "text": "a course of action or inaction chosen by public authorities to address a public problem"
+    }
+   ],
+   "answer": 3,
+   "explanation": "Policies may be expressed through laws, plans, programmes and budgets, but are broader than any single instrument.",
+   "source": "Authored from the Constitution of Nepal 2072, Civil Service Act 2049/Regulation 2050, Good Governance Act 2064, RTI Act 2064, FPFRA 2076, NPC plan documents, Census 2078",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV-038",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Management",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The acronym POSDCORB, describing the functions of an executive, was coined by:",
+   "options": [
+    {
+     "id": "A1-CIV-038_O1",
+     "text": "Henri Fayol"
+    },
+    {
+     "id": "A1-CIV-038_O2",
+     "text": "Max Weber"
+    },
+    {
+     "id": "A1-CIV-038_O3",
+     "text": "F. W. Taylor"
+    },
+    {
+     "id": "A1-CIV-038_O4",
+     "text": "Luther Gulick"
+    }
+   ],
+   "answer": 3,
+   "explanation": "POSDCORB: Planning, Organising, Staffing, Directing, Co-ordinating, Reporting, Budgeting (Gulick and Urwick, 1937).",
+   "source": "Authored from the Constitution of Nepal 2072, Civil Service Act 2049/Regulation 2050, Good Governance Act 2064, RTI Act 2064, FPFRA 2076, NPC plan documents, Census 2078",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV-039",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Management",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The '14 principles of management' were given by:",
+   "options": [
+    {
+     "id": "A1-CIV-039_O1",
+     "text": "F. W. Taylor"
+    },
+    {
+     "id": "A1-CIV-039_O2",
+     "text": "Henri Fayol"
+    },
+    {
+     "id": "A1-CIV-039_O3",
+     "text": "Peter Drucker"
+    },
+    {
+     "id": "A1-CIV-039_O4",
+     "text": "Elton Mayo"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Fayol, father of administrative (modern) management theory, gave 14 principles including unity of command and scalar chain.",
+   "source": "Authored from the Constitution of Nepal 2072, Civil Service Act 2049/Regulation 2050, Good Governance Act 2064, RTI Act 2064, FPFRA 2076, NPC plan documents, Census 2078",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV-040",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Management",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "F. W. Taylor is known as the father of:",
+   "options": [
+    {
+     "id": "A1-CIV-040_O1",
+     "text": "bureaucratic theory"
+    },
+    {
+     "id": "A1-CIV-040_O2",
+     "text": "human relations theory"
+    },
+    {
+     "id": "A1-CIV-040_O3",
+     "text": "scientific management"
+    },
+    {
+     "id": "A1-CIV-040_O4",
+     "text": "management by objectives"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Taylor (time-and-motion study, standardisation). Human relations: Elton Mayo. Bureaucracy: Max Weber. MBO: Peter Drucker.",
+   "source": "Authored from the Constitution of Nepal 2072, Civil Service Act 2049/Regulation 2050, Good Governance Act 2064, RTI Act 2064, FPFRA 2076, NPC plan documents, Census 2078",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV-041",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Management",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The Hawthorne experiments, which led to the human relations approach to management, were conducted by:",
+   "options": [
+    {
+     "id": "A1-CIV-041_O1",
+     "text": "Abraham Maslow"
+    },
+    {
+     "id": "A1-CIV-041_O2",
+     "text": "Elton Mayo"
+    },
+    {
+     "id": "A1-CIV-041_O3",
+     "text": "Max Weber"
+    },
+    {
+     "id": "A1-CIV-041_O4",
+     "text": "Douglas McGregor"
+    }
+   ],
+   "answer": 1,
+   "explanation": "The Hawthorne studies (1924–32) showed social and psychological factors affect productivity.",
+   "source": "Authored from the Constitution of Nepal 2072, Civil Service Act 2049/Regulation 2050, Good Governance Act 2064, RTI Act 2064, FPFRA 2076, NPC plan documents, Census 2078",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV-042",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Management",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The principle that an employee should receive orders from only one superior is called:",
+   "options": [
+    {
+     "id": "A1-CIV-042_O1",
+     "text": "unity of command"
+    },
+    {
+     "id": "A1-CIV-042_O2",
+     "text": "unity of direction"
+    },
+    {
+     "id": "A1-CIV-042_O3",
+     "text": "span of control"
+    },
+    {
+     "id": "A1-CIV-042_O4",
+     "text": "scalar chain"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Unity of command: one boss. Unity of direction: one head and one plan for a group of activities with the same objective.",
+   "source": "Authored from the Constitution of Nepal 2072, Civil Service Act 2049/Regulation 2050, Good Governance Act 2064, RTI Act 2064, FPFRA 2076, NPC plan documents, Census 2078",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV-043",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Management",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Theory X and Theory Y of motivation were proposed by:",
+   "options": [
+    {
+     "id": "A1-CIV-043_O1",
+     "text": "Abraham Maslow"
+    },
+    {
+     "id": "A1-CIV-043_O2",
+     "text": "David McClelland"
+    },
+    {
+     "id": "A1-CIV-043_O3",
+     "text": "Douglas McGregor"
+    },
+    {
+     "id": "A1-CIV-043_O4",
+     "text": "Frederick Herzberg"
+    }
+   ],
+   "answer": 2,
+   "explanation": "McGregor: Theory X assumes people dislike work; Theory Y assumes people seek responsibility.",
+   "source": "Authored from the Constitution of Nepal 2072, Civil Service Act 2049/Regulation 2050, Good Governance Act 2064, RTI Act 2064, FPFRA 2076, NPC plan documents, Census 2078",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV-044",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Management",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "In Herzberg's two-factor theory, salary and working conditions are classified as:",
+   "options": [
+    {
+     "id": "A1-CIV-044_O1",
+     "text": "esteem needs"
+    },
+    {
+     "id": "A1-CIV-044_O2",
+     "text": "self-actualisation needs"
+    },
+    {
+     "id": "A1-CIV-044_O3",
+     "text": "hygiene factors"
+    },
+    {
+     "id": "A1-CIV-044_O4",
+     "text": "motivators"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Hygiene factors prevent dissatisfaction. Motivators (achievement, recognition, responsibility) create satisfaction.",
+   "source": "Authored from the Constitution of Nepal 2072, Civil Service Act 2049/Regulation 2050, Good Governance Act 2064, RTI Act 2064, FPFRA 2076, NPC plan documents, Census 2078",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV-045",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Management",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The highest level in Maslow's hierarchy of needs is:",
+   "options": [
+    {
+     "id": "A1-CIV-045_O1",
+     "text": "esteem"
+    },
+    {
+     "id": "A1-CIV-045_O2",
+     "text": "safety"
+    },
+    {
+     "id": "A1-CIV-045_O3",
+     "text": "social (belonging)"
+    },
+    {
+     "id": "A1-CIV-045_O4",
+     "text": "self-actualisation"
+    }
+   ],
+   "answer": 3,
+   "explanation": "Physiological → safety → social → esteem → self-actualisation.",
+   "source": "Authored from the Constitution of Nepal 2072, Civil Service Act 2049/Regulation 2050, Good Governance Act 2064, RTI Act 2064, FPFRA 2076, NPC plan documents, Census 2078",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV-046",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Management",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The ideal-type bureaucracy model emphasising hierarchy, written rules and impersonality was developed by:",
+   "options": [
+    {
+     "id": "A1-CIV-046_O1",
+     "text": "Woodrow Wilson"
+    },
+    {
+     "id": "A1-CIV-046_O2",
+     "text": "Max Weber"
+    },
+    {
+     "id": "A1-CIV-046_O3",
+     "text": "Henri Fayol"
+    },
+    {
+     "id": "A1-CIV-046_O4",
+     "text": "Chester Barnard"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Weber's legal-rational bureaucracy. Woodrow Wilson is associated with the politics–administration dichotomy.",
+   "source": "Authored from the Constitution of Nepal 2072, Civil Service Act 2049/Regulation 2050, Good Governance Act 2064, RTI Act 2064, FPFRA 2076, NPC plan documents, Census 2078",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV-047",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Management",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Management by Objectives (MBO) was popularised by:",
+   "options": [
+    {
+     "id": "A1-CIV-047_O1",
+     "text": "Luther Gulick"
+    },
+    {
+     "id": "A1-CIV-047_O2",
+     "text": "Peter Drucker"
+    },
+    {
+     "id": "A1-CIV-047_O3",
+     "text": "Elton Mayo"
+    },
+    {
+     "id": "A1-CIV-047_O4",
+     "text": "Henri Fayol"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Drucker, The Practice of Management (1954): superiors and subordinates jointly set objectives and review performance.",
+   "source": "Authored from the Constitution of Nepal 2072, Civil Service Act 2049/Regulation 2050, Good Governance Act 2064, RTI Act 2064, FPFRA 2076, NPC plan documents, Census 2078",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV-048",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Management",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Span of control refers to:",
+   "options": [
+    {
+     "id": "A1-CIV-048_O1",
+     "text": "the duration of a project"
+    },
+    {
+     "id": "A1-CIV-048_O2",
+     "text": "the levels of hierarchy in an organisation"
+    },
+    {
+     "id": "A1-CIV-048_O3",
+     "text": "the number of subordinates a manager can effectively supervise"
+    },
+    {
+     "id": "A1-CIV-048_O4",
+     "text": "the area covered by an office"
+    }
+   ],
+   "answer": 2,
+   "explanation": "A narrow span creates a tall structure; a wide span creates a flat structure.",
+   "source": "Authored from the Constitution of Nepal 2072, Civil Service Act 2049/Regulation 2050, Good Governance Act 2064, RTI Act 2064, FPFRA 2076, NPC plan documents, Census 2078",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV-049",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Budgeting",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The fiscal year of the Government of Nepal begins on:",
+   "options": [
+    {
+     "id": "A1-CIV-049_O1",
+     "text": "1 Magh"
+    },
+    {
+     "id": "A1-CIV-049_O2",
+     "text": "1 Baisakh"
+    },
+    {
+     "id": "A1-CIV-049_O3",
+     "text": "1 Asoj"
+    },
+    {
+     "id": "A1-CIV-049_O4",
+     "text": "1 Shrawan"
+    }
+   ],
+   "answer": 3,
+   "explanation": "The fiscal year runs from 1 Shrawan to the end of Asar.",
+   "source": "Authored from the Constitution of Nepal 2072, Civil Service Act 2049/Regulation 2050, Good Governance Act 2064, RTI Act 2064, FPFRA 2076, NPC plan documents, Census 2078",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV-050",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Budgeting",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "As per the Constitution of Nepal, the federal Finance Minister presents the annual estimates of revenue and expenditure in the Federal Parliament on:",
+   "options": [
+    {
+     "id": "A1-CIV-050_O1",
+     "text": "15 Jestha"
+    },
+    {
+     "id": "A1-CIV-050_O2",
+     "text": "15 Asar"
+    },
+    {
+     "id": "A1-CIV-050_O3",
+     "text": "1 Shrawan"
+    },
+    {
+     "id": "A1-CIV-050_O4",
+     "text": "1 Baisakh"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Article 119(3) fixes 15 Jestha for presenting the federal budget.",
+   "source": "Authored from the Constitution of Nepal 2072, Civil Service Act 2049/Regulation 2050, Good Governance Act 2064, RTI Act 2064, FPFRA 2076, NPC plan documents, Census 2078",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV-051",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Budgeting",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "All revenues received by the Government of Nepal, loans raised and repayments received are credited to the:",
+   "options": [
+    {
+     "id": "A1-CIV-051_O1",
+     "text": "Consolidated Fund"
+    },
+    {
+     "id": "A1-CIV-051_O2",
+     "text": "Provincial Fund"
+    },
+    {
+     "id": "A1-CIV-051_O3",
+     "text": "Disaster Management Fund"
+    },
+    {
+     "id": "A1-CIV-051_O4",
+     "text": "Contingency Fund"
+    }
+   ],
+   "answer": 0,
+   "explanation": "The Consolidated Fund holds all government revenue. Spending from it requires an Act of Parliament (except charged expenditure).",
+   "source": "Authored from the Constitution of Nepal 2072, Civil Service Act 2049/Regulation 2050, Good Governance Act 2064, RTI Act 2064, FPFRA 2076, NPC plan documents, Census 2078",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV-052",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Budgeting",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Zero-based budgeting means:",
+   "options": [
+    {
+     "id": "A1-CIV-052_O1",
+     "text": "the previous year's budget is increased by a fixed percentage"
+    },
+    {
+     "id": "A1-CIV-052_O2",
+     "text": "every programme must be justified afresh from zero each budget cycle"
+    },
+    {
+     "id": "A1-CIV-052_O3",
+     "text": "budget is prepared only for capital expenditure"
+    },
+    {
+     "id": "A1-CIV-052_O4",
+     "text": "allocating zero budget to new programmes"
+    }
+   ],
+   "answer": 1,
+   "explanation": "ZBB (Peter Pyhrr) contrasts with incremental budgeting, which starts from last year's allocation.",
+   "source": "Authored from the Constitution of Nepal 2072, Civil Service Act 2049/Regulation 2050, Good Governance Act 2064, RTI Act 2064, FPFRA 2076, NPC plan documents, Census 2078",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV-053",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Budgeting",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The Medium-Term Expenditure Framework (MTEF) in Nepal covers a period of:",
+   "options": [
+    {
+     "id": "A1-CIV-053_O1",
+     "text": "five years"
+    },
+    {
+     "id": "A1-CIV-053_O2",
+     "text": "ten years"
+    },
+    {
+     "id": "A1-CIV-053_O3",
+     "text": "one year"
+    },
+    {
+     "id": "A1-CIV-053_O4",
+     "text": "three years"
+    }
+   ],
+   "answer": 3,
+   "explanation": "MTEF links annual budgets to plan priorities over a rolling three-year horizon.",
+   "source": "Authored from the Constitution of Nepal 2072, Civil Service Act 2049/Regulation 2050, Good Governance Act 2064, RTI Act 2064, FPFRA 2076, NPC plan documents, Census 2078",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV-054",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Accounting and audit",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The final audit of government offices in Nepal is carried out by the:",
+   "options": [
+    {
+     "id": "A1-CIV-054_O1",
+     "text": "Financial Comptroller General Office"
+    },
+    {
+     "id": "A1-CIV-054_O2",
+     "text": "Public Accounts Committee"
+    },
+    {
+     "id": "A1-CIV-054_O3",
+     "text": "Ministry of Finance"
+    },
+    {
+     "id": "A1-CIV-054_O4",
+     "text": "Office of the Auditor General"
+    }
+   ],
+   "answer": 3,
+   "explanation": "The Auditor General (a constitutional body) conducts the final audit. FCGO handles treasury and accounts. The Public Accounts Committee of the House examines the audit report.",
+   "source": "Authored from the Constitution of Nepal 2072, Civil Service Act 2049/Regulation 2050, Good Governance Act 2064, RTI Act 2064, FPFRA 2076, NPC plan documents, Census 2078",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV-055",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Accounting and audit",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Treasury management and preparation of the consolidated financial statement of the federal government are the responsibility of the:",
+   "options": [
+    {
+     "id": "A1-CIV-055_O1",
+     "text": "Office of the Auditor General"
+    },
+    {
+     "id": "A1-CIV-055_O2",
+     "text": "National Planning Commission"
+    },
+    {
+     "id": "A1-CIV-055_O3",
+     "text": "Financial Comptroller General Office (FCGO)"
+    },
+    {
+     "id": "A1-CIV-055_O4",
+     "text": "Nepal Rastra Bank"
+    }
+   ],
+   "answer": 2,
+   "explanation": "FCGO operates the Treasury Single Account and prepares the consolidated financial statement.",
+   "source": "Authored from the Constitution of Nepal 2072, Civil Service Act 2049/Regulation 2050, Good Governance Act 2064, RTI Act 2064, FPFRA 2076, NPC plan documents, Census 2078",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV-056",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Accounting and audit",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The Act governing financial procedure and fiscal responsibility of the federal government is the:",
+   "options": [
+    {
+     "id": "A1-CIV-056_O1",
+     "text": "Public Procurement Act, 2063"
+    },
+    {
+     "id": "A1-CIV-056_O2",
+     "text": "Financial Procedures and Fiscal Responsibility Act, 2076"
+    },
+    {
+     "id": "A1-CIV-056_O3",
+     "text": "Good Governance Act, 2064"
+    },
+    {
+     "id": "A1-CIV-056_O4",
+     "text": "Financial Administration Act, 2055"
+    }
+   ],
+   "answer": 1,
+   "explanation": "FPFRA 2076 (2019) replaced the Financial Procedures Act 2055.",
+   "source": "Authored from the Constitution of Nepal 2072, Civil Service Act 2049/Regulation 2050, Good Governance Act 2064, RTI Act 2064, FPFRA 2076, NPC plan documents, Census 2078",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV-057",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Fiscal federalism",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The constitutional body that recommends the distribution of revenue among the Federation, Provinces and Local levels is the:",
+   "options": [
+    {
+     "id": "A1-CIV-057_O1",
+     "text": "National Planning Commission"
+    },
+    {
+     "id": "A1-CIV-057_O2",
+     "text": "National Natural Resources and Fiscal Commission"
+    },
+    {
+     "id": "A1-CIV-057_O3",
+     "text": "Election Commission"
+    },
+    {
+     "id": "A1-CIV-057_O4",
+     "text": "Ministry of Finance"
+    }
+   ],
+   "answer": 1,
+   "explanation": "NNRFC recommends fiscal equalisation grants and the sharing of natural resource revenue.",
+   "source": "Authored from the Constitution of Nepal 2072, Civil Service Act 2049/Regulation 2050, Good Governance Act 2064, RTI Act 2064, FPFRA 2076, NPC plan documents, Census 2078",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV-058",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Periodic plan",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The National Planning Commission of Nepal is chaired by the:",
+   "options": [
+    {
+     "id": "A1-CIV-058_O1",
+     "text": "Vice-Chairperson appointed from experts"
+    },
+    {
+     "id": "A1-CIV-058_O2",
+     "text": "President"
+    },
+    {
+     "id": "A1-CIV-058_O3",
+     "text": "Finance Minister"
+    },
+    {
+     "id": "A1-CIV-058_O4",
+     "text": "Prime Minister"
+    }
+   ],
+   "answer": 3,
+   "explanation": "The PM is ex-officio chair; a full-time Vice-Chairperson leads its day-to-day work.",
+   "source": "Authored from the Constitution of Nepal 2072, Civil Service Act 2049/Regulation 2050, Good Governance Act 2064, RTI Act 2064, FPFRA 2076, NPC plan documents, Census 2078",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV-059",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Periodic plan",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Nepal's first five-year periodic plan began in:",
+   "options": [
+    {
+     "id": "A1-CIV-059_O1",
+     "text": "2013 BS"
+    },
+    {
+     "id": "A1-CIV-059_O2",
+     "text": "2026 BS"
+    },
+    {
+     "id": "A1-CIV-059_O3",
+     "text": "2017 BS"
+    },
+    {
+     "id": "A1-CIV-059_O4",
+     "text": "2007 BS"
+    }
+   ],
+   "answer": 0,
+   "explanation": "The First Plan (2013–2018 BS / 1956–61) began planned development in Nepal.",
+   "source": "Authored from the Constitution of Nepal 2072, Civil Service Act 2049/Regulation 2050, Good Governance Act 2064, RTI Act 2064, FPFRA 2076, NPC plan documents, Census 2078",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV-060",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Periodic plan",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The Sixteenth Periodic Plan of Nepal covers the fiscal years:",
+   "options": [
+    {
+     "id": "A1-CIV-060_O1",
+     "text": "2080/81 to 2084/85"
+    },
+    {
+     "id": "A1-CIV-060_O2",
+     "text": "2082/83 to 2086/87"
+    },
+    {
+     "id": "A1-CIV-060_O3",
+     "text": "2076/77 to 2080/81"
+    },
+    {
+     "id": "A1-CIV-060_O4",
+     "text": "2081/82 to 2085/86"
+    }
+   ],
+   "answer": 3,
+   "explanation": "The 15th Plan ran from 2076/77 to 2080/81; the 16th Plan covers 2081/82–2085/86.",
+   "source": "Authored from the Constitution of Nepal 2072, Civil Service Act 2049/Regulation 2050, Good Governance Act 2064, RTI Act 2064, FPFRA 2076, NPC plan documents, Census 2078",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV-061",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Periodic plan",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The long-term national vision guiding Nepal's recent periodic plans is:",
+   "options": [
+    {
+     "id": "A1-CIV-061_O1",
+     "text": "Digital Nepal for All"
+    },
+    {
+     "id": "A1-CIV-061_O2",
+     "text": "Clean Nepal, Green Nepal"
+    },
+    {
+     "id": "A1-CIV-061_O3",
+     "text": "Prosperous Nepal, Happy Nepali"
+    },
+    {
+     "id": "A1-CIV-061_O4",
+     "text": "Nepal: A Developed Country by 2030"
+    }
+   ],
+   "answer": 2,
+   "explanation": "'Samriddha Nepal, Sukhi Nepali' is the long-term (25-year) national aspiration adopted with the 15th Plan.",
+   "source": "Authored from the Constitution of Nepal 2072, Civil Service Act 2049/Regulation 2050, Good Governance Act 2064, RTI Act 2064, FPFRA 2076, NPC plan documents, Census 2078",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV-062",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Natural resources",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The theoretical hydropower potential of Nepal commonly quoted is about:",
+   "options": [
+    {
+     "id": "A1-CIV-062_O1",
+     "text": "200,000 MW"
+    },
+    {
+     "id": "A1-CIV-062_O2",
+     "text": "42,000 MW"
+    },
+    {
+     "id": "A1-CIV-062_O3",
+     "text": "83,000 MW"
+    },
+    {
+     "id": "A1-CIV-062_O4",
+     "text": "8,300 MW"
+    }
+   ],
+   "answer": 2,
+   "explanation": "About 83,000 MW theoretical, of which roughly 42,000 MW is considered economically feasible (Hari Man Shrestha's estimate).",
+   "source": "Authored from the Constitution of Nepal 2072, Civil Service Act 2049/Regulation 2050, Good Governance Act 2064, RTI Act 2064, FPFRA 2076, NPC plan documents, Census 2078",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV-063",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Natural resources",
+   "level": 2,
+   "format": "odd",
+   "difficulty": "hard",
+   "question": "Which of the following is NOT one of the four major snow-fed river systems of Nepal?",
+   "options": [
+    {
+     "id": "A1-CIV-063_O1",
+     "text": "Karnali"
+    },
+    {
+     "id": "A1-CIV-063_O2",
+     "text": "Gandaki"
+    },
+    {
+     "id": "A1-CIV-063_O3",
+     "text": "Koshi"
+    },
+    {
+     "id": "A1-CIV-063_O4",
+     "text": "Bagmati"
+    }
+   ],
+   "answer": 3,
+   "explanation": "Koshi, Gandaki, Karnali and Mahakali are snow-fed. The Bagmati originates in the Mahabharat range and is rain-fed.",
+   "source": "Authored from the Constitution of Nepal 2072, Civil Service Act 2049/Regulation 2050, Good Governance Act 2064, RTI Act 2064, FPFRA 2076, NPC plan documents, Census 2078",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV-064",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Demography",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "According to the National Population and Housing Census 2078, the population of Nepal is about:",
+   "options": [
+    {
+     "id": "A1-CIV-064_O1",
+     "text": "3.20 crore (32.0 million)"
+    },
+    {
+     "id": "A1-CIV-064_O2",
+     "text": "2.65 crore (26.5 million)"
+    },
+    {
+     "id": "A1-CIV-064_O3",
+     "text": "2.80 crore (28.0 million)"
+    },
+    {
+     "id": "A1-CIV-064_O4",
+     "text": "2.92 crore (29.16 million)"
+    }
+   ],
+   "answer": 3,
+   "explanation": "Census 2078: 29,164,578 with an annual growth rate of 0.92%.",
+   "source": "Authored from the Constitution of Nepal 2072, Civil Service Act 2049/Regulation 2050, Good Governance Act 2064, RTI Act 2064, FPFRA 2076, NPC plan documents, Census 2078",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV-065",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Demography",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "According to Census 2078, the annual population growth rate of Nepal is:",
+   "options": [
+    {
+     "id": "A1-CIV-065_O1",
+     "text": "2.25%"
+    },
+    {
+     "id": "A1-CIV-065_O2",
+     "text": "0.92%"
+    },
+    {
+     "id": "A1-CIV-065_O3",
+     "text": "0.52%"
+    },
+    {
+     "id": "A1-CIV-065_O4",
+     "text": "1.35%"
+    }
+   ],
+   "answer": 1,
+   "explanation": "The growth rate fell from 1.35% (2068) to 0.92% (2078).",
+   "source": "Authored from the Constitution of Nepal 2072, Civil Service Act 2049/Regulation 2050, Good Governance Act 2064, RTI Act 2064, FPFRA 2076, NPC plan documents, Census 2078",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV-066",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Demography",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "According to Census 2078, the district with the smallest population is:",
+   "options": [
+    {
+     "id": "A1-CIV-066_O1",
+     "text": "Mustang"
+    },
+    {
+     "id": "A1-CIV-066_O2",
+     "text": "Dolpa"
+    },
+    {
+     "id": "A1-CIV-066_O3",
+     "text": "Manang"
+    },
+    {
+     "id": "A1-CIV-066_O4",
+     "text": "Humla"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Manang has the smallest population; Kathmandu has the largest.",
+   "source": "Authored from the Constitution of Nepal 2072, Civil Service Act 2049/Regulation 2050, Good Governance Act 2064, RTI Act 2064, FPFRA 2076, NPC plan documents, Census 2078",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV-067",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Modern history",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The Rana regime in Nepal began with the:",
+   "options": [
+    {
+     "id": "A1-CIV-067_O1",
+     "text": "Treaty of Betrawati of 1849 BS"
+    },
+    {
+     "id": "A1-CIV-067_O2",
+     "text": "Kot Massacre of 1903 BS"
+    },
+    {
+     "id": "A1-CIV-067_O3",
+     "text": "the Delhi Accord of 2007 BS"
+    },
+    {
+     "id": "A1-CIV-067_O4",
+     "text": "Sugauli Treaty of 1872 BS"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Jung Bahadur Rana rose to power after the Kot Massacre (1903 BS / 1846 AD); Rana rule lasted until 2007 BS.",
+   "source": "Authored from the Constitution of Nepal 2072, Civil Service Act 2049/Regulation 2050, Good Governance Act 2064, RTI Act 2064, FPFRA 2076, NPC plan documents, Census 2078",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV-068",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Modern history",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Nepal was declared a federal democratic republic by the first meeting of the Constituent Assembly on:",
+   "options": [
+    {
+     "id": "A1-CIV-068_O1",
+     "text": "15 Jestha 2065 BS"
+    },
+    {
+     "id": "A1-CIV-068_O2",
+     "text": "3 Asoj 2072 BS"
+    },
+    {
+     "id": "A1-CIV-068_O3",
+     "text": "11 Baisakh 2063 BS"
+    },
+    {
+     "id": "A1-CIV-068_O4",
+     "text": "7 Falgun 2007 BS"
+    }
+   ],
+   "answer": 0,
+   "explanation": "The first CA meeting on 15 Jestha 2065 (28 May 2008) abolished the monarchy.",
+   "source": "Authored from the Constitution of Nepal 2072, Civil Service Act 2049/Regulation 2050, Good Governance Act 2064, RTI Act 2064, FPFRA 2076, NPC plan documents, Census 2078",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV-069",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Modern history",
+   "level": 2,
+   "format": "order",
+   "difficulty": "hard",
+   "question": "Arrange the following events of Nepal in chronological order: 1. First general election 2. End of Rana rule (democracy) 3. Start of the Panchayat system 4. People's Movement of 2046",
+   "options": [
+    {
+     "id": "A1-CIV-069_O1",
+     "text": "2 → 3 → 1 → 4"
+    },
+    {
+     "id": "A1-CIV-069_O2",
+     "text": "2 → 1 → 3 → 4"
+    },
+    {
+     "id": "A1-CIV-069_O3",
+     "text": "1 → 2 → 3 → 4"
+    },
+    {
+     "id": "A1-CIV-069_O4",
+     "text": "3 → 2 → 1 → 4"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Democracy 2007 BS → first general election 2015 BS → royal takeover 2017 BS and Panchayat → People's Movement 2046 BS.",
+   "source": "Authored from the Constitution of Nepal 2072, Civil Service Act 2049/Regulation 2050, Good Governance Act 2064, RTI Act 2064, FPFRA 2076, NPC plan documents, Census 2078",
+   "status": "generated"
+  }
+ ]
+}
