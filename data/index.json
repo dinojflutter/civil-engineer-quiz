@@ -1,0 +1,157 @@
+{
+ "schemaVersion": "2.0",
+ "version": "f1be2bddd4",
+ "generated": "2026-11-30",
+ "exam": "Civil Engineer (7th level, Gazetted Third Class), Nepal Engineering Service, Civil Group – Paper I: General Subject",
+ "pattern": {
+  "questions": 100,
+  "marksPerQuestion": 1,
+  "durationMinutes": 90,
+  "passMarks": 40,
+  "negativeMarkingPerWrong": 0.2
+ },
+ "parts": {
+  "A": {
+   "name": "General Awareness and Reasoning",
+   "questions": 50
+  },
+  "B": {
+   "name": "General Technical Subject (Civil)",
+   "questions": 50
+  }
+ },
+ "total": 8739,
+ "units": [
+  {
+   "code": "A1",
+   "part": "A",
+   "name": "General Awareness and Contemporary Issues",
+   "name_np": "सामान्य ज्ञान तथा समसामयिक विषय",
+   "perPaper": 25,
+   "count": 3278,
+   "level2": 1888
+  },
+  {
+   "code": "A2.1",
+   "part": "A",
+   "name": "Logical Reasoning",
+   "name_np": "तार्किक क्षमता",
+   "perPaper": 9,
+   "count": 1607,
+   "level2": 0
+  },
+  {
+   "code": "A2.2",
+   "part": "A",
+   "name": "Numerical Reasoning",
+   "name_np": "संख्यात्मक क्षमता",
+   "perPaper": 8,
+   "count": 1608,
+   "level2": 0
+  },
+  {
+   "code": "A2.3",
+   "part": "A",
+   "name": "Spatial Reasoning",
+   "name_np": "स्थानिक क्षमता",
+   "perPaper": 8,
+   "count": 624,
+   "level2": 0
+  },
+  {
+   "code": "B1",
+   "part": "B",
+   "name": "Structural Engineering",
+   "name_np": "संरचना इन्जिनियरिङ",
+   "perPaper": 5,
+   "count": 279,
+   "level2": 2
+  },
+  {
+   "code": "B2",
+   "part": "B",
+   "name": "Engineering Survey",
+   "name_np": "इन्जिनियरिङ सर्भे",
+   "perPaper": 7,
+   "count": 363,
+   "level2": 2
+  },
+  {
+   "code": "B3",
+   "part": "B",
+   "name": "Construction Materials",
+   "name_np": "निर्माण सामग्री",
+   "perPaper": 6,
+   "count": 95,
+   "level2": 2
+  },
+  {
+   "code": "B4",
+   "part": "B",
+   "name": "Concrete Technology",
+   "name_np": "कंक्रिट प्रविधि",
+   "perPaper": 5,
+   "count": 95,
+   "level2": 2
+  },
+  {
+   "code": "B5",
+   "part": "B",
+   "name": "Geotechnical Engineering",
+   "name_np": "जियोटेक्निकल इन्जिनियरिङ",
+   "perPaper": 6,
+   "count": 237,
+   "level2": 3
+  },
+  {
+   "code": "B6",
+   "part": "B",
+   "name": "Construction Management",
+   "name_np": "निर्माण व्यवस्थापन",
+   "perPaper": 6,
+   "count": 124,
+   "level2": 2
+  },
+  {
+   "code": "B7",
+   "part": "B",
+   "name": "Estimating, Costing, Specification and Valuation",
+   "name_np": "इस्टिमेटिङ, कस्टिङ, स्पेसिफिकेसन र मूल्याङ्कन",
+   "perPaper": 5,
+   "count": 193,
+   "level2": 1
+  },
+  {
+   "code": "B8",
+   "part": "B",
+   "name": "Engineering Drawing",
+   "name_np": "इन्जिनियरिङ ड्रइङ",
+   "perPaper": 4,
+   "count": 68,
+   "level2": 1
+  },
+  {
+   "code": "B9",
+   "part": "B",
+   "name": "Engineering Economics",
+   "name_np": "इन्जिनियरिङ अर्थशास्त्र",
+   "perPaper": 3,
+   "count": 151,
+   "level2": 1
+  },
+  {
+   "code": "B10",
+   "part": "B",
+   "name": "Professional Practices",
+   "name_np": "व्यावसायिक अभ्यास",
+   "perPaper": 3,
+   "count": 17,
+   "level2": 2
+  }
+ ],
+ "mocks": {
+  "count": 100,
+  "complete": 100
+ },
+ "past": []
+}

@@ -1,0 +1,6969 @@
+{
+ "generator": "generators/technical.py",
+ "seed": 2080,
+ "questions": [
+  {
+   "id": "B5-G-VOID_POROSITY-001",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Phase relationships",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A soil sample has porosity n = 0.45. Its void ratio is:",
+   "options": [
+    {
+     "id": "B5-G-VOID_POROSITY-001_O1",
+     "text": "0.310"
+    },
+    {
+     "id": "B5-G-VOID_POROSITY-001_O2",
+     "text": "1.222"
+    },
+    {
+     "id": "B5-G-VOID_POROSITY-001_O3",
+     "text": "0.818"
+    },
+    {
+     "id": "B5-G-VOID_POROSITY-001_O4",
+     "text": "0.550"
+    }
+   ],
+   "answer": 2,
+   "explanation": "e = n/(1 − n) = 0.45/0.55 = 0.818.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-VOID_POROSITY-002",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Phase relationships",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A soil sample has porosity n = 0.25. Its void ratio is:",
+   "options": [
+    {
+     "id": "B5-G-VOID_POROSITY-002_O1",
+     "text": "0.333"
+    },
+    {
+     "id": "B5-G-VOID_POROSITY-002_O2",
+     "text": "0.200"
+    },
+    {
+     "id": "B5-G-VOID_POROSITY-002_O3",
+     "text": "0.750"
+    },
+    {
+     "id": "B5-G-VOID_POROSITY-002_O4",
+     "text": "3.000"
+    }
+   ],
+   "answer": 0,
+   "explanation": "e = n/(1 − n) = 0.25/0.75 = 0.333.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-VOID_POROSITY-003",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Phase relationships",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A soil has void ratio e = 1.0. Its porosity is:",
+   "options": [
+    {
+     "id": "B5-G-VOID_POROSITY-003_O1",
+     "text": "0.600"
+    },
+    {
+     "id": "B5-G-VOID_POROSITY-003_O2",
+     "text": "0.550"
+    },
+    {
+     "id": "B5-G-VOID_POROSITY-003_O3",
+     "text": "0.450"
+    },
+    {
+     "id": "B5-G-VOID_POROSITY-003_O4",
+     "text": "0.500"
+    }
+   ],
+   "answer": 3,
+   "explanation": "n = e/(1 + e) = 1.0/2 = 0.500.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-VOID_POROSITY-004",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Phase relationships",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A soil has void ratio e = 0.6. Its porosity is:",
+   "options": [
+    {
+     "id": "B5-G-VOID_POROSITY-004_O1",
+     "text": "0.375"
+    },
+    {
+     "id": "B5-G-VOID_POROSITY-004_O2",
+     "text": "0.300"
+    },
+    {
+     "id": "B5-G-VOID_POROSITY-004_O3",
+     "text": "0.625"
+    },
+    {
+     "id": "B5-G-VOID_POROSITY-004_O4",
+     "text": "1.500"
+    }
+   ],
+   "answer": 0,
+   "explanation": "n = e/(1 + e) = 0.6/1.6 = 0.375.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-VOID_POROSITY-005",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Phase relationships",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A soil has void ratio e = 0.75. Its porosity is:",
+   "options": [
+    {
+     "id": "B5-G-VOID_POROSITY-005_O1",
+     "text": "0.375"
+    },
+    {
+     "id": "B5-G-VOID_POROSITY-005_O2",
+     "text": "3.000"
+    },
+    {
+     "id": "B5-G-VOID_POROSITY-005_O3",
+     "text": "0.429"
+    },
+    {
+     "id": "B5-G-VOID_POROSITY-005_O4",
+     "text": "0.571"
+    }
+   ],
+   "answer": 2,
+   "explanation": "n = e/(1 + e) = 0.75/1.75 = 0.429.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-VOID_POROSITY-006",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Phase relationships",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A soil has void ratio e = 0.4. Its porosity is:",
+   "options": [
+    {
+     "id": "B5-G-VOID_POROSITY-006_O1",
+     "text": "0.200"
+    },
+    {
+     "id": "B5-G-VOID_POROSITY-006_O2",
+     "text": "0.286"
+    },
+    {
+     "id": "B5-G-VOID_POROSITY-006_O3",
+     "text": "0.667"
+    },
+    {
+     "id": "B5-G-VOID_POROSITY-006_O4",
+     "text": "0.714"
+    }
+   ],
+   "answer": 1,
+   "explanation": "n = e/(1 + e) = 0.4/1.4 = 0.286.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-VOID_POROSITY-007",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Phase relationships",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A soil sample has porosity n = 0.35. Its void ratio is:",
+   "options": [
+    {
+     "id": "B5-G-VOID_POROSITY-007_O1",
+     "text": "1.857"
+    },
+    {
+     "id": "B5-G-VOID_POROSITY-007_O2",
+     "text": "0.259"
+    },
+    {
+     "id": "B5-G-VOID_POROSITY-007_O3",
+     "text": "0.538"
+    },
+    {
+     "id": "B5-G-VOID_POROSITY-007_O4",
+     "text": "0.650"
+    }
+   ],
+   "answer": 2,
+   "explanation": "e = n/(1 − n) = 0.35/0.65 = 0.538.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-VOID_POROSITY-008",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Phase relationships",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A soil sample has porosity n = 0.5. Its void ratio is:",
+   "options": [
+    {
+     "id": "B5-G-VOID_POROSITY-008_O1",
+     "text": "1.100"
+    },
+    {
+     "id": "B5-G-VOID_POROSITY-008_O2",
+     "text": "0.333"
+    },
+    {
+     "id": "B5-G-VOID_POROSITY-008_O3",
+     "text": "1.000"
+    },
+    {
+     "id": "B5-G-VOID_POROSITY-008_O4",
+     "text": "0.500"
+    }
+   ],
+   "answer": 2,
+   "explanation": "e = n/(1 − n) = 0.5/0.5 = 1.000.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-VOID_POROSITY-009",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Phase relationships",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A soil sample has porosity n = 0.3. Its void ratio is:",
+   "options": [
+    {
+     "id": "B5-G-VOID_POROSITY-009_O1",
+     "text": "2.333"
+    },
+    {
+     "id": "B5-G-VOID_POROSITY-009_O2",
+     "text": "0.429"
+    },
+    {
+     "id": "B5-G-VOID_POROSITY-009_O3",
+     "text": "0.231"
+    },
+    {
+     "id": "B5-G-VOID_POROSITY-009_O4",
+     "text": "0.700"
+    }
+   ],
+   "answer": 1,
+   "explanation": "e = n/(1 − n) = 0.3/0.7 = 0.429.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-VOID_POROSITY-010",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Phase relationships",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A soil sample has porosity n = 0.4. Its void ratio is:",
+   "options": [
+    {
+     "id": "B5-G-VOID_POROSITY-010_O1",
+     "text": "0.667"
+    },
+    {
+     "id": "B5-G-VOID_POROSITY-010_O2",
+     "text": "1.500"
+    },
+    {
+     "id": "B5-G-VOID_POROSITY-010_O3",
+     "text": "0.600"
+    },
+    {
+     "id": "B5-G-VOID_POROSITY-010_O4",
+     "text": "0.286"
+    }
+   ],
+   "answer": 0,
+   "explanation": "e = n/(1 − n) = 0.4/0.6 = 0.667.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-VOID_POROSITY-011",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Phase relationships",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A soil has void ratio e = 0.8. Its porosity is:",
+   "options": [
+    {
+     "id": "B5-G-VOID_POROSITY-011_O1",
+     "text": "4.000"
+    },
+    {
+     "id": "B5-G-VOID_POROSITY-011_O2",
+     "text": "0.556"
+    },
+    {
+     "id": "B5-G-VOID_POROSITY-011_O3",
+     "text": "0.444"
+    },
+    {
+     "id": "B5-G-VOID_POROSITY-011_O4",
+     "text": "0.400"
+    }
+   ],
+   "answer": 2,
+   "explanation": "n = e/(1 + e) = 0.8/1.8 = 0.444.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-VOID_POROSITY-012",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Phase relationships",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A soil has void ratio e = 0.5. Its porosity is:",
+   "options": [
+    {
+     "id": "B5-G-VOID_POROSITY-012_O1",
+     "text": "1.000"
+    },
+    {
+     "id": "B5-G-VOID_POROSITY-012_O2",
+     "text": "0.667"
+    },
+    {
+     "id": "B5-G-VOID_POROSITY-012_O3",
+     "text": "0.250"
+    },
+    {
+     "id": "B5-G-VOID_POROSITY-012_O4",
+     "text": "0.333"
+    }
+   ],
+   "answer": 3,
+   "explanation": "n = e/(1 + e) = 0.5/1.5 = 0.333.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-VOID_POROSITY-013",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Phase relationships",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A soil has void ratio e = 0.65. Its porosity is:",
+   "options": [
+    {
+     "id": "B5-G-VOID_POROSITY-013_O1",
+     "text": "1.857"
+    },
+    {
+     "id": "B5-G-VOID_POROSITY-013_O2",
+     "text": "0.606"
+    },
+    {
+     "id": "B5-G-VOID_POROSITY-013_O3",
+     "text": "0.394"
+    },
+    {
+     "id": "B5-G-VOID_POROSITY-013_O4",
+     "text": "0.325"
+    }
+   ],
+   "answer": 2,
+   "explanation": "n = e/(1 + e) = 0.65/1.65 = 0.394.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-SE_WG-001",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Phase relationships",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A fully saturated soil has water content 30% and specific gravity of solids 2.67. Its void ratio is:",
+   "options": [
+    {
+     "id": "B5-G-SE_WG-001_O1",
+     "text": "0.400"
+    },
+    {
+     "id": "B5-G-SE_WG-001_O2",
+     "text": "0.801"
+    },
+    {
+     "id": "B5-G-SE_WG-001_O3",
+     "text": "0.112"
+    },
+    {
+     "id": "B5-G-SE_WG-001_O4",
+     "text": "0.890"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Se = wG; with S = 1, e = wG = 0.3 × 2.67 = 0.801.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-SE_WG-002",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Phase relationships",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A fully saturated soil has water content 15% and specific gravity of solids 2.7. Its void ratio is:",
+   "options": [
+    {
+     "id": "B5-G-SE_WG-002_O1",
+     "text": "0.203"
+    },
+    {
+     "id": "B5-G-SE_WG-002_O2",
+     "text": "0.405"
+    },
+    {
+     "id": "B5-G-SE_WG-002_O3",
+     "text": "0.056"
+    },
+    {
+     "id": "B5-G-SE_WG-002_O4",
+     "text": "1.800"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Se = wG; with S = 1, e = wG = 0.15 × 2.7 = 0.405.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-SE_WG-003",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Phase relationships",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A fully saturated soil has water content 18% and specific gravity of solids 2.65. Its void ratio is:",
+   "options": [
+    {
+     "id": "B5-G-SE_WG-003_O1",
+     "text": "0.477"
+    },
+    {
+     "id": "B5-G-SE_WG-003_O2",
+     "text": "0.068"
+    },
+    {
+     "id": "B5-G-SE_WG-003_O3",
+     "text": "1.472"
+    },
+    {
+     "id": "B5-G-SE_WG-003_O4",
+     "text": "0.238"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Se = wG; with S = 1, e = wG = 0.18 × 2.65 = 0.477.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-SE_WG-004",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Phase relationships",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A fully saturated soil has water content 15% and specific gravity of solids 2.72. Its void ratio is:",
+   "options": [
+    {
+     "id": "B5-G-SE_WG-004_O1",
+     "text": "0.204"
+    },
+    {
+     "id": "B5-G-SE_WG-004_O2",
+     "text": "0.408"
+    },
+    {
+     "id": "B5-G-SE_WG-004_O3",
+     "text": "0.055"
+    },
+    {
+     "id": "B5-G-SE_WG-004_O4",
+     "text": "1.813"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Se = wG; with S = 1, e = wG = 0.15 × 2.72 = 0.408.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-SE_WG-005",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Phase relationships",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A fully saturated soil has water content 22% and specific gravity of solids 2.65. Its void ratio is:",
+   "options": [
+    {
+     "id": "B5-G-SE_WG-005_O1",
+     "text": "0.291"
+    },
+    {
+     "id": "B5-G-SE_WG-005_O2",
+     "text": "0.083"
+    },
+    {
+     "id": "B5-G-SE_WG-005_O3",
+     "text": "0.583"
+    },
+    {
+     "id": "B5-G-SE_WG-005_O4",
+     "text": "1.205"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Se = wG; with S = 1, e = wG = 0.22 × 2.65 = 0.583.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-SE_WG-006",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Phase relationships",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A soil has water content 15%, G = 2.65 and void ratio 0.53. Its degree of saturation is:",
+   "options": [
+    {
+     "id": "B5-G-SE_WG-006_O1",
+     "text": "75.0%"
+    },
+    {
+     "id": "B5-G-SE_WG-006_O2",
+     "text": "15.0%"
+    },
+    {
+     "id": "B5-G-SE_WG-006_O3",
+     "text": "133.3%"
+    },
+    {
+     "id": "B5-G-SE_WG-006_O4",
+     "text": "39.8%"
+    }
+   ],
+   "answer": 0,
+   "explanation": "S = wG/e = 0.15×2.65/0.53 = 75.0%.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-SE_WG-007",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Phase relationships",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A soil has water content 15%, G = 2.65 and void ratio 0.5. Its degree of saturation is:",
+   "options": [
+    {
+     "id": "B5-G-SE_WG-007_O1",
+     "text": "79.5%"
+    },
+    {
+     "id": "B5-G-SE_WG-007_O2",
+     "text": "125.8%"
+    },
+    {
+     "id": "B5-G-SE_WG-007_O3",
+     "text": "39.8%"
+    },
+    {
+     "id": "B5-G-SE_WG-007_O4",
+     "text": "15.0%"
+    }
+   ],
+   "answer": 0,
+   "explanation": "S = wG/e = 0.15×2.65/0.5 = 79.5%.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-SE_WG-008",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Phase relationships",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A fully saturated soil has water content 25% and specific gravity of solids 2.7. Its void ratio is:",
+   "options": [
+    {
+     "id": "B5-G-SE_WG-008_O1",
+     "text": "1.080"
+    },
+    {
+     "id": "B5-G-SE_WG-008_O2",
+     "text": "0.675"
+    },
+    {
+     "id": "B5-G-SE_WG-008_O3",
+     "text": "0.338"
+    },
+    {
+     "id": "B5-G-SE_WG-008_O4",
+     "text": "0.093"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Se = wG; with S = 1, e = wG = 0.25 × 2.7 = 0.675.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-SE_WG-009",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Phase relationships",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A fully saturated soil has water content 18% and specific gravity of solids 2.67. Its void ratio is:",
+   "options": [
+    {
+     "id": "B5-G-SE_WG-009_O1",
+     "text": "0.240"
+    },
+    {
+     "id": "B5-G-SE_WG-009_O2",
+     "text": "1.483"
+    },
+    {
+     "id": "B5-G-SE_WG-009_O3",
+     "text": "0.481"
+    },
+    {
+     "id": "B5-G-SE_WG-009_O4",
+     "text": "0.067"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Se = wG; with S = 1, e = wG = 0.18 × 2.67 = 0.481.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-SE_WG-010",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Phase relationships",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A soil has water content 22%, G = 2.65 and void ratio 0.97. Its degree of saturation is:",
+   "options": [
+    {
+     "id": "B5-G-SE_WG-010_O1",
+     "text": "22.0%"
+    },
+    {
+     "id": "B5-G-SE_WG-010_O2",
+     "text": "50.0%"
+    },
+    {
+     "id": "B5-G-SE_WG-010_O3",
+     "text": "60.1%"
+    },
+    {
+     "id": "B5-G-SE_WG-010_O4",
+     "text": "58.3%"
+    }
+   ],
+   "answer": 2,
+   "explanation": "S = wG/e = 0.22×2.65/0.97 = 60.1%.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-SE_WG-011",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Phase relationships",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A fully saturated soil has water content 22% and specific gravity of solids 2.72. Its void ratio is:",
+   "options": [
+    {
+     "id": "B5-G-SE_WG-011_O1",
+     "text": "0.598"
+    },
+    {
+     "id": "B5-G-SE_WG-011_O2",
+     "text": "0.081"
+    },
+    {
+     "id": "B5-G-SE_WG-011_O3",
+     "text": "1.236"
+    },
+    {
+     "id": "B5-G-SE_WG-011_O4",
+     "text": "0.299"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Se = wG; with S = 1, e = wG = 0.22 × 2.72 = 0.598.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-SE_WG-012",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Phase relationships",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A soil has water content 25%, G = 2.67 and void ratio 1.11. Its degree of saturation is:",
+   "options": [
+    {
+     "id": "B5-G-SE_WG-012_O1",
+     "text": "25.0%"
+    },
+    {
+     "id": "B5-G-SE_WG-012_O2",
+     "text": "66.8%"
+    },
+    {
+     "id": "B5-G-SE_WG-012_O3",
+     "text": "60.1%"
+    },
+    {
+     "id": "B5-G-SE_WG-012_O4",
+     "text": "50.0%"
+    }
+   ],
+   "answer": 2,
+   "explanation": "S = wG/e = 0.25×2.67/1.11 = 60.1%.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-SE_WG-013",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Phase relationships",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A fully saturated soil has water content 30% and specific gravity of solids 2.72. Its void ratio is:",
+   "options": [
+    {
+     "id": "B5-G-SE_WG-013_O1",
+     "text": "0.110"
+    },
+    {
+     "id": "B5-G-SE_WG-013_O2",
+     "text": "0.408"
+    },
+    {
+     "id": "B5-G-SE_WG-013_O3",
+     "text": "0.907"
+    },
+    {
+     "id": "B5-G-SE_WG-013_O4",
+     "text": "0.816"
+    }
+   ],
+   "answer": 3,
+   "explanation": "Se = wG; with S = 1, e = wG = 0.3 × 2.72 = 0.816.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-SE_WG-014",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Phase relationships",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A soil has water content 18%, G = 2.65 and void ratio 0.8. Its degree of saturation is:",
+   "options": [
+    {
+     "id": "B5-G-SE_WG-014_O1",
+     "text": "59.6%"
+    },
+    {
+     "id": "B5-G-SE_WG-014_O2",
+     "text": "47.7%"
+    },
+    {
+     "id": "B5-G-SE_WG-014_O3",
+     "text": "50.0%"
+    },
+    {
+     "id": "B5-G-SE_WG-014_O4",
+     "text": "18.0%"
+    }
+   ],
+   "answer": 0,
+   "explanation": "S = wG/e = 0.18×2.65/0.8 = 59.6%.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-SE_WG-015",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Phase relationships",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A soil has water content 30%, G = 2.72 and void ratio 1.36. Its degree of saturation is:",
+   "options": [
+    {
+     "id": "B5-G-SE_WG-015_O1",
+     "text": "50.0%"
+    },
+    {
+     "id": "B5-G-SE_WG-015_O2",
+     "text": "30.0%"
+    },
+    {
+     "id": "B5-G-SE_WG-015_O3",
+     "text": "81.6%"
+    },
+    {
+     "id": "B5-G-SE_WG-015_O4",
+     "text": "60.0%"
+    }
+   ],
+   "answer": 3,
+   "explanation": "S = wG/e = 0.3×2.72/1.36 = 60.0%.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-SE_WG-016",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Phase relationships",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A fully saturated soil has water content 18% and specific gravity of solids 2.7. Its void ratio is:",
+   "options": [
+    {
+     "id": "B5-G-SE_WG-016_O1",
+     "text": "0.067"
+    },
+    {
+     "id": "B5-G-SE_WG-016_O2",
+     "text": "0.486"
+    },
+    {
+     "id": "B5-G-SE_WG-016_O3",
+     "text": "1.500"
+    },
+    {
+     "id": "B5-G-SE_WG-016_O4",
+     "text": "0.243"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Se = wG; with S = 1, e = wG = 0.18 × 2.7 = 0.486.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-SE_WG-017",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Phase relationships",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A soil has water content 30%, G = 2.67 and void ratio 1.33. Its degree of saturation is:",
+   "options": [
+    {
+     "id": "B5-G-SE_WG-017_O1",
+     "text": "60.2%"
+    },
+    {
+     "id": "B5-G-SE_WG-017_O2",
+     "text": "50.0%"
+    },
+    {
+     "id": "B5-G-SE_WG-017_O3",
+     "text": "80.1%"
+    },
+    {
+     "id": "B5-G-SE_WG-017_O4",
+     "text": "30.0%"
+    }
+   ],
+   "answer": 0,
+   "explanation": "S = wG/e = 0.3×2.67/1.33 = 60.2%.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-SE_WG-018",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Phase relationships",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A fully saturated soil has water content 15% and specific gravity of solids 2.65. Its void ratio is:",
+   "options": [
+    {
+     "id": "B5-G-SE_WG-018_O1",
+     "text": "0.057"
+    },
+    {
+     "id": "B5-G-SE_WG-018_O2",
+     "text": "0.199"
+    },
+    {
+     "id": "B5-G-SE_WG-018_O3",
+     "text": "0.397"
+    },
+    {
+     "id": "B5-G-SE_WG-018_O4",
+     "text": "1.767"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Se = wG; with S = 1, e = wG = 0.15 × 2.65 = 0.397.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-SE_WG-019",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Phase relationships",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A soil has water content 22%, G = 2.65 and void ratio 0.73. Its degree of saturation is:",
+   "options": [
+    {
+     "id": "B5-G-SE_WG-019_O1",
+     "text": "79.9%"
+    },
+    {
+     "id": "B5-G-SE_WG-019_O2",
+     "text": "58.3%"
+    },
+    {
+     "id": "B5-G-SE_WG-019_O3",
+     "text": "22.0%"
+    },
+    {
+     "id": "B5-G-SE_WG-019_O4",
+     "text": "125.2%"
+    }
+   ],
+   "answer": 0,
+   "explanation": "S = wG/e = 0.22×2.65/0.73 = 79.9%.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-SE_WG-020",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Phase relationships",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A soil has water content 22%, G = 2.67 and void ratio 0.78. Its degree of saturation is:",
+   "options": [
+    {
+     "id": "B5-G-SE_WG-020_O1",
+     "text": "22.0%"
+    },
+    {
+     "id": "B5-G-SE_WG-020_O2",
+     "text": "75.3%"
+    },
+    {
+     "id": "B5-G-SE_WG-020_O3",
+     "text": "132.8%"
+    },
+    {
+     "id": "B5-G-SE_WG-020_O4",
+     "text": "58.7%"
+    }
+   ],
+   "answer": 1,
+   "explanation": "S = wG/e = 0.22×2.67/0.78 = 75.3%.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-SE_WG-021",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Phase relationships",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A fully saturated soil has water content 20% and specific gravity of solids 2.67. Its void ratio is:",
+   "options": [
+    {
+     "id": "B5-G-SE_WG-021_O1",
+     "text": "0.534"
+    },
+    {
+     "id": "B5-G-SE_WG-021_O2",
+     "text": "1.335"
+    },
+    {
+     "id": "B5-G-SE_WG-021_O3",
+     "text": "0.267"
+    },
+    {
+     "id": "B5-G-SE_WG-021_O4",
+     "text": "0.075"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Se = wG; with S = 1, e = wG = 0.2 × 2.67 = 0.534.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-SE_WG-022",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Phase relationships",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A fully saturated soil has water content 15% and specific gravity of solids 2.67. Its void ratio is:",
+   "options": [
+    {
+     "id": "B5-G-SE_WG-022_O1",
+     "text": "1.780"
+    },
+    {
+     "id": "B5-G-SE_WG-022_O2",
+     "text": "0.400"
+    },
+    {
+     "id": "B5-G-SE_WG-022_O3",
+     "text": "0.200"
+    },
+    {
+     "id": "B5-G-SE_WG-022_O4",
+     "text": "0.056"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Se = wG; with S = 1, e = wG = 0.15 × 2.67 = 0.400.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-SE_WG-023",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Phase relationships",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A fully saturated soil has water content 30% and specific gravity of solids 2.65. Its void ratio is:",
+   "options": [
+    {
+     "id": "B5-G-SE_WG-023_O1",
+     "text": "0.113"
+    },
+    {
+     "id": "B5-G-SE_WG-023_O2",
+     "text": "0.795"
+    },
+    {
+     "id": "B5-G-SE_WG-023_O3",
+     "text": "0.397"
+    },
+    {
+     "id": "B5-G-SE_WG-023_O4",
+     "text": "0.883"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Se = wG; with S = 1, e = wG = 0.3 × 2.65 = 0.795.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-SE_WG-024",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Phase relationships",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A fully saturated soil has water content 20% and specific gravity of solids 2.65. Its void ratio is:",
+   "options": [
+    {
+     "id": "B5-G-SE_WG-024_O1",
+     "text": "0.265"
+    },
+    {
+     "id": "B5-G-SE_WG-024_O2",
+     "text": "0.075"
+    },
+    {
+     "id": "B5-G-SE_WG-024_O3",
+     "text": "1.325"
+    },
+    {
+     "id": "B5-G-SE_WG-024_O4",
+     "text": "0.530"
+    }
+   ],
+   "answer": 3,
+   "explanation": "Se = wG; with S = 1, e = wG = 0.2 × 2.65 = 0.530.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-SE_WG-025",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Phase relationships",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A fully saturated soil has water content 22% and specific gravity of solids 2.7. Its void ratio is:",
+   "options": [
+    {
+     "id": "B5-G-SE_WG-025_O1",
+     "text": "0.594"
+    },
+    {
+     "id": "B5-G-SE_WG-025_O2",
+     "text": "0.081"
+    },
+    {
+     "id": "B5-G-SE_WG-025_O3",
+     "text": "0.297"
+    },
+    {
+     "id": "B5-G-SE_WG-025_O4",
+     "text": "1.227"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Se = wG; with S = 1, e = wG = 0.22 × 2.7 = 0.594.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-DRY_UNIT-001",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Phase relationships",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A soil has bulk unit weight 17 kN/m³ and water content 10%. Its dry unit weight is:",
+   "options": [
+    {
+     "id": "B5-G-DRY_UNIT-001_O1",
+     "text": "15.45 kN/m³"
+    },
+    {
+     "id": "B5-G-DRY_UNIT-001_O2",
+     "text": "17.00 kN/m³"
+    },
+    {
+     "id": "B5-G-DRY_UNIT-001_O3",
+     "text": "15.30 kN/m³"
+    },
+    {
+     "id": "B5-G-DRY_UNIT-001_O4",
+     "text": "18.70 kN/m³"
+    }
+   ],
+   "answer": 0,
+   "explanation": "γd = γ/(1 + w) = 17/1.1 = 15.45 kN/m³.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-DRY_UNIT-002",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Phase relationships",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A soil has G = 2.7 and e = 0.8. Taking γw = 10 kN/m³, its dry unit weight is:",
+   "options": [
+    {
+     "id": "B5-G-DRY_UNIT-002_O1",
+     "text": "19.44 kN/m³"
+    },
+    {
+     "id": "B5-G-DRY_UNIT-002_O2",
+     "text": "9.44 kN/m³"
+    },
+    {
+     "id": "B5-G-DRY_UNIT-002_O3",
+     "text": "33.75 kN/m³"
+    },
+    {
+     "id": "B5-G-DRY_UNIT-002_O4",
+     "text": "15.00 kN/m³"
+    }
+   ],
+   "answer": 3,
+   "explanation": "γd = Gγw/(1 + e) = 2.7×10/1.8 = 15.00 kN/m³. (Saturated = (G + e)γw/(1 + e) = 19.44; submerged = (G − 1)γw/(1 + e).)",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-DRY_UNIT-003",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Phase relationships",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A soil has G = 2.7 and e = 0.6. Taking γw = 10 kN/m³, its dry unit weight is:",
+   "options": [
+    {
+     "id": "B5-G-DRY_UNIT-003_O1",
+     "text": "45.00 kN/m³"
+    },
+    {
+     "id": "B5-G-DRY_UNIT-003_O2",
+     "text": "16.88 kN/m³"
+    },
+    {
+     "id": "B5-G-DRY_UNIT-003_O3",
+     "text": "10.62 kN/m³"
+    },
+    {
+     "id": "B5-G-DRY_UNIT-003_O4",
+     "text": "20.62 kN/m³"
+    }
+   ],
+   "answer": 1,
+   "explanation": "γd = Gγw/(1 + e) = 2.7×10/1.6 = 16.88 kN/m³. (Saturated = (G + e)γw/(1 + e) = 20.62; submerged = (G − 1)γw/(1 + e).)",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-DRY_UNIT-004",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Phase relationships",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A soil has G = 2.65 and e = 0.7. Taking γw = 10 kN/m³, its dry unit weight is:",
+   "options": [
+    {
+     "id": "B5-G-DRY_UNIT-004_O1",
+     "text": "37.86 kN/m³"
+    },
+    {
+     "id": "B5-G-DRY_UNIT-004_O2",
+     "text": "9.71 kN/m³"
+    },
+    {
+     "id": "B5-G-DRY_UNIT-004_O3",
+     "text": "19.71 kN/m³"
+    },
+    {
+     "id": "B5-G-DRY_UNIT-004_O4",
+     "text": "15.59 kN/m³"
+    }
+   ],
+   "answer": 3,
+   "explanation": "γd = Gγw/(1 + e) = 2.65×10/1.7 = 15.59 kN/m³. (Saturated = (G + e)γw/(1 + e) = 19.71; submerged = (G − 1)γw/(1 + e).)",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-DRY_UNIT-005",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Phase relationships",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A soil has bulk unit weight 17 kN/m³ and water content 15%. Its dry unit weight is:",
+   "options": [
+    {
+     "id": "B5-G-DRY_UNIT-005_O1",
+     "text": "19.55 kN/m³"
+    },
+    {
+     "id": "B5-G-DRY_UNIT-005_O2",
+     "text": "14.45 kN/m³"
+    },
+    {
+     "id": "B5-G-DRY_UNIT-005_O3",
+     "text": "11.33 kN/m³"
+    },
+    {
+     "id": "B5-G-DRY_UNIT-005_O4",
+     "text": "14.78 kN/m³"
+    }
+   ],
+   "answer": 3,
+   "explanation": "γd = γ/(1 + w) = 17/1.15 = 14.78 kN/m³.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-DRY_UNIT-006",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Phase relationships",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A soil has G = 2.65 and e = 0.8. Taking γw = 10 kN/m³, its dry unit weight is:",
+   "options": [
+    {
+     "id": "B5-G-DRY_UNIT-006_O1",
+     "text": "33.12 kN/m³"
+    },
+    {
+     "id": "B5-G-DRY_UNIT-006_O2",
+     "text": "9.17 kN/m³"
+    },
+    {
+     "id": "B5-G-DRY_UNIT-006_O3",
+     "text": "14.72 kN/m³"
+    },
+    {
+     "id": "B5-G-DRY_UNIT-006_O4",
+     "text": "19.17 kN/m³"
+    }
+   ],
+   "answer": 2,
+   "explanation": "γd = Gγw/(1 + e) = 2.65×10/1.8 = 14.72 kN/m³. (Saturated = (G + e)γw/(1 + e) = 19.17; submerged = (G − 1)γw/(1 + e).)",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-DRY_UNIT-007",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Phase relationships",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A soil has bulk unit weight 20 kN/m³ and water content 15%. Its dry unit weight is:",
+   "options": [
+    {
+     "id": "B5-G-DRY_UNIT-007_O1",
+     "text": "17.00 kN/m³"
+    },
+    {
+     "id": "B5-G-DRY_UNIT-007_O2",
+     "text": "17.39 kN/m³"
+    },
+    {
+     "id": "B5-G-DRY_UNIT-007_O3",
+     "text": "13.33 kN/m³"
+    },
+    {
+     "id": "B5-G-DRY_UNIT-007_O4",
+     "text": "23.00 kN/m³"
+    }
+   ],
+   "answer": 1,
+   "explanation": "γd = γ/(1 + w) = 20/1.15 = 17.39 kN/m³.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-DRY_UNIT-008",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Phase relationships",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A soil has G = 2.7 and e = 0.7. Taking γw = 10 kN/m³, its dry unit weight is:",
+   "options": [
+    {
+     "id": "B5-G-DRY_UNIT-008_O1",
+     "text": "38.57 kN/m³"
+    },
+    {
+     "id": "B5-G-DRY_UNIT-008_O2",
+     "text": "15.88 kN/m³"
+    },
+    {
+     "id": "B5-G-DRY_UNIT-008_O3",
+     "text": "20.00 kN/m³"
+    },
+    {
+     "id": "B5-G-DRY_UNIT-008_O4",
+     "text": "10.00 kN/m³"
+    }
+   ],
+   "answer": 1,
+   "explanation": "γd = Gγw/(1 + e) = 2.7×10/1.7 = 15.88 kN/m³. (Saturated = (G + e)γw/(1 + e) = 20.00; submerged = (G − 1)γw/(1 + e).)",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-DRY_UNIT-009",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Phase relationships",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A soil has bulk unit weight 18 kN/m³ and water content 18%. Its dry unit weight is:",
+   "options": [
+    {
+     "id": "B5-G-DRY_UNIT-009_O1",
+     "text": "10.00 kN/m³"
+    },
+    {
+     "id": "B5-G-DRY_UNIT-009_O2",
+     "text": "14.76 kN/m³"
+    },
+    {
+     "id": "B5-G-DRY_UNIT-009_O3",
+     "text": "15.25 kN/m³"
+    },
+    {
+     "id": "B5-G-DRY_UNIT-009_O4",
+     "text": "21.24 kN/m³"
+    }
+   ],
+   "answer": 2,
+   "explanation": "γd = γ/(1 + w) = 18/1.18 = 15.25 kN/m³.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-DRY_UNIT-010",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Phase relationships",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A soil has G = 2.65 and e = 0.6. Taking γw = 10 kN/m³, its dry unit weight is:",
+   "options": [
+    {
+     "id": "B5-G-DRY_UNIT-010_O1",
+     "text": "16.56 kN/m³"
+    },
+    {
+     "id": "B5-G-DRY_UNIT-010_O2",
+     "text": "10.31 kN/m³"
+    },
+    {
+     "id": "B5-G-DRY_UNIT-010_O3",
+     "text": "44.17 kN/m³"
+    },
+    {
+     "id": "B5-G-DRY_UNIT-010_O4",
+     "text": "20.31 kN/m³"
+    }
+   ],
+   "answer": 0,
+   "explanation": "γd = Gγw/(1 + e) = 2.65×10/1.6 = 16.56 kN/m³. (Saturated = (G + e)γw/(1 + e) = 20.31; submerged = (G − 1)γw/(1 + e).)",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-DRY_UNIT-011",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Phase relationships",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A soil has bulk unit weight 19.5 kN/m³ and water content 12%. Its dry unit weight is:",
+   "options": [
+    {
+     "id": "B5-G-DRY_UNIT-011_O1",
+     "text": "17.41 kN/m³"
+    },
+    {
+     "id": "B5-G-DRY_UNIT-011_O2",
+     "text": "21.84 kN/m³"
+    },
+    {
+     "id": "B5-G-DRY_UNIT-011_O3",
+     "text": "17.16 kN/m³"
+    },
+    {
+     "id": "B5-G-DRY_UNIT-011_O4",
+     "text": "16.25 kN/m³"
+    }
+   ],
+   "answer": 0,
+   "explanation": "γd = γ/(1 + w) = 19.5/1.12 = 17.41 kN/m³.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-DRY_UNIT-012",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Phase relationships",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A soil has bulk unit weight 21 kN/m³ and water content 18%. Its dry unit weight is:",
+   "options": [
+    {
+     "id": "B5-G-DRY_UNIT-012_O1",
+     "text": "24.78 kN/m³"
+    },
+    {
+     "id": "B5-G-DRY_UNIT-012_O2",
+     "text": "17.80 kN/m³"
+    },
+    {
+     "id": "B5-G-DRY_UNIT-012_O3",
+     "text": "11.67 kN/m³"
+    },
+    {
+     "id": "B5-G-DRY_UNIT-012_O4",
+     "text": "17.22 kN/m³"
+    }
+   ],
+   "answer": 1,
+   "explanation": "γd = γ/(1 + w) = 21/1.18 = 17.80 kN/m³.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-DRY_UNIT-013",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Phase relationships",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A soil has bulk unit weight 19 kN/m³ and water content 18%. Its dry unit weight is:",
+   "options": [
+    {
+     "id": "B5-G-DRY_UNIT-013_O1",
+     "text": "15.58 kN/m³"
+    },
+    {
+     "id": "B5-G-DRY_UNIT-013_O2",
+     "text": "16.10 kN/m³"
+    },
+    {
+     "id": "B5-G-DRY_UNIT-013_O3",
+     "text": "10.56 kN/m³"
+    },
+    {
+     "id": "B5-G-DRY_UNIT-013_O4",
+     "text": "22.42 kN/m³"
+    }
+   ],
+   "answer": 1,
+   "explanation": "γd = γ/(1 + w) = 19/1.18 = 16.10 kN/m³.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-DRY_UNIT-014",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Phase relationships",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A soil has bulk unit weight 19.5 kN/m³ and water content 15%. Its dry unit weight is:",
+   "options": [
+    {
+     "id": "B5-G-DRY_UNIT-014_O1",
+     "text": "16.57 kN/m³"
+    },
+    {
+     "id": "B5-G-DRY_UNIT-014_O2",
+     "text": "16.96 kN/m³"
+    },
+    {
+     "id": "B5-G-DRY_UNIT-014_O3",
+     "text": "13.00 kN/m³"
+    },
+    {
+     "id": "B5-G-DRY_UNIT-014_O4",
+     "text": "22.42 kN/m³"
+    }
+   ],
+   "answer": 1,
+   "explanation": "γd = γ/(1 + w) = 19.5/1.15 = 16.96 kN/m³.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-DRY_UNIT-015",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Phase relationships",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A soil has bulk unit weight 18.5 kN/m³ and water content 20%. Its dry unit weight is:",
+   "options": [
+    {
+     "id": "B5-G-DRY_UNIT-015_O1",
+     "text": "15.42 kN/m³"
+    },
+    {
+     "id": "B5-G-DRY_UNIT-015_O2",
+     "text": "22.20 kN/m³"
+    },
+    {
+     "id": "B5-G-DRY_UNIT-015_O3",
+     "text": "9.25 kN/m³"
+    },
+    {
+     "id": "B5-G-DRY_UNIT-015_O4",
+     "text": "14.80 kN/m³"
+    }
+   ],
+   "answer": 0,
+   "explanation": "γd = γ/(1 + w) = 18.5/1.2 = 15.42 kN/m³.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-DRY_UNIT-016",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Phase relationships",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A soil has G = 2.65 and e = 0.5. Taking γw = 10 kN/m³, its dry unit weight is:",
+   "options": [
+    {
+     "id": "B5-G-DRY_UNIT-016_O1",
+     "text": "11.00 kN/m³"
+    },
+    {
+     "id": "B5-G-DRY_UNIT-016_O2",
+     "text": "21.00 kN/m³"
+    },
+    {
+     "id": "B5-G-DRY_UNIT-016_O3",
+     "text": "17.67 kN/m³"
+    },
+    {
+     "id": "B5-G-DRY_UNIT-016_O4",
+     "text": "53.00 kN/m³"
+    }
+   ],
+   "answer": 2,
+   "explanation": "γd = Gγw/(1 + e) = 2.65×10/1.5 = 17.67 kN/m³. (Saturated = (G + e)γw/(1 + e) = 21.00; submerged = (G − 1)γw/(1 + e).)",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-DRY_UNIT-017",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Phase relationships",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A soil has bulk unit weight 17 kN/m³ and water content 12%. Its dry unit weight is:",
+   "options": [
+    {
+     "id": "B5-G-DRY_UNIT-017_O1",
+     "text": "14.96 kN/m³"
+    },
+    {
+     "id": "B5-G-DRY_UNIT-017_O2",
+     "text": "15.18 kN/m³"
+    },
+    {
+     "id": "B5-G-DRY_UNIT-017_O3",
+     "text": "19.04 kN/m³"
+    },
+    {
+     "id": "B5-G-DRY_UNIT-017_O4",
+     "text": "14.17 kN/m³"
+    }
+   ],
+   "answer": 1,
+   "explanation": "γd = γ/(1 + w) = 17/1.12 = 15.18 kN/m³.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-DRY_UNIT-018",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Phase relationships",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A soil has bulk unit weight 18.5 kN/m³ and water content 15%. Its dry unit weight is:",
+   "options": [
+    {
+     "id": "B5-G-DRY_UNIT-018_O1",
+     "text": "15.72 kN/m³"
+    },
+    {
+     "id": "B5-G-DRY_UNIT-018_O2",
+     "text": "21.27 kN/m³"
+    },
+    {
+     "id": "B5-G-DRY_UNIT-018_O3",
+     "text": "12.33 kN/m³"
+    },
+    {
+     "id": "B5-G-DRY_UNIT-018_O4",
+     "text": "16.09 kN/m³"
+    }
+   ],
+   "answer": 3,
+   "explanation": "γd = γ/(1 + w) = 18.5/1.15 = 16.09 kN/m³.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-DRY_UNIT-019",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Phase relationships",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A soil has bulk unit weight 19 kN/m³ and water content 12%. Its dry unit weight is:",
+   "options": [
+    {
+     "id": "B5-G-DRY_UNIT-019_O1",
+     "text": "21.28 kN/m³"
+    },
+    {
+     "id": "B5-G-DRY_UNIT-019_O2",
+     "text": "16.72 kN/m³"
+    },
+    {
+     "id": "B5-G-DRY_UNIT-019_O3",
+     "text": "15.83 kN/m³"
+    },
+    {
+     "id": "B5-G-DRY_UNIT-019_O4",
+     "text": "16.96 kN/m³"
+    }
+   ],
+   "answer": 3,
+   "explanation": "γd = γ/(1 + w) = 19/1.12 = 16.96 kN/m³.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-DRY_UNIT-020",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Phase relationships",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A soil has bulk unit weight 20 kN/m³ and water content 20%. Its dry unit weight is:",
+   "options": [
+    {
+     "id": "B5-G-DRY_UNIT-020_O1",
+     "text": "24.00 kN/m³"
+    },
+    {
+     "id": "B5-G-DRY_UNIT-020_O2",
+     "text": "10.00 kN/m³"
+    },
+    {
+     "id": "B5-G-DRY_UNIT-020_O3",
+     "text": "16.00 kN/m³"
+    },
+    {
+     "id": "B5-G-DRY_UNIT-020_O4",
+     "text": "16.67 kN/m³"
+    }
+   ],
+   "answer": 3,
+   "explanation": "γd = γ/(1 + w) = 20/1.2 = 16.67 kN/m³.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-DRY_UNIT-021",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Phase relationships",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A soil has bulk unit weight 18 kN/m³ and water content 20%. Its dry unit weight is:",
+   "options": [
+    {
+     "id": "B5-G-DRY_UNIT-021_O1",
+     "text": "14.40 kN/m³"
+    },
+    {
+     "id": "B5-G-DRY_UNIT-021_O2",
+     "text": "15.00 kN/m³"
+    },
+    {
+     "id": "B5-G-DRY_UNIT-021_O3",
+     "text": "21.60 kN/m³"
+    },
+    {
+     "id": "B5-G-DRY_UNIT-021_O4",
+     "text": "9.00 kN/m³"
+    }
+   ],
+   "answer": 1,
+   "explanation": "γd = γ/(1 + w) = 18/1.2 = 15.00 kN/m³.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-DRY_UNIT-022",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Phase relationships",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A soil has bulk unit weight 19 kN/m³ and water content 10%. Its dry unit weight is:",
+   "options": [
+    {
+     "id": "B5-G-DRY_UNIT-022_O1",
+     "text": "20.90 kN/m³"
+    },
+    {
+     "id": "B5-G-DRY_UNIT-022_O2",
+     "text": "19.00 kN/m³"
+    },
+    {
+     "id": "B5-G-DRY_UNIT-022_O3",
+     "text": "17.27 kN/m³"
+    },
+    {
+     "id": "B5-G-DRY_UNIT-022_O4",
+     "text": "17.10 kN/m³"
+    }
+   ],
+   "answer": 2,
+   "explanation": "γd = γ/(1 + w) = 19/1.1 = 17.27 kN/m³.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-DRY_UNIT-023",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Phase relationships",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A soil has bulk unit weight 17 kN/m³ and water content 18%. Its dry unit weight is:",
+   "options": [
+    {
+     "id": "B5-G-DRY_UNIT-023_O1",
+     "text": "13.94 kN/m³"
+    },
+    {
+     "id": "B5-G-DRY_UNIT-023_O2",
+     "text": "14.41 kN/m³"
+    },
+    {
+     "id": "B5-G-DRY_UNIT-023_O3",
+     "text": "20.06 kN/m³"
+    },
+    {
+     "id": "B5-G-DRY_UNIT-023_O4",
+     "text": "9.44 kN/m³"
+    }
+   ],
+   "answer": 1,
+   "explanation": "γd = γ/(1 + w) = 17/1.18 = 14.41 kN/m³.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-DRY_UNIT-024",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Phase relationships",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A soil has bulk unit weight 20 kN/m³ and water content 10%. Its dry unit weight is:",
+   "options": [
+    {
+     "id": "B5-G-DRY_UNIT-024_O1",
+     "text": "18.00 kN/m³"
+    },
+    {
+     "id": "B5-G-DRY_UNIT-024_O2",
+     "text": "20.00 kN/m³"
+    },
+    {
+     "id": "B5-G-DRY_UNIT-024_O3",
+     "text": "18.18 kN/m³"
+    },
+    {
+     "id": "B5-G-DRY_UNIT-024_O4",
+     "text": "22.00 kN/m³"
+    }
+   ],
+   "answer": 2,
+   "explanation": "γd = γ/(1 + w) = 20/1.1 = 18.18 kN/m³.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-DRY_UNIT-025",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Phase relationships",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A soil has bulk unit weight 21 kN/m³ and water content 12%. Its dry unit weight is:",
+   "options": [
+    {
+     "id": "B5-G-DRY_UNIT-025_O1",
+     "text": "18.48 kN/m³"
+    },
+    {
+     "id": "B5-G-DRY_UNIT-025_O2",
+     "text": "18.75 kN/m³"
+    },
+    {
+     "id": "B5-G-DRY_UNIT-025_O3",
+     "text": "23.52 kN/m³"
+    },
+    {
+     "id": "B5-G-DRY_UNIT-025_O4",
+     "text": "17.50 kN/m³"
+    }
+   ],
+   "answer": 1,
+   "explanation": "γd = γ/(1 + w) = 21/1.12 = 18.75 kN/m³.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-LIMITS-001",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Consistency limits",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A clay has LL = 62%, PL = 16% and natural water content 37%. Its consistency index is:",
+   "options": [
+    {
+     "id": "B5-G-LIMITS-001_O1",
+     "text": "0.54"
+    },
+    {
+     "id": "B5-G-LIMITS-001_O2",
+     "text": "1.24"
+    },
+    {
+     "id": "B5-G-LIMITS-001_O3",
+     "text": "0.46"
+    },
+    {
+     "id": "B5-G-LIMITS-001_O4",
+     "text": "0.40"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Ic = (LL − w)/PI = (62 − 37)/46 = 0.54.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-LIMITS-002",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Consistency limits",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A clay has LL = 32%, PL = 20% and natural water content 24%. Its consistency index is:",
+   "options": [
+    {
+     "id": "B5-G-LIMITS-002_O1",
+     "text": "0.67"
+    },
+    {
+     "id": "B5-G-LIMITS-002_O2",
+     "text": "0.50"
+    },
+    {
+     "id": "B5-G-LIMITS-002_O3",
+     "text": "0.33"
+    },
+    {
+     "id": "B5-G-LIMITS-002_O4",
+     "text": "0.25"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Ic = (LL − w)/PI = (32 − 24)/12 = 0.67.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-LIMITS-003",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Consistency limits",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A clay has LL = 56%, PL = 38% and natural water content 55%. Its consistency index is:",
+   "options": [
+    {
+     "id": "B5-G-LIMITS-003_O1",
+     "text": "0.33"
+    },
+    {
+     "id": "B5-G-LIMITS-003_O2",
+     "text": "0.02"
+    },
+    {
+     "id": "B5-G-LIMITS-003_O3",
+     "text": "0.94"
+    },
+    {
+     "id": "B5-G-LIMITS-003_O4",
+     "text": "0.06"
+    }
+   ],
+   "answer": 3,
+   "explanation": "Ic = (LL − w)/PI = (56 − 55)/18 = 0.06.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-LIMITS-004",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Consistency limits",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A clay has LL = 52%, PL = 42% and natural water content 49%. Its liquidity index is:",
+   "options": [
+    {
+     "id": "B5-G-LIMITS-004_O1",
+     "text": "0.70"
+    },
+    {
+     "id": "B5-G-LIMITS-004_O2",
+     "text": "0.13"
+    },
+    {
+     "id": "B5-G-LIMITS-004_O3",
+     "text": "0.30"
+    },
+    {
+     "id": "B5-G-LIMITS-004_O4",
+     "text": "1.43"
+    }
+   ],
+   "answer": 0,
+   "explanation": "LI = (w − PL)/PI = (49 − 42)/10 = 0.70. Ic = (LL − w)/PI = 0.30; LI + Ic = 1.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-LIMITS-005",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Consistency limits",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A clay has LL = 32%, PL = 18% and natural water content 25%. Its liquidity index is:",
+   "options": [
+    {
+     "id": "B5-G-LIMITS-005_O1",
+     "text": "2.00"
+    },
+    {
+     "id": "B5-G-LIMITS-005_O2",
+     "text": "0.22"
+    },
+    {
+     "id": "B5-G-LIMITS-005_O3",
+     "text": "0.50"
+    },
+    {
+     "id": "B5-G-LIMITS-005_O4",
+     "text": "0.55"
+    }
+   ],
+   "answer": 2,
+   "explanation": "LI = (w − PL)/PI = (25 − 18)/14 = 0.50. Ic = (LL − w)/PI = 0.50; LI + Ic = 1.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-LIMITS-006",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Consistency limits",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A clay has LL = 30%, PL = 16% and natural water content 30%. Its liquidity index is:",
+   "options": [
+    {
+     "id": "B5-G-LIMITS-006_O1",
+     "text": "1.00"
+    },
+    {
+     "id": "B5-G-LIMITS-006_O2",
+     "text": "1.10"
+    },
+    {
+     "id": "B5-G-LIMITS-006_O3",
+     "text": "0.47"
+    },
+    {
+     "id": "B5-G-LIMITS-006_O4",
+     "text": "0.00"
+    }
+   ],
+   "answer": 0,
+   "explanation": "LI = (w − PL)/PI = (30 − 16)/14 = 1.00. Ic = (LL − w)/PI = 0.00; LI + Ic = 1.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-LIMITS-007",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Consistency limits",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A clay has liquid limit 70% and plastic limit 36%. Its plasticity index is:",
+   "options": [
+    {
+     "id": "B5-G-LIMITS-007_O1",
+     "text": "34%"
+    },
+    {
+     "id": "B5-G-LIMITS-007_O2",
+     "text": "51%"
+    },
+    {
+     "id": "B5-G-LIMITS-007_O3",
+     "text": "106%"
+    },
+    {
+     "id": "B5-G-LIMITS-007_O4",
+     "text": "53%"
+    }
+   ],
+   "answer": 0,
+   "explanation": "PI = LL − PL = 70 − 36 = 34%.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-LIMITS-008",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Consistency limits",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A clay has LL = 62%, PL = 45% and natural water content 53%. Its consistency index is:",
+   "options": [
+    {
+     "id": "B5-G-LIMITS-008_O1",
+     "text": "0.15"
+    },
+    {
+     "id": "B5-G-LIMITS-008_O2",
+     "text": "0.32"
+    },
+    {
+     "id": "B5-G-LIMITS-008_O3",
+     "text": "0.53"
+    },
+    {
+     "id": "B5-G-LIMITS-008_O4",
+     "text": "0.47"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Ic = (LL − w)/PI = (62 − 53)/17 = 0.53.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-LIMITS-009",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Consistency limits",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A clay has LL = 36%, PL = 27% and natural water content 33%. Its consistency index is:",
+   "options": [
+    {
+     "id": "B5-G-LIMITS-009_O1",
+     "text": "0.67"
+    },
+    {
+     "id": "B5-G-LIMITS-009_O2",
+     "text": "0.27"
+    },
+    {
+     "id": "B5-G-LIMITS-009_O3",
+     "text": "0.08"
+    },
+    {
+     "id": "B5-G-LIMITS-009_O4",
+     "text": "0.33"
+    }
+   ],
+   "answer": 3,
+   "explanation": "Ic = (LL − w)/PI = (36 − 33)/9 = 0.33.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-LIMITS-010",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Consistency limits",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A clay has LL = 66%, PL = 34% and natural water content 57%. Its liquidity index is:",
+   "options": [
+    {
+     "id": "B5-G-LIMITS-010_O1",
+     "text": "0.28"
+    },
+    {
+     "id": "B5-G-LIMITS-010_O2",
+     "text": "0.72"
+    },
+    {
+     "id": "B5-G-LIMITS-010_O3",
+     "text": "1.39"
+    },
+    {
+     "id": "B5-G-LIMITS-010_O4",
+     "text": "0.35"
+    }
+   ],
+   "answer": 1,
+   "explanation": "LI = (w − PL)/PI = (57 − 34)/32 = 0.72. Ic = (LL − w)/PI = 0.28; LI + Ic = 1.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-LIMITS-011",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Consistency limits",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A clay has liquid limit 64% and plastic limit 30%. Its plasticity index is:",
+   "options": [
+    {
+     "id": "B5-G-LIMITS-011_O1",
+     "text": "47%"
+    },
+    {
+     "id": "B5-G-LIMITS-011_O2",
+     "text": "37%"
+    },
+    {
+     "id": "B5-G-LIMITS-011_O3",
+     "text": "94%"
+    },
+    {
+     "id": "B5-G-LIMITS-011_O4",
+     "text": "34%"
+    }
+   ],
+   "answer": 3,
+   "explanation": "PI = LL − PL = 64 − 30 = 34%.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-LIMITS-012",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Consistency limits",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A clay has LL = 50%, PL = 41% and natural water content 50%. Its liquidity index is:",
+   "options": [
+    {
+     "id": "B5-G-LIMITS-012_O1",
+     "text": "1.10"
+    },
+    {
+     "id": "B5-G-LIMITS-012_O2",
+     "text": "0.00"
+    },
+    {
+     "id": "B5-G-LIMITS-012_O3",
+     "text": "1.00"
+    },
+    {
+     "id": "B5-G-LIMITS-012_O4",
+     "text": "0.18"
+    }
+   ],
+   "answer": 2,
+   "explanation": "LI = (w − PL)/PI = (50 − 41)/9 = 1.00. Ic = (LL − w)/PI = 0.00; LI + Ic = 1.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-LIMITS-013",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Consistency limits",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A clay has LL = 62%, PL = 31% and natural water content 32%. Its liquidity index is:",
+   "options": [
+    {
+     "id": "B5-G-LIMITS-013_O1",
+     "text": "0.02"
+    },
+    {
+     "id": "B5-G-LIMITS-013_O2",
+     "text": "0.97"
+    },
+    {
+     "id": "B5-G-LIMITS-013_O3",
+     "text": "31.00"
+    },
+    {
+     "id": "B5-G-LIMITS-013_O4",
+     "text": "0.03"
+    }
+   ],
+   "answer": 3,
+   "explanation": "LI = (w − PL)/PI = (32 − 31)/31 = 0.03. Ic = (LL − w)/PI = 0.97; LI + Ic = 1.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-LIMITS-014",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Consistency limits",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A clay has LL = 64%, PL = 31% and natural water content 44%. Its consistency index is:",
+   "options": [
+    {
+     "id": "B5-G-LIMITS-014_O1",
+     "text": "0.61"
+    },
+    {
+     "id": "B5-G-LIMITS-014_O2",
+     "text": "0.31"
+    },
+    {
+     "id": "B5-G-LIMITS-014_O3",
+     "text": "0.39"
+    },
+    {
+     "id": "B5-G-LIMITS-014_O4",
+     "text": "0.75"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Ic = (LL − w)/PI = (64 − 44)/33 = 0.61.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-LIMITS-015",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Consistency limits",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A clay has liquid limit 36% and plastic limit 26%. Its plasticity index is:",
+   "options": [
+    {
+     "id": "B5-G-LIMITS-015_O1",
+     "text": "72%"
+    },
+    {
+     "id": "B5-G-LIMITS-015_O2",
+     "text": "10%"
+    },
+    {
+     "id": "B5-G-LIMITS-015_O3",
+     "text": "31%"
+    },
+    {
+     "id": "B5-G-LIMITS-015_O4",
+     "text": "62%"
+    }
+   ],
+   "answer": 1,
+   "explanation": "PI = LL − PL = 36 − 26 = 10%.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-LIMITS-016",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Consistency limits",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A clay has LL = 40%, PL = 27% and natural water content 36%. Its consistency index is:",
+   "options": [
+    {
+     "id": "B5-G-LIMITS-016_O1",
+     "text": "0.10"
+    },
+    {
+     "id": "B5-G-LIMITS-016_O2",
+     "text": "0.36"
+    },
+    {
+     "id": "B5-G-LIMITS-016_O3",
+     "text": "0.69"
+    },
+    {
+     "id": "B5-G-LIMITS-016_O4",
+     "text": "0.31"
+    }
+   ],
+   "answer": 3,
+   "explanation": "Ic = (LL − w)/PI = (40 − 36)/13 = 0.31.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-LIMITS-017",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Consistency limits",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A clay has liquid limit 32% and plastic limit 18%. Its plasticity index is:",
+   "options": [
+    {
+     "id": "B5-G-LIMITS-017_O1",
+     "text": "50%"
+    },
+    {
+     "id": "B5-G-LIMITS-017_O2",
+     "text": "56%"
+    },
+    {
+     "id": "B5-G-LIMITS-017_O3",
+     "text": "14%"
+    },
+    {
+     "id": "B5-G-LIMITS-017_O4",
+     "text": "25%"
+    }
+   ],
+   "answer": 2,
+   "explanation": "PI = LL − PL = 32 − 18 = 14%.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-LIMITS-018",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Consistency limits",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A clay has liquid limit 46% and plastic limit 30%. Its plasticity index is:",
+   "options": [
+    {
+     "id": "B5-G-LIMITS-018_O1",
+     "text": "65%"
+    },
+    {
+     "id": "B5-G-LIMITS-018_O2",
+     "text": "38%"
+    },
+    {
+     "id": "B5-G-LIMITS-018_O3",
+     "text": "76%"
+    },
+    {
+     "id": "B5-G-LIMITS-018_O4",
+     "text": "16%"
+    }
+   ],
+   "answer": 3,
+   "explanation": "PI = LL − PL = 46 − 30 = 16%.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-LIMITS-019",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Consistency limits",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A clay has LL = 58%, PL = 47% and natural water content 48%. Its liquidity index is:",
+   "options": [
+    {
+     "id": "B5-G-LIMITS-019_O1",
+     "text": "0.02"
+    },
+    {
+     "id": "B5-G-LIMITS-019_O2",
+     "text": "11.00"
+    },
+    {
+     "id": "B5-G-LIMITS-019_O3",
+     "text": "0.91"
+    },
+    {
+     "id": "B5-G-LIMITS-019_O4",
+     "text": "0.09"
+    }
+   ],
+   "answer": 3,
+   "explanation": "LI = (w − PL)/PI = (48 − 47)/11 = 0.09. Ic = (LL − w)/PI = 0.91; LI + Ic = 1.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-LIMITS-020",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Consistency limits",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A clay has liquid limit 32% and plastic limit 21%. Its plasticity index is:",
+   "options": [
+    {
+     "id": "B5-G-LIMITS-020_O1",
+     "text": "26%"
+    },
+    {
+     "id": "B5-G-LIMITS-020_O2",
+     "text": "53%"
+    },
+    {
+     "id": "B5-G-LIMITS-020_O3",
+     "text": "66%"
+    },
+    {
+     "id": "B5-G-LIMITS-020_O4",
+     "text": "11%"
+    }
+   ],
+   "answer": 3,
+   "explanation": "PI = LL − PL = 32 − 21 = 11%.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-LIMITS-021",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Consistency limits",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A clay has LL = 70%, PL = 38% and natural water content 45%. Its consistency index is:",
+   "options": [
+    {
+     "id": "B5-G-LIMITS-021_O1",
+     "text": "0.71"
+    },
+    {
+     "id": "B5-G-LIMITS-021_O2",
+     "text": "0.36"
+    },
+    {
+     "id": "B5-G-LIMITS-021_O3",
+     "text": "0.22"
+    },
+    {
+     "id": "B5-G-LIMITS-021_O4",
+     "text": "0.78"
+    }
+   ],
+   "answer": 3,
+   "explanation": "Ic = (LL − w)/PI = (70 − 45)/32 = 0.78.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-LIMITS-022",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Consistency limits",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A clay has LL = 34%, PL = 17% and natural water content 29%. Its liquidity index is:",
+   "options": [
+    {
+     "id": "B5-G-LIMITS-022_O1",
+     "text": "0.71"
+    },
+    {
+     "id": "B5-G-LIMITS-022_O2",
+     "text": "0.35"
+    },
+    {
+     "id": "B5-G-LIMITS-022_O3",
+     "text": "1.42"
+    },
+    {
+     "id": "B5-G-LIMITS-022_O4",
+     "text": "0.29"
+    }
+   ],
+   "answer": 0,
+   "explanation": "LI = (w − PL)/PI = (29 − 17)/17 = 0.71. Ic = (LL − w)/PI = 0.29; LI + Ic = 1.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-LIMITS-023",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Consistency limits",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A clay has liquid limit 48% and plastic limit 22%. Its plasticity index is:",
+   "options": [
+    {
+     "id": "B5-G-LIMITS-023_O1",
+     "text": "35%"
+    },
+    {
+     "id": "B5-G-LIMITS-023_O2",
+     "text": "26%"
+    },
+    {
+     "id": "B5-G-LIMITS-023_O3",
+     "text": "70%"
+    },
+    {
+     "id": "B5-G-LIMITS-023_O4",
+     "text": "46%"
+    }
+   ],
+   "answer": 1,
+   "explanation": "PI = LL − PL = 48 − 22 = 26%.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-LIMITS-024",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Consistency limits",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A clay has liquid limit 44% and plastic limit 26%. Its plasticity index is:",
+   "options": [
+    {
+     "id": "B5-G-LIMITS-024_O1",
+     "text": "59%"
+    },
+    {
+     "id": "B5-G-LIMITS-024_O2",
+     "text": "18%"
+    },
+    {
+     "id": "B5-G-LIMITS-024_O3",
+     "text": "35%"
+    },
+    {
+     "id": "B5-G-LIMITS-024_O4",
+     "text": "70%"
+    }
+   ],
+   "answer": 1,
+   "explanation": "PI = LL − PL = 44 − 26 = 18%.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-LIMITS-025",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Consistency limits",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A clay has LL = 60%, PL = 22% and natural water content 50%. Its liquidity index is:",
+   "options": [
+    {
+     "id": "B5-G-LIMITS-025_O1",
+     "text": "0.47"
+    },
+    {
+     "id": "B5-G-LIMITS-025_O2",
+     "text": "0.26"
+    },
+    {
+     "id": "B5-G-LIMITS-025_O3",
+     "text": "0.74"
+    },
+    {
+     "id": "B5-G-LIMITS-025_O4",
+     "text": "1.36"
+    }
+   ],
+   "answer": 2,
+   "explanation": "LI = (w − PL)/PI = (50 − 22)/38 = 0.74. Ic = (LL − w)/PI = 0.26; LI + Ic = 1.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-CU-001",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Soil classification",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "For a sand, D10 = 0.15 mm, D30 = 0.45 mm and D60 = 1.35 mm. Its coefficient of uniformity is:",
+   "options": [
+    {
+     "id": "B5-G-CU-001_O1",
+     "text": "3.00"
+    },
+    {
+     "id": "B5-G-CU-001_O2",
+     "text": "9.90"
+    },
+    {
+     "id": "B5-G-CU-001_O3",
+     "text": "0.11"
+    },
+    {
+     "id": "B5-G-CU-001_O4",
+     "text": "9.00"
+    }
+   ],
+   "answer": 3,
+   "explanation": "Cu = D60/D10 = 1.35/0.15 = 9.00. Well-graded sand needs Cu > 6 and Cc between 1 and 3.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-CU-002",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Soil classification",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "For a sand, D10 = 0.1 mm, D30 = 0.2 mm and D60 = 0.3 mm. Its coefficient of uniformity is:",
+   "options": [
+    {
+     "id": "B5-G-CU-002_O1",
+     "text": "0.33"
+    },
+    {
+     "id": "B5-G-CU-002_O2",
+     "text": "2.00"
+    },
+    {
+     "id": "B5-G-CU-002_O3",
+     "text": "1.50"
+    },
+    {
+     "id": "B5-G-CU-002_O4",
+     "text": "3.00"
+    }
+   ],
+   "answer": 3,
+   "explanation": "Cu = D60/D10 = 0.3/0.1 = 3.00. Well-graded sand needs Cu > 6 and Cc between 1 and 3.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-CU-003",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Soil classification",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "For a soil, D10 = 0.08 mm, D30 = 0.12 mm and D60 = 0.3 mm. Its coefficient of curvature is:",
+   "options": [
+    {
+     "id": "B5-G-CU-003_O1",
+     "text": "0.60"
+    },
+    {
+     "id": "B5-G-CU-003_O2",
+     "text": "5.00"
+    },
+    {
+     "id": "B5-G-CU-003_O3",
+     "text": "1.67"
+    },
+    {
+     "id": "B5-G-CU-003_O4",
+     "text": "3.75"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Cc = D30²/(D10 × D60) = 0.12²/(0.08×0.3) = 0.60.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-CU-004",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Soil classification",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "For a sand, D10 = 0.08 mm, D30 = 0.16 mm and D60 = 0.32 mm. Its coefficient of uniformity is:",
+   "options": [
+    {
+     "id": "B5-G-CU-004_O1",
+     "text": "4.40"
+    },
+    {
+     "id": "B5-G-CU-004_O2",
+     "text": "2.00"
+    },
+    {
+     "id": "B5-G-CU-004_O3",
+     "text": "4.00"
+    },
+    {
+     "id": "B5-G-CU-004_O4",
+     "text": "0.25"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Cu = D60/D10 = 0.32/0.08 = 4.00. Well-graded sand needs Cu > 6 and Cc between 1 and 3.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-CU-005",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Soil classification",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "For a soil, D10 = 0.15 mm, D30 = 0.225 mm and D60 = 0.562 mm. Its coefficient of curvature is:",
+   "options": [
+    {
+     "id": "B5-G-CU-005_O1",
+     "text": "1.67"
+    },
+    {
+     "id": "B5-G-CU-005_O2",
+     "text": "2.67"
+    },
+    {
+     "id": "B5-G-CU-005_O3",
+     "text": "0.60"
+    },
+    {
+     "id": "B5-G-CU-005_O4",
+     "text": "3.75"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Cc = D30²/(D10 × D60) = 0.225²/(0.15×0.562) = 0.60.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-CU-006",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Soil classification",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "For a sand, D10 = 0.12 mm, D30 = 0.36 mm and D60 = 0.9 mm. Its coefficient of uniformity is:",
+   "options": [
+    {
+     "id": "B5-G-CU-006_O1",
+     "text": "0.13"
+    },
+    {
+     "id": "B5-G-CU-006_O2",
+     "text": "2.50"
+    },
+    {
+     "id": "B5-G-CU-006_O3",
+     "text": "3.00"
+    },
+    {
+     "id": "B5-G-CU-006_O4",
+     "text": "7.50"
+    }
+   ],
+   "answer": 3,
+   "explanation": "Cu = D60/D10 = 0.9/0.12 = 7.50. Well-graded sand needs Cu > 6 and Cc between 1 and 3.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-CU-007",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Soil classification",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "For a soil, D10 = 0.1 mm, D30 = 0.25 mm and D60 = 0.5 mm. Its coefficient of curvature is:",
+   "options": [
+    {
+     "id": "B5-G-CU-007_O1",
+     "text": "1.38"
+    },
+    {
+     "id": "B5-G-CU-007_O2",
+     "text": "1.25"
+    },
+    {
+     "id": "B5-G-CU-007_O3",
+     "text": "5.00"
+    },
+    {
+     "id": "B5-G-CU-007_O4",
+     "text": "0.80"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Cc = D30²/(D10 × D60) = 0.25²/(0.1×0.5) = 1.25.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-CU-008",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Soil classification",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "For a sand, D10 = 0.1 mm, D30 = 0.3 mm and D60 = 0.9 mm. Its coefficient of uniformity is:",
+   "options": [
+    {
+     "id": "B5-G-CU-008_O1",
+     "text": "9.90"
+    },
+    {
+     "id": "B5-G-CU-008_O2",
+     "text": "3.00"
+    },
+    {
+     "id": "B5-G-CU-008_O3",
+     "text": "9.00"
+    },
+    {
+     "id": "B5-G-CU-008_O4",
+     "text": "0.11"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Cu = D60/D10 = 0.9/0.1 = 9.00. Well-graded sand needs Cu > 6 and Cc between 1 and 3.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-CU-009",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Soil classification",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "For a sand, D10 = 0.2 mm, D30 = 0.4 mm and D60 = 1.2 mm. Its coefficient of uniformity is:",
+   "options": [
+    {
+     "id": "B5-G-CU-009_O1",
+     "text": "3.00"
+    },
+    {
+     "id": "B5-G-CU-009_O2",
+     "text": "2.00"
+    },
+    {
+     "id": "B5-G-CU-009_O3",
+     "text": "6.00"
+    },
+    {
+     "id": "B5-G-CU-009_O4",
+     "text": "0.17"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Cu = D60/D10 = 1.2/0.2 = 6.00. Well-graded sand needs Cu > 6 and Cc between 1 and 3.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-CU-010",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Soil classification",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "For a soil, D10 = 0.1 mm, D30 = 0.25 mm and D60 = 0.625 mm. Its coefficient of curvature is:",
+   "options": [
+    {
+     "id": "B5-G-CU-010_O1",
+     "text": "4.00"
+    },
+    {
+     "id": "B5-G-CU-010_O2",
+     "text": "6.25"
+    },
+    {
+     "id": "B5-G-CU-010_O3",
+     "text": "1.10"
+    },
+    {
+     "id": "B5-G-CU-010_O4",
+     "text": "1.00"
+    }
+   ],
+   "answer": 3,
+   "explanation": "Cc = D30²/(D10 × D60) = 0.25²/(0.1×0.625) = 1.00.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-CU-011",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Soil classification",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "For a sand, D10 = 0.08 mm, D30 = 0.12 mm and D60 = 0.36 mm. Its coefficient of uniformity is:",
+   "options": [
+    {
+     "id": "B5-G-CU-011_O1",
+     "text": "3.00"
+    },
+    {
+     "id": "B5-G-CU-011_O2",
+     "text": "0.22"
+    },
+    {
+     "id": "B5-G-CU-011_O3",
+     "text": "4.50"
+    },
+    {
+     "id": "B5-G-CU-011_O4",
+     "text": "1.50"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Cu = D60/D10 = 0.36/0.08 = 4.50. Well-graded sand needs Cu > 6 and Cc between 1 and 3.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-CU-012",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Soil classification",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "For a soil, D10 = 0.08 mm, D30 = 0.24 mm and D60 = 0.6 mm. Its coefficient of curvature is:",
+   "options": [
+    {
+     "id": "B5-G-CU-012_O1",
+     "text": "7.50"
+    },
+    {
+     "id": "B5-G-CU-012_O2",
+     "text": "1.20"
+    },
+    {
+     "id": "B5-G-CU-012_O3",
+     "text": "0.83"
+    },
+    {
+     "id": "B5-G-CU-012_O4",
+     "text": "5.00"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Cc = D30²/(D10 × D60) = 0.24²/(0.08×0.6) = 1.20.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-CU-013",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Soil classification",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "For a sand, D10 = 0.2 mm, D30 = 0.3 mm and D60 = 0.9 mm. Its coefficient of uniformity is:",
+   "options": [
+    {
+     "id": "B5-G-CU-013_O1",
+     "text": "4.50"
+    },
+    {
+     "id": "B5-G-CU-013_O2",
+     "text": "3.00"
+    },
+    {
+     "id": "B5-G-CU-013_O3",
+     "text": "1.50"
+    },
+    {
+     "id": "B5-G-CU-013_O4",
+     "text": "0.22"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Cu = D60/D10 = 0.9/0.2 = 4.50. Well-graded sand needs Cu > 6 and Cc between 1 and 3.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-CU-014",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Soil classification",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "For a soil, D10 = 0.1 mm, D30 = 0.15 mm and D60 = 0.225 mm. Its coefficient of curvature is:",
+   "options": [
+    {
+     "id": "B5-G-CU-014_O1",
+     "text": "1.00"
+    },
+    {
+     "id": "B5-G-CU-014_O2",
+     "text": "2.25"
+    },
+    {
+     "id": "B5-G-CU-014_O3",
+     "text": "1.10"
+    },
+    {
+     "id": "B5-G-CU-014_O4",
+     "text": "6.67"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Cc = D30²/(D10 × D60) = 0.15²/(0.1×0.225) = 1.00.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-CU-015",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Soil classification",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "For a soil, D10 = 0.12 mm, D30 = 0.18 mm and D60 = 0.27 mm. Its coefficient of curvature is:",
+   "options": [
+    {
+     "id": "B5-G-CU-015_O1",
+     "text": "2.25"
+    },
+    {
+     "id": "B5-G-CU-015_O2",
+     "text": "1.00"
+    },
+    {
+     "id": "B5-G-CU-015_O3",
+     "text": "1.10"
+    },
+    {
+     "id": "B5-G-CU-015_O4",
+     "text": "5.56"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Cc = D30²/(D10 × D60) = 0.18²/(0.12×0.27) = 1.00.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-CU-016",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Soil classification",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "For a soil, D10 = 0.12 mm, D30 = 0.36 mm and D60 = 0.54 mm. Its coefficient of curvature is:",
+   "options": [
+    {
+     "id": "B5-G-CU-016_O1",
+     "text": "5.56"
+    },
+    {
+     "id": "B5-G-CU-016_O2",
+     "text": "4.50"
+    },
+    {
+     "id": "B5-G-CU-016_O3",
+     "text": "0.50"
+    },
+    {
+     "id": "B5-G-CU-016_O4",
+     "text": "2.00"
+    }
+   ],
+   "answer": 3,
+   "explanation": "Cc = D30²/(D10 × D60) = 0.36²/(0.12×0.54) = 2.00.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-CU-017",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Soil classification",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "For a sand, D10 = 0.2 mm, D30 = 0.3 mm and D60 = 0.6 mm. Its coefficient of uniformity is:",
+   "options": [
+    {
+     "id": "B5-G-CU-017_O1",
+     "text": "3.00"
+    },
+    {
+     "id": "B5-G-CU-017_O2",
+     "text": "2.00"
+    },
+    {
+     "id": "B5-G-CU-017_O3",
+     "text": "1.50"
+    },
+    {
+     "id": "B5-G-CU-017_O4",
+     "text": "0.33"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Cu = D60/D10 = 0.6/0.2 = 3.00. Well-graded sand needs Cu > 6 and Cc between 1 and 3.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-CU-018",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Soil classification",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "For a soil, D10 = 0.08 mm, D30 = 0.12 mm and D60 = 0.24 mm. Its coefficient of curvature is:",
+   "options": [
+    {
+     "id": "B5-G-CU-018_O1",
+     "text": "1.33"
+    },
+    {
+     "id": "B5-G-CU-018_O2",
+     "text": "0.75"
+    },
+    {
+     "id": "B5-G-CU-018_O3",
+     "text": "3.00"
+    },
+    {
+     "id": "B5-G-CU-018_O4",
+     "text": "6.25"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Cc = D30²/(D10 × D60) = 0.12²/(0.08×0.24) = 0.75.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-CU-019",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Soil classification",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "For a sand, D10 = 0.15 mm, D30 = 0.375 mm and D60 = 0.938 mm. Its coefficient of uniformity is:",
+   "options": [
+    {
+     "id": "B5-G-CU-019_O1",
+     "text": "6.25"
+    },
+    {
+     "id": "B5-G-CU-019_O2",
+     "text": "0.16"
+    },
+    {
+     "id": "B5-G-CU-019_O3",
+     "text": "2.50"
+    },
+    {
+     "id": "B5-G-CU-019_O4",
+     "text": "6.88"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Cu = D60/D10 = 0.938/0.15 = 6.25. Well-graded sand needs Cu > 6 and Cc between 1 and 3.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-CU-020",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Soil classification",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "For a sand, D10 = 0.15 mm, D30 = 0.225 mm and D60 = 0.45 mm. Its coefficient of uniformity is:",
+   "options": [
+    {
+     "id": "B5-G-CU-020_O1",
+     "text": "0.33"
+    },
+    {
+     "id": "B5-G-CU-020_O2",
+     "text": "1.50"
+    },
+    {
+     "id": "B5-G-CU-020_O3",
+     "text": "3.00"
+    },
+    {
+     "id": "B5-G-CU-020_O4",
+     "text": "2.00"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Cu = D60/D10 = 0.45/0.15 = 3.00. Well-graded sand needs Cu > 6 and Cc between 1 and 3.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-CU-021",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Soil classification",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "For a soil, D10 = 0.2 mm, D30 = 0.4 mm and D60 = 0.8 mm. Its coefficient of curvature is:",
+   "options": [
+    {
+     "id": "B5-G-CU-021_O1",
+     "text": "2.50"
+    },
+    {
+     "id": "B5-G-CU-021_O2",
+     "text": "1.00"
+    },
+    {
+     "id": "B5-G-CU-021_O3",
+     "text": "1.10"
+    },
+    {
+     "id": "B5-G-CU-021_O4",
+     "text": "4.00"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Cc = D30²/(D10 × D60) = 0.4²/(0.2×0.8) = 1.00.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-CU-022",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Soil classification",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "For a soil, D10 = 0.1 mm, D30 = 0.25 mm and D60 = 0.375 mm. Its coefficient of curvature is:",
+   "options": [
+    {
+     "id": "B5-G-CU-022_O1",
+     "text": "1.67"
+    },
+    {
+     "id": "B5-G-CU-022_O2",
+     "text": "0.60"
+    },
+    {
+     "id": "B5-G-CU-022_O3",
+     "text": "6.67"
+    },
+    {
+     "id": "B5-G-CU-022_O4",
+     "text": "3.75"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Cc = D30²/(D10 × D60) = 0.25²/(0.1×0.375) = 1.67.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-CU-023",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Soil classification",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "For a soil, D10 = 0.12 mm, D30 = 0.24 mm and D60 = 0.36 mm. Its coefficient of curvature is:",
+   "options": [
+    {
+     "id": "B5-G-CU-023_O1",
+     "text": "3.00"
+    },
+    {
+     "id": "B5-G-CU-023_O2",
+     "text": "0.75"
+    },
+    {
+     "id": "B5-G-CU-023_O3",
+     "text": "1.33"
+    },
+    {
+     "id": "B5-G-CU-023_O4",
+     "text": "5.56"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Cc = D30²/(D10 × D60) = 0.24²/(0.12×0.36) = 1.33.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-CU-024",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Soil classification",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "For a soil, D10 = 0.2 mm, D30 = 0.3 mm and D60 = 0.45 mm. Its coefficient of curvature is:",
+   "options": [
+    {
+     "id": "B5-G-CU-024_O1",
+     "text": "1.10"
+    },
+    {
+     "id": "B5-G-CU-024_O2",
+     "text": "1.00"
+    },
+    {
+     "id": "B5-G-CU-024_O3",
+     "text": "3.33"
+    },
+    {
+     "id": "B5-G-CU-024_O4",
+     "text": "2.25"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Cc = D30²/(D10 × D60) = 0.3²/(0.2×0.45) = 1.00.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-CU-025",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Soil classification",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "For a sand, D10 = 0.12 mm, D30 = 0.3 mm and D60 = 0.9 mm. Its coefficient of uniformity is:",
+   "options": [
+    {
+     "id": "B5-G-CU-025_O1",
+     "text": "0.13"
+    },
+    {
+     "id": "B5-G-CU-025_O2",
+     "text": "3.00"
+    },
+    {
+     "id": "B5-G-CU-025_O3",
+     "text": "2.50"
+    },
+    {
+     "id": "B5-G-CU-025_O4",
+     "text": "7.50"
+    }
+   ],
+   "answer": 3,
+   "explanation": "Cu = D60/D10 = 0.9/0.12 = 7.50. Well-graded sand needs Cu > 6 and Cc between 1 and 3.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-KA-001",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Earth pressure",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A smooth vertical retaining wall 3 m high retains dry sand (φ = 30°, γ = 19 kN/m³) with a horizontal surface. The total active thrust per metre run is:",
+   "options": [
+    {
+     "id": "B5-G-KA-001_O1",
+     "text": "57.00 kN/m"
+    },
+    {
+     "id": "B5-G-KA-001_O2",
+     "text": "256.50 kN/m"
+    },
+    {
+     "id": "B5-G-KA-001_O3",
+     "text": "28.50 kN/m"
+    },
+    {
+     "id": "B5-G-KA-001_O4",
+     "text": "85.50 kN/m"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Ka = 1/3; Pa = ½ Ka γ H² = 0.5 × (1/3) × 19 × 3² = 28.50 kN/m, acting at H/3 above the base.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-KA-002",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Earth pressure",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "For a cohesionless backfill with φ = 20°, Rankine's coefficient of active earth pressure is:",
+   "options": [
+    {
+     "id": "B5-G-KA-002_O1",
+     "text": "2.040"
+    },
+    {
+     "id": "B5-G-KA-002_O2",
+     "text": "0.490"
+    },
+    {
+     "id": "B5-G-KA-002_O3",
+     "text": "0.658"
+    },
+    {
+     "id": "B5-G-KA-002_O4",
+     "text": "0.342"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Ka = (1 − sin φ)/(1 + sin φ) = tan²(45° − φ/2) = 0.490. Kp = 2.040; K0 (Jaky) = 1 − sin φ = 0.658.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-KA-003",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Earth pressure",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "For a cohesionless backfill with φ = 30°, Rankine's coefficient of active earth pressure is:",
+   "options": [
+    {
+     "id": "B5-G-KA-003_O1",
+     "text": "3.000"
+    },
+    {
+     "id": "B5-G-KA-003_O2",
+     "text": "0.500"
+    },
+    {
+     "id": "B5-G-KA-003_O3",
+     "text": "0.333"
+    },
+    {
+     "id": "B5-G-KA-003_O4",
+     "text": "0.367"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Ka = (1 − sin φ)/(1 + sin φ) = tan²(45° − φ/2) = 0.333. Kp = 3.000; K0 (Jaky) = 1 − sin φ = 0.500.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-KA-004",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Earth pressure",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "For a cohesionless backfill with φ = 25°, Rankine's coefficient of active earth pressure is:",
+   "options": [
+    {
+     "id": "B5-G-KA-004_O1",
+     "text": "0.577"
+    },
+    {
+     "id": "B5-G-KA-004_O2",
+     "text": "0.423"
+    },
+    {
+     "id": "B5-G-KA-004_O3",
+     "text": "2.464"
+    },
+    {
+     "id": "B5-G-KA-004_O4",
+     "text": "0.406"
+    }
+   ],
+   "answer": 3,
+   "explanation": "Ka = (1 − sin φ)/(1 + sin φ) = tan²(45° − φ/2) = 0.406. Kp = 2.464; K0 (Jaky) = 1 − sin φ = 0.577.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-KA-005",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Earth pressure",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A smooth vertical retaining wall 5 m high retains dry sand (φ = 30°, γ = 17 kN/m³) with a horizontal surface. The total active thrust per metre run is:",
+   "options": [
+    {
+     "id": "B5-G-KA-005_O1",
+     "text": "637.50 kN/m"
+    },
+    {
+     "id": "B5-G-KA-005_O2",
+     "text": "212.50 kN/m"
+    },
+    {
+     "id": "B5-G-KA-005_O3",
+     "text": "70.83 kN/m"
+    },
+    {
+     "id": "B5-G-KA-005_O4",
+     "text": "141.67 kN/m"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Ka = 1/3; Pa = ½ Ka γ H² = 0.5 × (1/3) × 17 × 5² = 70.83 kN/m, acting at H/3 above the base.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-KA-006",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Earth pressure",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "For a cohesionless backfill with φ = 35°, Rankine's coefficient of active earth pressure is:",
+   "options": [
+    {
+     "id": "B5-G-KA-006_O1",
+     "text": "0.271"
+    },
+    {
+     "id": "B5-G-KA-006_O2",
+     "text": "0.574"
+    },
+    {
+     "id": "B5-G-KA-006_O3",
+     "text": "3.690"
+    },
+    {
+     "id": "B5-G-KA-006_O4",
+     "text": "0.426"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Ka = (1 − sin φ)/(1 + sin φ) = tan²(45° − φ/2) = 0.271. Kp = 3.690; K0 (Jaky) = 1 − sin φ = 0.426.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-KA-007",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Earth pressure",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "For a cohesionless backfill with φ = 40°, Rankine's coefficient of active earth pressure is:",
+   "options": [
+    {
+     "id": "B5-G-KA-007_O1",
+     "text": "4.599"
+    },
+    {
+     "id": "B5-G-KA-007_O2",
+     "text": "0.357"
+    },
+    {
+     "id": "B5-G-KA-007_O3",
+     "text": "0.643"
+    },
+    {
+     "id": "B5-G-KA-007_O4",
+     "text": "0.217"
+    }
+   ],
+   "answer": 3,
+   "explanation": "Ka = (1 − sin φ)/(1 + sin φ) = tan²(45° − φ/2) = 0.217. Kp = 4.599; K0 (Jaky) = 1 − sin φ = 0.357.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-KA-008",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Earth pressure",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A smooth vertical retaining wall 3 m high retains dry sand (φ = 30°, γ = 17 kN/m³) with a horizontal surface. The total active thrust per metre run is:",
+   "options": [
+    {
+     "id": "B5-G-KA-008_O1",
+     "text": "25.50 kN/m"
+    },
+    {
+     "id": "B5-G-KA-008_O2",
+     "text": "76.50 kN/m"
+    },
+    {
+     "id": "B5-G-KA-008_O3",
+     "text": "51.00 kN/m"
+    },
+    {
+     "id": "B5-G-KA-008_O4",
+     "text": "229.50 kN/m"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Ka = 1/3; Pa = ½ Ka γ H² = 0.5 × (1/3) × 17 × 3² = 25.50 kN/m, acting at H/3 above the base.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-KA-009",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Earth pressure",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A smooth vertical retaining wall 5 m high retains dry sand (φ = 30°, γ = 18 kN/m³) with a horizontal surface. The total active thrust per metre run is:",
+   "options": [
+    {
+     "id": "B5-G-KA-009_O1",
+     "text": "675.00 kN/m"
+    },
+    {
+     "id": "B5-G-KA-009_O2",
+     "text": "75.00 kN/m"
+    },
+    {
+     "id": "B5-G-KA-009_O3",
+     "text": "150.00 kN/m"
+    },
+    {
+     "id": "B5-G-KA-009_O4",
+     "text": "225.00 kN/m"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Ka = 1/3; Pa = ½ Ka γ H² = 0.5 × (1/3) × 18 × 5² = 75.00 kN/m, acting at H/3 above the base.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-KA-010",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Earth pressure",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A smooth vertical retaining wall 4 m high retains dry sand (φ = 30°, γ = 17 kN/m³) with a horizontal surface. The total active thrust per metre run is:",
+   "options": [
+    {
+     "id": "B5-G-KA-010_O1",
+     "text": "45.33 kN/m"
+    },
+    {
+     "id": "B5-G-KA-010_O2",
+     "text": "408.00 kN/m"
+    },
+    {
+     "id": "B5-G-KA-010_O3",
+     "text": "90.67 kN/m"
+    },
+    {
+     "id": "B5-G-KA-010_O4",
+     "text": "136.00 kN/m"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Ka = 1/3; Pa = ½ Ka γ H² = 0.5 × (1/3) × 17 × 4² = 45.33 kN/m, acting at H/3 above the base.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-KA-011",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Earth pressure",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A smooth vertical retaining wall 3 m high retains dry sand (φ = 30°, γ = 18 kN/m³) with a horizontal surface. The total active thrust per metre run is:",
+   "options": [
+    {
+     "id": "B5-G-KA-011_O1",
+     "text": "81.00 kN/m"
+    },
+    {
+     "id": "B5-G-KA-011_O2",
+     "text": "27.00 kN/m"
+    },
+    {
+     "id": "B5-G-KA-011_O3",
+     "text": "54.00 kN/m"
+    },
+    {
+     "id": "B5-G-KA-011_O4",
+     "text": "243.00 kN/m"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Ka = 1/3; Pa = ½ Ka γ H² = 0.5 × (1/3) × 18 × 3² = 27.00 kN/m, acting at H/3 above the base.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-KA-012",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Earth pressure",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A smooth vertical retaining wall 6 m high retains dry sand (φ = 30°, γ = 19 kN/m³) with a horizontal surface. The total active thrust per metre run is:",
+   "options": [
+    {
+     "id": "B5-G-KA-012_O1",
+     "text": "228.00 kN/m"
+    },
+    {
+     "id": "B5-G-KA-012_O2",
+     "text": "1026.00 kN/m"
+    },
+    {
+     "id": "B5-G-KA-012_O3",
+     "text": "342.00 kN/m"
+    },
+    {
+     "id": "B5-G-KA-012_O4",
+     "text": "114.00 kN/m"
+    }
+   ],
+   "answer": 3,
+   "explanation": "Ka = 1/3; Pa = ½ Ka γ H² = 0.5 × (1/3) × 19 × 6² = 114.00 kN/m, acting at H/3 above the base.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-KA-013",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Earth pressure",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A smooth vertical retaining wall 4 m high retains dry sand (φ = 30°, γ = 18 kN/m³) with a horizontal surface. The total active thrust per metre run is:",
+   "options": [
+    {
+     "id": "B5-G-KA-013_O1",
+     "text": "48.00 kN/m"
+    },
+    {
+     "id": "B5-G-KA-013_O2",
+     "text": "144.00 kN/m"
+    },
+    {
+     "id": "B5-G-KA-013_O3",
+     "text": "96.00 kN/m"
+    },
+    {
+     "id": "B5-G-KA-013_O4",
+     "text": "432.00 kN/m"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Ka = 1/3; Pa = ½ Ka γ H² = 0.5 × (1/3) × 18 × 4² = 48.00 kN/m, acting at H/3 above the base.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-KA-014",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Earth pressure",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A smooth vertical retaining wall 5 m high retains dry sand (φ = 30°, γ = 20 kN/m³) with a horizontal surface. The total active thrust per metre run is:",
+   "options": [
+    {
+     "id": "B5-G-KA-014_O1",
+     "text": "250.00 kN/m"
+    },
+    {
+     "id": "B5-G-KA-014_O2",
+     "text": "166.67 kN/m"
+    },
+    {
+     "id": "B5-G-KA-014_O3",
+     "text": "83.33 kN/m"
+    },
+    {
+     "id": "B5-G-KA-014_O4",
+     "text": "750.00 kN/m"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Ka = 1/3; Pa = ½ Ka γ H² = 0.5 × (1/3) × 20 × 5² = 83.33 kN/m, acting at H/3 above the base.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-KA-015",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Earth pressure",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A smooth vertical retaining wall 5 m high retains dry sand (φ = 30°, γ = 16 kN/m³) with a horizontal surface. The total active thrust per metre run is:",
+   "options": [
+    {
+     "id": "B5-G-KA-015_O1",
+     "text": "133.33 kN/m"
+    },
+    {
+     "id": "B5-G-KA-015_O2",
+     "text": "66.67 kN/m"
+    },
+    {
+     "id": "B5-G-KA-015_O3",
+     "text": "600.00 kN/m"
+    },
+    {
+     "id": "B5-G-KA-015_O4",
+     "text": "200.00 kN/m"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Ka = 1/3; Pa = ½ Ka γ H² = 0.5 × (1/3) × 16 × 5² = 66.67 kN/m, acting at H/3 above the base.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-KA-016",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Earth pressure",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A smooth vertical retaining wall 6 m high retains dry sand (φ = 30°, γ = 18 kN/m³) with a horizontal surface. The total active thrust per metre run is:",
+   "options": [
+    {
+     "id": "B5-G-KA-016_O1",
+     "text": "972.00 kN/m"
+    },
+    {
+     "id": "B5-G-KA-016_O2",
+     "text": "108.00 kN/m"
+    },
+    {
+     "id": "B5-G-KA-016_O3",
+     "text": "324.00 kN/m"
+    },
+    {
+     "id": "B5-G-KA-016_O4",
+     "text": "216.00 kN/m"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Ka = 1/3; Pa = ½ Ka γ H² = 0.5 × (1/3) × 18 × 6² = 108.00 kN/m, acting at H/3 above the base.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-KA-017",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Earth pressure",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A smooth vertical retaining wall 6 m high retains dry sand (φ = 30°, γ = 17 kN/m³) with a horizontal surface. The total active thrust per metre run is:",
+   "options": [
+    {
+     "id": "B5-G-KA-017_O1",
+     "text": "204.00 kN/m"
+    },
+    {
+     "id": "B5-G-KA-017_O2",
+     "text": "918.00 kN/m"
+    },
+    {
+     "id": "B5-G-KA-017_O3",
+     "text": "306.00 kN/m"
+    },
+    {
+     "id": "B5-G-KA-017_O4",
+     "text": "102.00 kN/m"
+    }
+   ],
+   "answer": 3,
+   "explanation": "Ka = 1/3; Pa = ½ Ka γ H² = 0.5 × (1/3) × 17 × 6² = 102.00 kN/m, acting at H/3 above the base.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-KA-018",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Earth pressure",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A smooth vertical retaining wall 3 m high retains dry sand (φ = 30°, γ = 16 kN/m³) with a horizontal surface. The total active thrust per metre run is:",
+   "options": [
+    {
+     "id": "B5-G-KA-018_O1",
+     "text": "24.00 kN/m"
+    },
+    {
+     "id": "B5-G-KA-018_O2",
+     "text": "216.00 kN/m"
+    },
+    {
+     "id": "B5-G-KA-018_O3",
+     "text": "72.00 kN/m"
+    },
+    {
+     "id": "B5-G-KA-018_O4",
+     "text": "48.00 kN/m"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Ka = 1/3; Pa = ½ Ka γ H² = 0.5 × (1/3) × 16 × 3² = 24.00 kN/m, acting at H/3 above the base.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-KA-019",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Earth pressure",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A smooth vertical retaining wall 4 m high retains dry sand (φ = 30°, γ = 16 kN/m³) with a horizontal surface. The total active thrust per metre run is:",
+   "options": [
+    {
+     "id": "B5-G-KA-019_O1",
+     "text": "384.00 kN/m"
+    },
+    {
+     "id": "B5-G-KA-019_O2",
+     "text": "42.67 kN/m"
+    },
+    {
+     "id": "B5-G-KA-019_O3",
+     "text": "128.00 kN/m"
+    },
+    {
+     "id": "B5-G-KA-019_O4",
+     "text": "85.33 kN/m"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Ka = 1/3; Pa = ½ Ka γ H² = 0.5 × (1/3) × 16 × 4² = 42.67 kN/m, acting at H/3 above the base.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-KA-020",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Earth pressure",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A smooth vertical retaining wall 6 m high retains dry sand (φ = 30°, γ = 16 kN/m³) with a horizontal surface. The total active thrust per metre run is:",
+   "options": [
+    {
+     "id": "B5-G-KA-020_O1",
+     "text": "288.00 kN/m"
+    },
+    {
+     "id": "B5-G-KA-020_O2",
+     "text": "192.00 kN/m"
+    },
+    {
+     "id": "B5-G-KA-020_O3",
+     "text": "96.00 kN/m"
+    },
+    {
+     "id": "B5-G-KA-020_O4",
+     "text": "864.00 kN/m"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Ka = 1/3; Pa = ½ Ka γ H² = 0.5 × (1/3) × 16 × 6² = 96.00 kN/m, acting at H/3 above the base.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-KA-021",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Earth pressure",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A smooth vertical retaining wall 3 m high retains dry sand (φ = 30°, γ = 20 kN/m³) with a horizontal surface. The total active thrust per metre run is:",
+   "options": [
+    {
+     "id": "B5-G-KA-021_O1",
+     "text": "270.00 kN/m"
+    },
+    {
+     "id": "B5-G-KA-021_O2",
+     "text": "60.00 kN/m"
+    },
+    {
+     "id": "B5-G-KA-021_O3",
+     "text": "90.00 kN/m"
+    },
+    {
+     "id": "B5-G-KA-021_O4",
+     "text": "30.00 kN/m"
+    }
+   ],
+   "answer": 3,
+   "explanation": "Ka = 1/3; Pa = ½ Ka γ H² = 0.5 × (1/3) × 20 × 3² = 30.00 kN/m, acting at H/3 above the base.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-KA-022",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Earth pressure",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A smooth vertical retaining wall 4 m high retains dry sand (φ = 30°, γ = 20 kN/m³) with a horizontal surface. The total active thrust per metre run is:",
+   "options": [
+    {
+     "id": "B5-G-KA-022_O1",
+     "text": "480.00 kN/m"
+    },
+    {
+     "id": "B5-G-KA-022_O2",
+     "text": "160.00 kN/m"
+    },
+    {
+     "id": "B5-G-KA-022_O3",
+     "text": "53.33 kN/m"
+    },
+    {
+     "id": "B5-G-KA-022_O4",
+     "text": "106.67 kN/m"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Ka = 1/3; Pa = ½ Ka γ H² = 0.5 × (1/3) × 20 × 4² = 53.33 kN/m, acting at H/3 above the base.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-KA-023",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Earth pressure",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A smooth vertical retaining wall 5 m high retains dry sand (φ = 30°, γ = 19 kN/m³) with a horizontal surface. The total active thrust per metre run is:",
+   "options": [
+    {
+     "id": "B5-G-KA-023_O1",
+     "text": "712.50 kN/m"
+    },
+    {
+     "id": "B5-G-KA-023_O2",
+     "text": "158.33 kN/m"
+    },
+    {
+     "id": "B5-G-KA-023_O3",
+     "text": "79.17 kN/m"
+    },
+    {
+     "id": "B5-G-KA-023_O4",
+     "text": "237.50 kN/m"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Ka = 1/3; Pa = ½ Ka γ H² = 0.5 × (1/3) × 19 × 5² = 79.17 kN/m, acting at H/3 above the base.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-DARCY-001",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Permeability",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Water flows through a soil of permeability 5 × 10⁻⁴ m/s under a head loss of 2 m over a length of 25 m. For a cross-sectional area of 5 m², the discharge is:",
+   "options": [
+    {
+     "id": "B5-G-DARCY-001_O1",
+     "text": "5000.00 × 10⁻⁶ m³/s"
+    },
+    {
+     "id": "B5-G-DARCY-001_O2",
+     "text": "200.00 × 10⁻⁶ m³/s"
+    },
+    {
+     "id": "B5-G-DARCY-001_O3",
+     "text": "40.00 × 10⁻⁶ m³/s"
+    },
+    {
+     "id": "B5-G-DARCY-001_O4",
+     "text": "31250.00 × 10⁻⁶ m³/s"
+    }
+   ],
+   "answer": 1,
+   "explanation": "q = k i A = 5×10⁻⁴ × (2/25) × 5 = 200.00 × 10⁻⁶ m³/s.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-DARCY-002",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Permeability",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Water flows through a soil of permeability 2 × 10⁻⁴ m/s under a head loss of 4 m over a length of 30 m. For a cross-sectional area of 5 m², the discharge is:",
+   "options": [
+    {
+     "id": "B5-G-DARCY-002_O1",
+     "text": "7500.00 × 10⁻⁶ m³/s"
+    },
+    {
+     "id": "B5-G-DARCY-002_O2",
+     "text": "4000.00 × 10⁻⁶ m³/s"
+    },
+    {
+     "id": "B5-G-DARCY-002_O3",
+     "text": "133.33 × 10⁻⁶ m³/s"
+    },
+    {
+     "id": "B5-G-DARCY-002_O4",
+     "text": "26.67 × 10⁻⁶ m³/s"
+    }
+   ],
+   "answer": 2,
+   "explanation": "q = k i A = 2×10⁻⁴ × (4/30) × 5 = 133.33 × 10⁻⁶ m³/s.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-DARCY-003",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Permeability",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Water flows through a soil of permeability 2 × 10⁻⁴ m/s under a head loss of 5 m over a length of 15 m. For a cross-sectional area of 1 m², the discharge is:",
+   "options": [
+    {
+     "id": "B5-G-DARCY-003_O1",
+     "text": "73.33 × 10⁻⁶ m³/s"
+    },
+    {
+     "id": "B5-G-DARCY-003_O2",
+     "text": "1000.00 × 10⁻⁶ m³/s"
+    },
+    {
+     "id": "B5-G-DARCY-003_O3",
+     "text": "66.67 × 10⁻⁶ m³/s"
+    },
+    {
+     "id": "B5-G-DARCY-003_O4",
+     "text": "600.00 × 10⁻⁶ m³/s"
+    }
+   ],
+   "answer": 2,
+   "explanation": "q = k i A = 2×10⁻⁴ × (5/15) × 1 = 66.67 × 10⁻⁶ m³/s.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-DARCY-004",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Permeability",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Water flows through a soil of permeability 8 × 10⁻⁴ m/s under a head loss of 4 m over a length of 10 m. For a cross-sectional area of 2 m², the discharge is:",
+   "options": [
+    {
+     "id": "B5-G-DARCY-004_O1",
+     "text": "640.00 × 10⁻⁶ m³/s"
+    },
+    {
+     "id": "B5-G-DARCY-004_O2",
+     "text": "6400.00 × 10⁻⁶ m³/s"
+    },
+    {
+     "id": "B5-G-DARCY-004_O3",
+     "text": "4000.00 × 10⁻⁶ m³/s"
+    },
+    {
+     "id": "B5-G-DARCY-004_O4",
+     "text": "320.00 × 10⁻⁶ m³/s"
+    }
+   ],
+   "answer": 0,
+   "explanation": "q = k i A = 8×10⁻⁴ × (4/10) × 2 = 640.00 × 10⁻⁶ m³/s.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-DARCY-005",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Permeability",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Water flows through a soil of permeability 1 × 10⁻⁴ m/s under a head loss of 2 m over a length of 10 m. For a cross-sectional area of 10 m², the discharge is:",
+   "options": [
+    {
+     "id": "B5-G-DARCY-005_O1",
+     "text": "200.00 × 10⁻⁶ m³/s"
+    },
+    {
+     "id": "B5-G-DARCY-005_O2",
+     "text": "2000.00 × 10⁻⁶ m³/s"
+    },
+    {
+     "id": "B5-G-DARCY-005_O3",
+     "text": "5000.00 × 10⁻⁶ m³/s"
+    },
+    {
+     "id": "B5-G-DARCY-005_O4",
+     "text": "20.00 × 10⁻⁶ m³/s"
+    }
+   ],
+   "answer": 0,
+   "explanation": "q = k i A = 1×10⁻⁴ × (2/10) × 10 = 200.00 × 10⁻⁶ m³/s.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-DARCY-006",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Permeability",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Water flows through a soil of permeability 3 × 10⁻⁴ m/s under a head loss of 6 m over a length of 10 m. For a cross-sectional area of 2 m², the discharge is:",
+   "options": [
+    {
+     "id": "B5-G-DARCY-006_O1",
+     "text": "180.00 × 10⁻⁶ m³/s"
+    },
+    {
+     "id": "B5-G-DARCY-006_O2",
+     "text": "360.00 × 10⁻⁶ m³/s"
+    },
+    {
+     "id": "B5-G-DARCY-006_O3",
+     "text": "3600.00 × 10⁻⁶ m³/s"
+    },
+    {
+     "id": "B5-G-DARCY-006_O4",
+     "text": "1000.00 × 10⁻⁶ m³/s"
+    }
+   ],
+   "answer": 1,
+   "explanation": "q = k i A = 3×10⁻⁴ × (6/10) × 2 = 360.00 × 10⁻⁶ m³/s.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-DARCY-007",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Permeability",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Water flows through a soil of permeability 5 × 10⁻⁴ m/s under a head loss of 4 m over a length of 15 m. For a cross-sectional area of 10 m², the discharge is:",
+   "options": [
+    {
+     "id": "B5-G-DARCY-007_O1",
+     "text": "1333.33 × 10⁻⁶ m³/s"
+    },
+    {
+     "id": "B5-G-DARCY-007_O2",
+     "text": "18750.00 × 10⁻⁶ m³/s"
+    },
+    {
+     "id": "B5-G-DARCY-007_O3",
+     "text": "133.33 × 10⁻⁶ m³/s"
+    },
+    {
+     "id": "B5-G-DARCY-007_O4",
+     "text": "20000.00 × 10⁻⁶ m³/s"
+    }
+   ],
+   "answer": 0,
+   "explanation": "q = k i A = 5×10⁻⁴ × (4/15) × 10 = 1333.33 × 10⁻⁶ m³/s.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-DARCY-008",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Permeability",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Water flows through a soil of permeability 5 × 10⁻⁴ m/s under a head loss of 6 m over a length of 25 m. For a cross-sectional area of 5 m², the discharge is:",
+   "options": [
+    {
+     "id": "B5-G-DARCY-008_O1",
+     "text": "120.00 × 10⁻⁶ m³/s"
+    },
+    {
+     "id": "B5-G-DARCY-008_O2",
+     "text": "10416.67 × 10⁻⁶ m³/s"
+    },
+    {
+     "id": "B5-G-DARCY-008_O3",
+     "text": "15000.00 × 10⁻⁶ m³/s"
+    },
+    {
+     "id": "B5-G-DARCY-008_O4",
+     "text": "600.00 × 10⁻⁶ m³/s"
+    }
+   ],
+   "answer": 3,
+   "explanation": "q = k i A = 5×10⁻⁴ × (6/25) × 5 = 600.00 × 10⁻⁶ m³/s.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-DARCY-009",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Permeability",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Water flows through a soil of permeability 3 × 10⁻⁴ m/s under a head loss of 3 m over a length of 30 m. For a cross-sectional area of 10 m², the discharge is:",
+   "options": [
+    {
+     "id": "B5-G-DARCY-009_O1",
+     "text": "30.00 × 10⁻⁶ m³/s"
+    },
+    {
+     "id": "B5-G-DARCY-009_O2",
+     "text": "300.00 × 10⁻⁶ m³/s"
+    },
+    {
+     "id": "B5-G-DARCY-009_O3",
+     "text": "30000.00 × 10⁻⁶ m³/s"
+    },
+    {
+     "id": "B5-G-DARCY-009_O4",
+     "text": "9000.00 × 10⁻⁶ m³/s"
+    }
+   ],
+   "answer": 1,
+   "explanation": "q = k i A = 3×10⁻⁴ × (3/30) × 10 = 300.00 × 10⁻⁶ m³/s.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-DARCY-010",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Permeability",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Water flows through a soil of permeability 1 × 10⁻⁴ m/s under a head loss of 5 m over a length of 25 m. For a cross-sectional area of 1 m², the discharge is:",
+   "options": [
+    {
+     "id": "B5-G-DARCY-010_O1",
+     "text": "18.00 × 10⁻⁶ m³/s"
+    },
+    {
+     "id": "B5-G-DARCY-010_O2",
+     "text": "500.00 × 10⁻⁶ m³/s"
+    },
+    {
+     "id": "B5-G-DARCY-010_O3",
+     "text": "22.00 × 10⁻⁶ m³/s"
+    },
+    {
+     "id": "B5-G-DARCY-010_O4",
+     "text": "20.00 × 10⁻⁶ m³/s"
+    }
+   ],
+   "answer": 3,
+   "explanation": "q = k i A = 1×10⁻⁴ × (5/25) × 1 = 20.00 × 10⁻⁶ m³/s.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-DARCY-011",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Permeability",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Water flows through a soil of permeability 8 × 10⁻⁴ m/s under a head loss of 4 m over a length of 10 m. For a cross-sectional area of 5 m², the discharge is:",
+   "options": [
+    {
+     "id": "B5-G-DARCY-011_O1",
+     "text": "16000.00 × 10⁻⁶ m³/s"
+    },
+    {
+     "id": "B5-G-DARCY-011_O2",
+     "text": "1600.00 × 10⁻⁶ m³/s"
+    },
+    {
+     "id": "B5-G-DARCY-011_O3",
+     "text": "320.00 × 10⁻⁶ m³/s"
+    },
+    {
+     "id": "B5-G-DARCY-011_O4",
+     "text": "10000.00 × 10⁻⁶ m³/s"
+    }
+   ],
+   "answer": 1,
+   "explanation": "q = k i A = 8×10⁻⁴ × (4/10) × 5 = 1600.00 × 10⁻⁶ m³/s.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-DARCY-012",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Permeability",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Water flows through a soil of permeability 1 × 10⁻⁴ m/s under a head loss of 4 m over a length of 20 m. For a cross-sectional area of 10 m², the discharge is:",
+   "options": [
+    {
+     "id": "B5-G-DARCY-012_O1",
+     "text": "4000.00 × 10⁻⁶ m³/s"
+    },
+    {
+     "id": "B5-G-DARCY-012_O2",
+     "text": "5000.00 × 10⁻⁶ m³/s"
+    },
+    {
+     "id": "B5-G-DARCY-012_O3",
+     "text": "200.00 × 10⁻⁶ m³/s"
+    },
+    {
+     "id": "B5-G-DARCY-012_O4",
+     "text": "20.00 × 10⁻⁶ m³/s"
+    }
+   ],
+   "answer": 2,
+   "explanation": "q = k i A = 1×10⁻⁴ × (4/20) × 10 = 200.00 × 10⁻⁶ m³/s.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-DARCY-013",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Permeability",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Water flows through a soil of permeability 1 × 10⁻⁴ m/s under a head loss of 4 m over a length of 10 m. For a cross-sectional area of 2 m², the discharge is:",
+   "options": [
+    {
+     "id": "B5-G-DARCY-013_O1",
+     "text": "80.00 × 10⁻⁶ m³/s"
+    },
+    {
+     "id": "B5-G-DARCY-013_O2",
+     "text": "800.00 × 10⁻⁶ m³/s"
+    },
+    {
+     "id": "B5-G-DARCY-013_O3",
+     "text": "40.00 × 10⁻⁶ m³/s"
+    },
+    {
+     "id": "B5-G-DARCY-013_O4",
+     "text": "500.00 × 10⁻⁶ m³/s"
+    }
+   ],
+   "answer": 0,
+   "explanation": "q = k i A = 1×10⁻⁴ × (4/10) × 2 = 80.00 × 10⁻⁶ m³/s.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-DARCY-014",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Permeability",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Water flows through a soil of permeability 8 × 10⁻⁴ m/s under a head loss of 5 m over a length of 25 m. For a cross-sectional area of 5 m², the discharge is:",
+   "options": [
+    {
+     "id": "B5-G-DARCY-014_O1",
+     "text": "800.00 × 10⁻⁶ m³/s"
+    },
+    {
+     "id": "B5-G-DARCY-014_O2",
+     "text": "880.00 × 10⁻⁶ m³/s"
+    },
+    {
+     "id": "B5-G-DARCY-014_O3",
+     "text": "160.00 × 10⁻⁶ m³/s"
+    },
+    {
+     "id": "B5-G-DARCY-014_O4",
+     "text": "20000.00 × 10⁻⁶ m³/s"
+    }
+   ],
+   "answer": 0,
+   "explanation": "q = k i A = 8×10⁻⁴ × (5/25) × 5 = 800.00 × 10⁻⁶ m³/s.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-DARCY-015",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Permeability",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Water flows through a soil of permeability 3 × 10⁻⁴ m/s under a head loss of 4 m over a length of 25 m. For a cross-sectional area of 2 m², the discharge is:",
+   "options": [
+    {
+     "id": "B5-G-DARCY-015_O1",
+     "text": "48.00 × 10⁻⁶ m³/s"
+    },
+    {
+     "id": "B5-G-DARCY-015_O2",
+     "text": "2400.00 × 10⁻⁶ m³/s"
+    },
+    {
+     "id": "B5-G-DARCY-015_O3",
+     "text": "3750.00 × 10⁻⁶ m³/s"
+    },
+    {
+     "id": "B5-G-DARCY-015_O4",
+     "text": "96.00 × 10⁻⁶ m³/s"
+    }
+   ],
+   "answer": 3,
+   "explanation": "q = k i A = 3×10⁻⁴ × (4/25) × 2 = 96.00 × 10⁻⁶ m³/s.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-DARCY-016",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Permeability",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Water flows through a soil of permeability 2 × 10⁻⁴ m/s under a head loss of 2 m over a length of 30 m. For a cross-sectional area of 2 m², the discharge is:",
+   "options": [
+    {
+     "id": "B5-G-DARCY-016_O1",
+     "text": "800.00 × 10⁻⁶ m³/s"
+    },
+    {
+     "id": "B5-G-DARCY-016_O2",
+     "text": "26.67 × 10⁻⁶ m³/s"
+    },
+    {
+     "id": "B5-G-DARCY-016_O3",
+     "text": "13.33 × 10⁻⁶ m³/s"
+    },
+    {
+     "id": "B5-G-DARCY-016_O4",
+     "text": "6000.00 × 10⁻⁶ m³/s"
+    }
+   ],
+   "answer": 1,
+   "explanation": "q = k i A = 2×10⁻⁴ × (2/30) × 2 = 26.67 × 10⁻⁶ m³/s.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-DARCY-017",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Permeability",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Water flows through a soil of permeability 3 × 10⁻⁴ m/s under a head loss of 4 m over a length of 10 m. For a cross-sectional area of 1 m², the discharge is:",
+   "options": [
+    {
+     "id": "B5-G-DARCY-017_O1",
+     "text": "120.00 × 10⁻⁶ m³/s"
+    },
+    {
+     "id": "B5-G-DARCY-017_O2",
+     "text": "132.00 × 10⁻⁶ m³/s"
+    },
+    {
+     "id": "B5-G-DARCY-017_O3",
+     "text": "750.00 × 10⁻⁶ m³/s"
+    },
+    {
+     "id": "B5-G-DARCY-017_O4",
+     "text": "1200.00 × 10⁻⁶ m³/s"
+    }
+   ],
+   "answer": 0,
+   "explanation": "q = k i A = 3×10⁻⁴ × (4/10) × 1 = 120.00 × 10⁻⁶ m³/s.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-DARCY-018",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Permeability",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Water flows through a soil of permeability 2 × 10⁻⁴ m/s under a head loss of 3 m over a length of 15 m. For a cross-sectional area of 5 m², the discharge is:",
+   "options": [
+    {
+     "id": "B5-G-DARCY-018_O1",
+     "text": "40.00 × 10⁻⁶ m³/s"
+    },
+    {
+     "id": "B5-G-DARCY-018_O2",
+     "text": "3000.00 × 10⁻⁶ m³/s"
+    },
+    {
+     "id": "B5-G-DARCY-018_O3",
+     "text": "5000.00 × 10⁻⁶ m³/s"
+    },
+    {
+     "id": "B5-G-DARCY-018_O4",
+     "text": "200.00 × 10⁻⁶ m³/s"
+    }
+   ],
+   "answer": 3,
+   "explanation": "q = k i A = 2×10⁻⁴ × (3/15) × 5 = 200.00 × 10⁻⁶ m³/s.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-DARCY-019",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Permeability",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Water flows through a soil of permeability 5 × 10⁻⁴ m/s under a head loss of 6 m over a length of 25 m. For a cross-sectional area of 10 m², the discharge is:",
+   "options": [
+    {
+     "id": "B5-G-DARCY-019_O1",
+     "text": "1200.00 × 10⁻⁶ m³/s"
+    },
+    {
+     "id": "B5-G-DARCY-019_O2",
+     "text": "20833.33 × 10⁻⁶ m³/s"
+    },
+    {
+     "id": "B5-G-DARCY-019_O3",
+     "text": "30000.00 × 10⁻⁶ m³/s"
+    },
+    {
+     "id": "B5-G-DARCY-019_O4",
+     "text": "120.00 × 10⁻⁶ m³/s"
+    }
+   ],
+   "answer": 0,
+   "explanation": "q = k i A = 5×10⁻⁴ × (6/25) × 10 = 1200.00 × 10⁻⁶ m³/s.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-DARCY-020",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Permeability",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Water flows through a soil of permeability 8 × 10⁻⁴ m/s under a head loss of 3 m over a length of 10 m. For a cross-sectional area of 1 m², the discharge is:",
+   "options": [
+    {
+     "id": "B5-G-DARCY-020_O1",
+     "text": "264.00 × 10⁻⁶ m³/s"
+    },
+    {
+     "id": "B5-G-DARCY-020_O2",
+     "text": "2400.00 × 10⁻⁶ m³/s"
+    },
+    {
+     "id": "B5-G-DARCY-020_O3",
+     "text": "240.00 × 10⁻⁶ m³/s"
+    },
+    {
+     "id": "B5-G-DARCY-020_O4",
+     "text": "2666.67 × 10⁻⁶ m³/s"
+    }
+   ],
+   "answer": 2,
+   "explanation": "q = k i A = 8×10⁻⁴ × (3/10) × 1 = 240.00 × 10⁻⁶ m³/s.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-DARCY-021",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Permeability",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Water flows through a soil of permeability 8 × 10⁻⁴ m/s under a head loss of 3 m over a length of 10 m. For a cross-sectional area of 2 m², the discharge is:",
+   "options": [
+    {
+     "id": "B5-G-DARCY-021_O1",
+     "text": "480.00 × 10⁻⁶ m³/s"
+    },
+    {
+     "id": "B5-G-DARCY-021_O2",
+     "text": "5333.33 × 10⁻⁶ m³/s"
+    },
+    {
+     "id": "B5-G-DARCY-021_O3",
+     "text": "240.00 × 10⁻⁶ m³/s"
+    },
+    {
+     "id": "B5-G-DARCY-021_O4",
+     "text": "4800.00 × 10⁻⁶ m³/s"
+    }
+   ],
+   "answer": 0,
+   "explanation": "q = k i A = 8×10⁻⁴ × (3/10) × 2 = 480.00 × 10⁻⁶ m³/s.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-DARCY-022",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Permeability",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Water flows through a soil of permeability 5 × 10⁻⁴ m/s under a head loss of 2 m over a length of 10 m. For a cross-sectional area of 1 m², the discharge is:",
+   "options": [
+    {
+     "id": "B5-G-DARCY-022_O1",
+     "text": "1000.00 × 10⁻⁶ m³/s"
+    },
+    {
+     "id": "B5-G-DARCY-022_O2",
+     "text": "110.00 × 10⁻⁶ m³/s"
+    },
+    {
+     "id": "B5-G-DARCY-022_O3",
+     "text": "2500.00 × 10⁻⁶ m³/s"
+    },
+    {
+     "id": "B5-G-DARCY-022_O4",
+     "text": "100.00 × 10⁻⁶ m³/s"
+    }
+   ],
+   "answer": 3,
+   "explanation": "q = k i A = 5×10⁻⁴ × (2/10) × 1 = 100.00 × 10⁻⁶ m³/s.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-DARCY-023",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Permeability",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Water flows through a soil of permeability 2 × 10⁻⁴ m/s under a head loss of 5 m over a length of 25 m. For a cross-sectional area of 10 m², the discharge is:",
+   "options": [
+    {
+     "id": "B5-G-DARCY-023_O1",
+     "text": "440.00 × 10⁻⁶ m³/s"
+    },
+    {
+     "id": "B5-G-DARCY-023_O2",
+     "text": "400.00 × 10⁻⁶ m³/s"
+    },
+    {
+     "id": "B5-G-DARCY-023_O3",
+     "text": "10000.00 × 10⁻⁶ m³/s"
+    },
+    {
+     "id": "B5-G-DARCY-023_O4",
+     "text": "40.00 × 10⁻⁶ m³/s"
+    }
+   ],
+   "answer": 1,
+   "explanation": "q = k i A = 2×10⁻⁴ × (5/25) × 10 = 400.00 × 10⁻⁶ m³/s.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-DARCY-024",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Permeability",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Water flows through a soil of permeability 1 × 10⁻⁴ m/s under a head loss of 2 m over a length of 25 m. For a cross-sectional area of 1 m², the discharge is:",
+   "options": [
+    {
+     "id": "B5-G-DARCY-024_O1",
+     "text": "1250.00 × 10⁻⁶ m³/s"
+    },
+    {
+     "id": "B5-G-DARCY-024_O2",
+     "text": "200.00 × 10⁻⁶ m³/s"
+    },
+    {
+     "id": "B5-G-DARCY-024_O3",
+     "text": "8.80 × 10⁻⁶ m³/s"
+    },
+    {
+     "id": "B5-G-DARCY-024_O4",
+     "text": "8.00 × 10⁻⁶ m³/s"
+    }
+   ],
+   "answer": 3,
+   "explanation": "q = k i A = 1×10⁻⁴ × (2/25) × 1 = 8.00 × 10⁻⁶ m³/s.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-DARCY-025",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Permeability",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Water flows through a soil of permeability 1 × 10⁻⁴ m/s under a head loss of 3 m over a length of 15 m. For a cross-sectional area of 2 m², the discharge is:",
+   "options": [
+    {
+     "id": "B5-G-DARCY-025_O1",
+     "text": "600.00 × 10⁻⁶ m³/s"
+    },
+    {
+     "id": "B5-G-DARCY-025_O2",
+     "text": "20.00 × 10⁻⁶ m³/s"
+    },
+    {
+     "id": "B5-G-DARCY-025_O3",
+     "text": "40.00 × 10⁻⁶ m³/s"
+    },
+    {
+     "id": "B5-G-DARCY-025_O4",
+     "text": "1000.00 × 10⁻⁶ m³/s"
+    }
+   ],
+   "answer": 2,
+   "explanation": "q = k i A = 1×10⁻⁴ × (3/15) × 2 = 40.00 × 10⁻⁶ m³/s.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-SHEAR-001",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Shear strength",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A soil has cohesion 25 kPa and angle of internal friction 45°. Its shear strength on a plane with normal stress 50 kPa is:",
+   "options": [
+    {
+     "id": "B5-G-SHEAR-001_O1",
+     "text": "75.00 kPa"
+    },
+    {
+     "id": "B5-G-SHEAR-001_O2",
+     "text": "60.36 kPa"
+    },
+    {
+     "id": "B5-G-SHEAR-001_O3",
+     "text": "50.00 kPa"
+    },
+    {
+     "id": "B5-G-SHEAR-001_O4",
+     "text": "82.50 kPa"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Mohr–Coulomb: τf = c + σ tan φ = 25 + 50 × tan 45° = 75.00 kPa.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-SHEAR-002",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Shear strength",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A soil has cohesion 25 kPa and angle of internal friction 25°. Its shear strength on a plane with normal stress 200 kPa is:",
+   "options": [
+    {
+     "id": "B5-G-SHEAR-002_O1",
+     "text": "118.26 kPa"
+    },
+    {
+     "id": "B5-G-SHEAR-002_O2",
+     "text": "206.26 kPa"
+    },
+    {
+     "id": "B5-G-SHEAR-002_O3",
+     "text": "109.52 kPa"
+    },
+    {
+     "id": "B5-G-SHEAR-002_O4",
+     "text": "93.26 kPa"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Mohr–Coulomb: τf = c + σ tan φ = 25 + 200 × tan 25° = 118.26 kPa.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-SHEAR-003",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Shear strength",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A soil has cohesion 20 kPa and angle of internal friction 30°. Its shear strength on a plane with normal stress 100 kPa is:",
+   "options": [
+    {
+     "id": "B5-G-SHEAR-003_O1",
+     "text": "106.60 kPa"
+    },
+    {
+     "id": "B5-G-SHEAR-003_O2",
+     "text": "77.74 kPa"
+    },
+    {
+     "id": "B5-G-SHEAR-003_O3",
+     "text": "57.74 kPa"
+    },
+    {
+     "id": "B5-G-SHEAR-003_O4",
+     "text": "70.00 kPa"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Mohr–Coulomb: τf = c + σ tan φ = 20 + 100 × tan 30° = 77.74 kPa.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-SHEAR-004",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Shear strength",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A soil has cohesion 0 kPa and angle of internal friction 25°. Its shear strength on a plane with normal stress 100 kPa is:",
+   "options": [
+    {
+     "id": "B5-G-SHEAR-004_O1",
+     "text": "46.63 kPa"
+    },
+    {
+     "id": "B5-G-SHEAR-004_O2",
+     "text": "60.62 kPa"
+    },
+    {
+     "id": "B5-G-SHEAR-004_O3",
+     "text": "90.63 kPa"
+    },
+    {
+     "id": "B5-G-SHEAR-004_O4",
+     "text": "42.26 kPa"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Mohr–Coulomb: τf = c + σ tan φ = 0 + 100 × tan 25° = 46.63 kPa.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-SHEAR-005",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Shear strength",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A soil has cohesion 5 kPa and angle of internal friction 45°. Its shear strength on a plane with normal stress 150 kPa is:",
+   "options": [
+    {
+     "id": "B5-G-SHEAR-005_O1",
+     "text": "150.00 kPa"
+    },
+    {
+     "id": "B5-G-SHEAR-005_O2",
+     "text": "111.07 kPa"
+    },
+    {
+     "id": "B5-G-SHEAR-005_O3",
+     "text": "170.50 kPa"
+    },
+    {
+     "id": "B5-G-SHEAR-005_O4",
+     "text": "155.00 kPa"
+    }
+   ],
+   "answer": 3,
+   "explanation": "Mohr–Coulomb: τf = c + σ tan φ = 5 + 150 × tan 45° = 155.00 kPa.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-SHEAR-006",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Shear strength",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A soil has cohesion 0 kPa and angle of internal friction 20°. Its shear strength on a plane with normal stress 200 kPa is:",
+   "options": [
+    {
+     "id": "B5-G-SHEAR-006_O1",
+     "text": "72.79 kPa"
+    },
+    {
+     "id": "B5-G-SHEAR-006_O2",
+     "text": "68.40 kPa"
+    },
+    {
+     "id": "B5-G-SHEAR-006_O3",
+     "text": "94.63 kPa"
+    },
+    {
+     "id": "B5-G-SHEAR-006_O4",
+     "text": "187.94 kPa"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Mohr–Coulomb: τf = c + σ tan φ = 0 + 200 × tan 20° = 72.79 kPa.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-SHEAR-007",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Shear strength",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A soil has cohesion 25 kPa and angle of internal friction 20°. Its shear strength on a plane with normal stress 150 kPa is:",
+   "options": [
+    {
+     "id": "B5-G-SHEAR-007_O1",
+     "text": "76.30 kPa"
+    },
+    {
+     "id": "B5-G-SHEAR-007_O2",
+     "text": "165.95 kPa"
+    },
+    {
+     "id": "B5-G-SHEAR-007_O3",
+     "text": "54.60 kPa"
+    },
+    {
+     "id": "B5-G-SHEAR-007_O4",
+     "text": "79.60 kPa"
+    }
+   ],
+   "answer": 3,
+   "explanation": "Mohr–Coulomb: τf = c + σ tan φ = 25 + 150 × tan 20° = 79.60 kPa.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-SHEAR-008",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Shear strength",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A soil has cohesion 25 kPa and angle of internal friction 25°. Its shear strength on a plane with normal stress 150 kPa is:",
+   "options": [
+    {
+     "id": "B5-G-SHEAR-008_O1",
+     "text": "160.95 kPa"
+    },
+    {
+     "id": "B5-G-SHEAR-008_O2",
+     "text": "94.95 kPa"
+    },
+    {
+     "id": "B5-G-SHEAR-008_O3",
+     "text": "69.95 kPa"
+    },
+    {
+     "id": "B5-G-SHEAR-008_O4",
+     "text": "88.39 kPa"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Mohr–Coulomb: τf = c + σ tan φ = 25 + 150 × tan 25° = 94.95 kPa.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-SHEAR-009",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Shear strength",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A soil has cohesion 15 kPa and angle of internal friction 25°. Its shear strength on a plane with normal stress 150 kPa is:",
+   "options": [
+    {
+     "id": "B5-G-SHEAR-009_O1",
+     "text": "150.95 kPa"
+    },
+    {
+     "id": "B5-G-SHEAR-009_O2",
+     "text": "84.95 kPa"
+    },
+    {
+     "id": "B5-G-SHEAR-009_O3",
+     "text": "78.39 kPa"
+    },
+    {
+     "id": "B5-G-SHEAR-009_O4",
+     "text": "69.95 kPa"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Mohr–Coulomb: τf = c + σ tan φ = 15 + 150 × tan 25° = 84.95 kPa.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-SHEAR-010",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Shear strength",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A soil has cohesion 5 kPa and angle of internal friction 20°. Its shear strength on a plane with normal stress 100 kPa is:",
+   "options": [
+    {
+     "id": "B5-G-SHEAR-010_O1",
+     "text": "98.97 kPa"
+    },
+    {
+     "id": "B5-G-SHEAR-010_O2",
+     "text": "39.20 kPa"
+    },
+    {
+     "id": "B5-G-SHEAR-010_O3",
+     "text": "36.40 kPa"
+    },
+    {
+     "id": "B5-G-SHEAR-010_O4",
+     "text": "41.40 kPa"
+    }
+   ],
+   "answer": 3,
+   "explanation": "Mohr–Coulomb: τf = c + σ tan φ = 5 + 100 × tan 20° = 41.40 kPa.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-SHEAR-011",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Shear strength",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A soil has cohesion 25 kPa and angle of internal friction 20°. Its shear strength on a plane with normal stress 100 kPa is:",
+   "options": [
+    {
+     "id": "B5-G-SHEAR-011_O1",
+     "text": "36.40 kPa"
+    },
+    {
+     "id": "B5-G-SHEAR-011_O2",
+     "text": "118.97 kPa"
+    },
+    {
+     "id": "B5-G-SHEAR-011_O3",
+     "text": "59.20 kPa"
+    },
+    {
+     "id": "B5-G-SHEAR-011_O4",
+     "text": "61.40 kPa"
+    }
+   ],
+   "answer": 3,
+   "explanation": "Mohr–Coulomb: τf = c + σ tan φ = 25 + 100 × tan 20° = 61.40 kPa.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-SHEAR-012",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Shear strength",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A soil has cohesion 25 kPa and angle of internal friction 30°. Its shear strength on a plane with normal stress 100 kPa is:",
+   "options": [
+    {
+     "id": "B5-G-SHEAR-012_O1",
+     "text": "57.74 kPa"
+    },
+    {
+     "id": "B5-G-SHEAR-012_O2",
+     "text": "82.74 kPa"
+    },
+    {
+     "id": "B5-G-SHEAR-012_O3",
+     "text": "111.60 kPa"
+    },
+    {
+     "id": "B5-G-SHEAR-012_O4",
+     "text": "75.00 kPa"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Mohr–Coulomb: τf = c + σ tan φ = 25 + 100 × tan 30° = 82.74 kPa.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-SHEAR-013",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Shear strength",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A soil has cohesion 25 kPa and angle of internal friction 45°. Its shear strength on a plane with normal stress 100 kPa is:",
+   "options": [
+    {
+     "id": "B5-G-SHEAR-013_O1",
+     "text": "100.00 kPa"
+    },
+    {
+     "id": "B5-G-SHEAR-013_O2",
+     "text": "137.50 kPa"
+    },
+    {
+     "id": "B5-G-SHEAR-013_O3",
+     "text": "95.71 kPa"
+    },
+    {
+     "id": "B5-G-SHEAR-013_O4",
+     "text": "125.00 kPa"
+    }
+   ],
+   "answer": 3,
+   "explanation": "Mohr–Coulomb: τf = c + σ tan φ = 25 + 100 × tan 45° = 125.00 kPa.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-SHEAR-014",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Shear strength",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A soil has cohesion 25 kPa and angle of internal friction 25°. Its shear strength on a plane with normal stress 50 kPa is:",
+   "options": [
+    {
+     "id": "B5-G-SHEAR-014_O1",
+     "text": "70.32 kPa"
+    },
+    {
+     "id": "B5-G-SHEAR-014_O2",
+     "text": "23.32 kPa"
+    },
+    {
+     "id": "B5-G-SHEAR-014_O3",
+     "text": "46.13 kPa"
+    },
+    {
+     "id": "B5-G-SHEAR-014_O4",
+     "text": "48.32 kPa"
+    }
+   ],
+   "answer": 3,
+   "explanation": "Mohr–Coulomb: τf = c + σ tan φ = 25 + 50 × tan 25° = 48.32 kPa.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-SHEAR-015",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Shear strength",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A soil has cohesion 0 kPa and angle of internal friction 20°. Its shear strength on a plane with normal stress 100 kPa is:",
+   "options": [
+    {
+     "id": "B5-G-SHEAR-015_O1",
+     "text": "47.32 kPa"
+    },
+    {
+     "id": "B5-G-SHEAR-015_O2",
+     "text": "36.40 kPa"
+    },
+    {
+     "id": "B5-G-SHEAR-015_O3",
+     "text": "93.97 kPa"
+    },
+    {
+     "id": "B5-G-SHEAR-015_O4",
+     "text": "34.20 kPa"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Mohr–Coulomb: τf = c + σ tan φ = 0 + 100 × tan 20° = 36.40 kPa.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-SHEAR-016",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Shear strength",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A soil has cohesion 25 kPa and angle of internal friction 45°. Its shear strength on a plane with normal stress 150 kPa is:",
+   "options": [
+    {
+     "id": "B5-G-SHEAR-016_O1",
+     "text": "175.00 kPa"
+    },
+    {
+     "id": "B5-G-SHEAR-016_O2",
+     "text": "150.00 kPa"
+    },
+    {
+     "id": "B5-G-SHEAR-016_O3",
+     "text": "192.50 kPa"
+    },
+    {
+     "id": "B5-G-SHEAR-016_O4",
+     "text": "131.07 kPa"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Mohr–Coulomb: τf = c + σ tan φ = 25 + 150 × tan 45° = 175.00 kPa.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-SHEAR-017",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Shear strength",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A soil has cohesion 0 kPa and angle of internal friction 25°. Its shear strength on a plane with normal stress 120 kPa is:",
+   "options": [
+    {
+     "id": "B5-G-SHEAR-017_O1",
+     "text": "55.96 kPa"
+    },
+    {
+     "id": "B5-G-SHEAR-017_O2",
+     "text": "72.74 kPa"
+    },
+    {
+     "id": "B5-G-SHEAR-017_O3",
+     "text": "108.76 kPa"
+    },
+    {
+     "id": "B5-G-SHEAR-017_O4",
+     "text": "50.71 kPa"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Mohr–Coulomb: τf = c + σ tan φ = 0 + 120 × tan 25° = 55.96 kPa.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-SHEAR-018",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Shear strength",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A soil has cohesion 25 kPa and angle of internal friction 30°. Its shear strength on a plane with normal stress 200 kPa is:",
+   "options": [
+    {
+     "id": "B5-G-SHEAR-018_O1",
+     "text": "198.21 kPa"
+    },
+    {
+     "id": "B5-G-SHEAR-018_O2",
+     "text": "140.47 kPa"
+    },
+    {
+     "id": "B5-G-SHEAR-018_O3",
+     "text": "115.47 kPa"
+    },
+    {
+     "id": "B5-G-SHEAR-018_O4",
+     "text": "125.00 kPa"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Mohr–Coulomb: τf = c + σ tan φ = 25 + 200 × tan 30° = 140.47 kPa.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-SHEAR-019",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Shear strength",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A soil has cohesion 0 kPa and angle of internal friction 30°. Its shear strength on a plane with normal stress 50 kPa is:",
+   "options": [
+    {
+     "id": "B5-G-SHEAR-019_O1",
+     "text": "37.53 kPa"
+    },
+    {
+     "id": "B5-G-SHEAR-019_O2",
+     "text": "25.00 kPa"
+    },
+    {
+     "id": "B5-G-SHEAR-019_O3",
+     "text": "28.87 kPa"
+    },
+    {
+     "id": "B5-G-SHEAR-019_O4",
+     "text": "43.30 kPa"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Mohr–Coulomb: τf = c + σ tan φ = 0 + 50 × tan 30° = 28.87 kPa.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-SHEAR-020",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Shear strength",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A soil has cohesion 10 kPa and angle of internal friction 25°. Its shear strength on a plane with normal stress 100 kPa is:",
+   "options": [
+    {
+     "id": "B5-G-SHEAR-020_O1",
+     "text": "56.63 kPa"
+    },
+    {
+     "id": "B5-G-SHEAR-020_O2",
+     "text": "52.26 kPa"
+    },
+    {
+     "id": "B5-G-SHEAR-020_O3",
+     "text": "46.63 kPa"
+    },
+    {
+     "id": "B5-G-SHEAR-020_O4",
+     "text": "100.63 kPa"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Mohr–Coulomb: τf = c + σ tan φ = 10 + 100 × tan 25° = 56.63 kPa.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-SHEAR-021",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Shear strength",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A soil has cohesion 15 kPa and angle of internal friction 25°. Its shear strength on a plane with normal stress 100 kPa is:",
+   "options": [
+    {
+     "id": "B5-G-SHEAR-021_O1",
+     "text": "61.63 kPa"
+    },
+    {
+     "id": "B5-G-SHEAR-021_O2",
+     "text": "57.26 kPa"
+    },
+    {
+     "id": "B5-G-SHEAR-021_O3",
+     "text": "46.63 kPa"
+    },
+    {
+     "id": "B5-G-SHEAR-021_O4",
+     "text": "105.63 kPa"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Mohr–Coulomb: τf = c + σ tan φ = 15 + 100 × tan 25° = 61.63 kPa.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-SHEAR-022",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Shear strength",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A soil has cohesion 10 kPa and angle of internal friction 30°. Its shear strength on a plane with normal stress 100 kPa is:",
+   "options": [
+    {
+     "id": "B5-G-SHEAR-022_O1",
+     "text": "96.60 kPa"
+    },
+    {
+     "id": "B5-G-SHEAR-022_O2",
+     "text": "60.00 kPa"
+    },
+    {
+     "id": "B5-G-SHEAR-022_O3",
+     "text": "67.74 kPa"
+    },
+    {
+     "id": "B5-G-SHEAR-022_O4",
+     "text": "57.74 kPa"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Mohr–Coulomb: τf = c + σ tan φ = 10 + 100 × tan 30° = 67.74 kPa.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-SHEAR-023",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Shear strength",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A soil has cohesion 25 kPa and angle of internal friction 30°. Its shear strength on a plane with normal stress 150 kPa is:",
+   "options": [
+    {
+     "id": "B5-G-SHEAR-023_O1",
+     "text": "100.00 kPa"
+    },
+    {
+     "id": "B5-G-SHEAR-023_O2",
+     "text": "86.60 kPa"
+    },
+    {
+     "id": "B5-G-SHEAR-023_O3",
+     "text": "154.90 kPa"
+    },
+    {
+     "id": "B5-G-SHEAR-023_O4",
+     "text": "111.60 kPa"
+    }
+   ],
+   "answer": 3,
+   "explanation": "Mohr–Coulomb: τf = c + σ tan φ = 25 + 150 × tan 30° = 111.60 kPa.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-SHEAR-024",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Shear strength",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A soil has cohesion 20 kPa and angle of internal friction 45°. Its shear strength on a plane with normal stress 150 kPa is:",
+   "options": [
+    {
+     "id": "B5-G-SHEAR-024_O1",
+     "text": "187.00 kPa"
+    },
+    {
+     "id": "B5-G-SHEAR-024_O2",
+     "text": "170.00 kPa"
+    },
+    {
+     "id": "B5-G-SHEAR-024_O3",
+     "text": "126.07 kPa"
+    },
+    {
+     "id": "B5-G-SHEAR-024_O4",
+     "text": "150.00 kPa"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Mohr–Coulomb: τf = c + σ tan φ = 20 + 150 × tan 45° = 170.00 kPa.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-SHEAR-025",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Shear strength",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A soil has cohesion 20 kPa and angle of internal friction 30°. Its shear strength on a plane with normal stress 150 kPa is:",
+   "options": [
+    {
+     "id": "B5-G-SHEAR-025_O1",
+     "text": "149.90 kPa"
+    },
+    {
+     "id": "B5-G-SHEAR-025_O2",
+     "text": "86.60 kPa"
+    },
+    {
+     "id": "B5-G-SHEAR-025_O3",
+     "text": "106.60 kPa"
+    },
+    {
+     "id": "B5-G-SHEAR-025_O4",
+     "text": "95.00 kPa"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Mohr–Coulomb: τf = c + σ tan φ = 20 + 150 × tan 30° = 106.60 kPa.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-DR-001",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Index properties",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "For a sand, emax = 0.85, emin = 0.45 and the in-situ void ratio is 0.63. Its relative density is:",
+   "options": [
+    {
+     "id": "B5-G-DR-001_O1",
+     "text": "25.9%"
+    },
+    {
+     "id": "B5-G-DR-001_O2",
+     "text": "45.0%"
+    },
+    {
+     "id": "B5-G-DR-001_O3",
+     "text": "55.0%"
+    },
+    {
+     "id": "B5-G-DR-001_O4",
+     "text": "74.1%"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Dr = (emax − e)/(emax − emin) = (0.85 − 0.63)/(0.85 − 0.45) = 55.0%.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-DR-002",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Index properties",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "For a sand, emax = 0.85, emin = 0.45 and the in-situ void ratio is 0.77. Its relative density is:",
+   "options": [
+    {
+     "id": "B5-G-DR-002_O1",
+     "text": "9.4%"
+    },
+    {
+     "id": "B5-G-DR-002_O2",
+     "text": "90.6%"
+    },
+    {
+     "id": "B5-G-DR-002_O3",
+     "text": "20.0%"
+    },
+    {
+     "id": "B5-G-DR-002_O4",
+     "text": "80.0%"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Dr = (emax − e)/(emax − emin) = (0.85 − 0.77)/(0.85 − 0.45) = 20.0%.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-DR-003",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Index properties",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "For a sand, emax = 0.9, emin = 0.4 and the in-situ void ratio is 0.64. Its relative density is:",
+   "options": [
+    {
+     "id": "B5-G-DR-003_O1",
+     "text": "71.1%"
+    },
+    {
+     "id": "B5-G-DR-003_O2",
+     "text": "28.9%"
+    },
+    {
+     "id": "B5-G-DR-003_O3",
+     "text": "48.0%"
+    },
+    {
+     "id": "B5-G-DR-003_O4",
+     "text": "52.0%"
+    }
+   ],
+   "answer": 3,
+   "explanation": "Dr = (emax − e)/(emax − emin) = (0.9 − 0.64)/(0.9 − 0.4) = 52.0%.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-DR-004",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Index properties",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "For a sand, emax = 0.9, emin = 0.4 and the in-situ void ratio is 0.76. Its relative density is:",
+   "options": [
+    {
+     "id": "B5-G-DR-004_O1",
+     "text": "28.0%"
+    },
+    {
+     "id": "B5-G-DR-004_O2",
+     "text": "72.0%"
+    },
+    {
+     "id": "B5-G-DR-004_O3",
+     "text": "15.6%"
+    },
+    {
+     "id": "B5-G-DR-004_O4",
+     "text": "84.4%"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Dr = (emax − e)/(emax − emin) = (0.9 − 0.76)/(0.9 − 0.4) = 28.0%.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-DR-005",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Index properties",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "For a sand, emax = 0.8, emin = 0.35 and the in-situ void ratio is 0.41. Its relative density is:",
+   "options": [
+    {
+     "id": "B5-G-DR-005_O1",
+     "text": "86.7%"
+    },
+    {
+     "id": "B5-G-DR-005_O2",
+     "text": "13.3%"
+    },
+    {
+     "id": "B5-G-DR-005_O3",
+     "text": "51.2%"
+    },
+    {
+     "id": "B5-G-DR-005_O4",
+     "text": "48.8%"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Dr = (emax − e)/(emax − emin) = (0.8 − 0.41)/(0.8 − 0.35) = 86.7%.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-DR-006",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Index properties",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "For a sand, emax = 0.85, emin = 0.45 and the in-situ void ratio is 0.57. Its relative density is:",
+   "options": [
+    {
+     "id": "B5-G-DR-006_O1",
+     "text": "70.0%"
+    },
+    {
+     "id": "B5-G-DR-006_O2",
+     "text": "67.1%"
+    },
+    {
+     "id": "B5-G-DR-006_O3",
+     "text": "32.9%"
+    },
+    {
+     "id": "B5-G-DR-006_O4",
+     "text": "30.0%"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Dr = (emax − e)/(emax − emin) = (0.85 − 0.57)/(0.85 − 0.45) = 70.0%.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-DR-007",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Index properties",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "For a sand, emax = 1.0, emin = 0.5 and the in-situ void ratio is 0.57. Its relative density is:",
+   "options": [
+    {
+     "id": "B5-G-DR-007_O1",
+     "text": "57.0%"
+    },
+    {
+     "id": "B5-G-DR-007_O2",
+     "text": "43.0%"
+    },
+    {
+     "id": "B5-G-DR-007_O3",
+     "text": "86.0%"
+    },
+    {
+     "id": "B5-G-DR-007_O4",
+     "text": "14.0%"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Dr = (emax − e)/(emax − emin) = (1.0 − 0.57)/(1.0 − 0.5) = 86.0%.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-DR-008",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Index properties",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "For a sand, emax = 1.0, emin = 0.5 and the in-situ void ratio is 0.76. Its relative density is:",
+   "options": [
+    {
+     "id": "B5-G-DR-008_O1",
+     "text": "52.0%"
+    },
+    {
+     "id": "B5-G-DR-008_O2",
+     "text": "76.0%"
+    },
+    {
+     "id": "B5-G-DR-008_O3",
+     "text": "24.0%"
+    },
+    {
+     "id": "B5-G-DR-008_O4",
+     "text": "48.0%"
+    }
+   ],
+   "answer": 3,
+   "explanation": "Dr = (emax − e)/(emax − emin) = (1.0 − 0.76)/(1.0 − 0.5) = 48.0%.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-DR-009",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Index properties",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "For a sand, emax = 0.9, emin = 0.4 and the in-situ void ratio is 0.58. Its relative density is:",
+   "options": [
+    {
+     "id": "B5-G-DR-009_O1",
+     "text": "64.0%"
+    },
+    {
+     "id": "B5-G-DR-009_O2",
+     "text": "35.6%"
+    },
+    {
+     "id": "B5-G-DR-009_O3",
+     "text": "36.0%"
+    },
+    {
+     "id": "B5-G-DR-009_O4",
+     "text": "64.4%"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Dr = (emax − e)/(emax − emin) = (0.9 − 0.58)/(0.9 − 0.4) = 64.0%.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-DR-010",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Index properties",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "For a sand, emax = 1.0, emin = 0.5 and the in-situ void ratio is 0.74. Its relative density is:",
+   "options": [
+    {
+     "id": "B5-G-DR-010_O1",
+     "text": "48.0%"
+    },
+    {
+     "id": "B5-G-DR-010_O2",
+     "text": "52.0%"
+    },
+    {
+     "id": "B5-G-DR-010_O3",
+     "text": "26.0%"
+    },
+    {
+     "id": "B5-G-DR-010_O4",
+     "text": "74.0%"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Dr = (emax − e)/(emax − emin) = (1.0 − 0.74)/(1.0 − 0.5) = 52.0%.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-DR-011",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Index properties",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "For a sand, emax = 0.8, emin = 0.35 and the in-situ void ratio is 0.53. Its relative density is:",
+   "options": [
+    {
+     "id": "B5-G-DR-011_O1",
+     "text": "66.2%"
+    },
+    {
+     "id": "B5-G-DR-011_O2",
+     "text": "40.0%"
+    },
+    {
+     "id": "B5-G-DR-011_O3",
+     "text": "60.0%"
+    },
+    {
+     "id": "B5-G-DR-011_O4",
+     "text": "33.8%"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Dr = (emax − e)/(emax − emin) = (0.8 − 0.53)/(0.8 − 0.35) = 60.0%.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-DR-012",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Index properties",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "For a sand, emax = 1.0, emin = 0.5 and the in-situ void ratio is 0.93. Its relative density is:",
+   "options": [
+    {
+     "id": "B5-G-DR-012_O1",
+     "text": "14.0%"
+    },
+    {
+     "id": "B5-G-DR-012_O2",
+     "text": "7.0%"
+    },
+    {
+     "id": "B5-G-DR-012_O3",
+     "text": "86.0%"
+    },
+    {
+     "id": "B5-G-DR-012_O4",
+     "text": "93.0%"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Dr = (emax − e)/(emax − emin) = (1.0 − 0.93)/(1.0 − 0.5) = 14.0%.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-DR-013",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Index properties",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "For a sand, emax = 1.0, emin = 0.5 and the in-situ void ratio is 0.7. Its relative density is:",
+   "options": [
+    {
+     "id": "B5-G-DR-013_O1",
+     "text": "40.0%"
+    },
+    {
+     "id": "B5-G-DR-013_O2",
+     "text": "70.0%"
+    },
+    {
+     "id": "B5-G-DR-013_O3",
+     "text": "60.0%"
+    },
+    {
+     "id": "B5-G-DR-013_O4",
+     "text": "30.0%"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Dr = (emax − e)/(emax − emin) = (1.0 − 0.7)/(1.0 − 0.5) = 60.0%.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-DR-014",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Index properties",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "For a sand, emax = 0.8, emin = 0.35 and the in-situ void ratio is 0.67. Its relative density is:",
+   "options": [
+    {
+     "id": "B5-G-DR-014_O1",
+     "text": "83.8%"
+    },
+    {
+     "id": "B5-G-DR-014_O2",
+     "text": "28.9%"
+    },
+    {
+     "id": "B5-G-DR-014_O3",
+     "text": "16.2%"
+    },
+    {
+     "id": "B5-G-DR-014_O4",
+     "text": "71.1%"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Dr = (emax − e)/(emax − emin) = (0.8 − 0.67)/(0.8 − 0.35) = 28.9%.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-DR-015",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Index properties",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "For a sand, emax = 0.9, emin = 0.4 and the in-situ void ratio is 0.74. Its relative density is:",
+   "options": [
+    {
+     "id": "B5-G-DR-015_O1",
+     "text": "68.0%"
+    },
+    {
+     "id": "B5-G-DR-015_O2",
+     "text": "82.2%"
+    },
+    {
+     "id": "B5-G-DR-015_O3",
+     "text": "32.0%"
+    },
+    {
+     "id": "B5-G-DR-015_O4",
+     "text": "17.8%"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Dr = (emax − e)/(emax − emin) = (0.9 − 0.74)/(0.9 − 0.4) = 32.0%.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-DR-016",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Index properties",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "For a sand, emax = 0.9, emin = 0.4 and the in-situ void ratio is 0.52. Its relative density is:",
+   "options": [
+    {
+     "id": "B5-G-DR-016_O1",
+     "text": "76.0%"
+    },
+    {
+     "id": "B5-G-DR-016_O2",
+     "text": "57.8%"
+    },
+    {
+     "id": "B5-G-DR-016_O3",
+     "text": "42.2%"
+    },
+    {
+     "id": "B5-G-DR-016_O4",
+     "text": "24.0%"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Dr = (emax − e)/(emax − emin) = (0.9 − 0.52)/(0.9 − 0.4) = 76.0%.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-DR-017",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Index properties",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "For a sand, emax = 0.85, emin = 0.45 and the in-situ void ratio is 0.71. Its relative density is:",
+   "options": [
+    {
+     "id": "B5-G-DR-017_O1",
+     "text": "35.0%"
+    },
+    {
+     "id": "B5-G-DR-017_O2",
+     "text": "65.0%"
+    },
+    {
+     "id": "B5-G-DR-017_O3",
+     "text": "16.5%"
+    },
+    {
+     "id": "B5-G-DR-017_O4",
+     "text": "83.5%"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Dr = (emax − e)/(emax − emin) = (0.85 − 0.71)/(0.85 − 0.45) = 35.0%.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-DR-018",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Index properties",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "For a sand, emax = 0.9, emin = 0.4 and the in-situ void ratio is 0.6. Its relative density is:",
+   "options": [
+    {
+     "id": "B5-G-DR-018_O1",
+     "text": "33.3%"
+    },
+    {
+     "id": "B5-G-DR-018_O2",
+     "text": "60.0%"
+    },
+    {
+     "id": "B5-G-DR-018_O3",
+     "text": "66.7%"
+    },
+    {
+     "id": "B5-G-DR-018_O4",
+     "text": "40.0%"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Dr = (emax − e)/(emax − emin) = (0.9 − 0.6)/(0.9 − 0.4) = 60.0%.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-DR-019",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Index properties",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "For a sand, emax = 0.85, emin = 0.45 and the in-situ void ratio is 0.53. Its relative density is:",
+   "options": [
+    {
+     "id": "B5-G-DR-019_O1",
+     "text": "20.0%"
+    },
+    {
+     "id": "B5-G-DR-019_O2",
+     "text": "62.4%"
+    },
+    {
+     "id": "B5-G-DR-019_O3",
+     "text": "80.0%"
+    },
+    {
+     "id": "B5-G-DR-019_O4",
+     "text": "37.6%"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Dr = (emax − e)/(emax − emin) = (0.85 − 0.53)/(0.85 − 0.45) = 80.0%.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-DR-020",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Index properties",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "For a sand, emax = 1.0, emin = 0.5 and the in-situ void ratio is 0.86. Its relative density is:",
+   "options": [
+    {
+     "id": "B5-G-DR-020_O1",
+     "text": "28.0%"
+    },
+    {
+     "id": "B5-G-DR-020_O2",
+     "text": "72.0%"
+    },
+    {
+     "id": "B5-G-DR-020_O3",
+     "text": "86.0%"
+    },
+    {
+     "id": "B5-G-DR-020_O4",
+     "text": "14.0%"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Dr = (emax − e)/(emax − emin) = (1.0 − 0.86)/(1.0 − 0.5) = 28.0%.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-DR-021",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Index properties",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "For a sand, emax = 0.8, emin = 0.35 and the in-situ void ratio is 0.48. Its relative density is:",
+   "options": [
+    {
+     "id": "B5-G-DR-021_O1",
+     "text": "40.0%"
+    },
+    {
+     "id": "B5-G-DR-021_O2",
+     "text": "28.9%"
+    },
+    {
+     "id": "B5-G-DR-021_O3",
+     "text": "71.1%"
+    },
+    {
+     "id": "B5-G-DR-021_O4",
+     "text": "60.0%"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Dr = (emax − e)/(emax − emin) = (0.8 − 0.48)/(0.8 − 0.35) = 71.1%.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-DR-022",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Index properties",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "For a sand, emax = 1.0, emin = 0.5 and the in-situ void ratio is 0.59. Its relative density is:",
+   "options": [
+    {
+     "id": "B5-G-DR-022_O1",
+     "text": "82.0%"
+    },
+    {
+     "id": "B5-G-DR-022_O2",
+     "text": "59.0%"
+    },
+    {
+     "id": "B5-G-DR-022_O3",
+     "text": "41.0%"
+    },
+    {
+     "id": "B5-G-DR-022_O4",
+     "text": "18.0%"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Dr = (emax − e)/(emax − emin) = (1.0 − 0.59)/(1.0 − 0.5) = 82.0%.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-DR-023",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Index properties",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "For a sand, emax = 0.9, emin = 0.4 and the in-situ void ratio is 0.55. Its relative density is:",
+   "options": [
+    {
+     "id": "B5-G-DR-023_O1",
+     "text": "38.9%"
+    },
+    {
+     "id": "B5-G-DR-023_O2",
+     "text": "61.1%"
+    },
+    {
+     "id": "B5-G-DR-023_O3",
+     "text": "30.0%"
+    },
+    {
+     "id": "B5-G-DR-023_O4",
+     "text": "70.0%"
+    }
+   ],
+   "answer": 3,
+   "explanation": "Dr = (emax − e)/(emax − emin) = (0.9 − 0.55)/(0.9 − 0.4) = 70.0%.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-DR-024",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Index properties",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "For a sand, emax = 1.0, emin = 0.5 and the in-situ void ratio is 0.85. Its relative density is:",
+   "options": [
+    {
+     "id": "B5-G-DR-024_O1",
+     "text": "85.0%"
+    },
+    {
+     "id": "B5-G-DR-024_O2",
+     "text": "30.0%"
+    },
+    {
+     "id": "B5-G-DR-024_O3",
+     "text": "70.0%"
+    },
+    {
+     "id": "B5-G-DR-024_O4",
+     "text": "15.0%"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Dr = (emax − e)/(emax − emin) = (1.0 − 0.85)/(1.0 − 0.5) = 30.0%.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B5-G-DR-025",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Index properties",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "For a sand, emax = 0.8, emin = 0.35 and the in-situ void ratio is 0.62. Its relative density is:",
+   "options": [
+    {
+     "id": "B5-G-DR-025_O1",
+     "text": "60.0%"
+    },
+    {
+     "id": "B5-G-DR-025_O2",
+     "text": "77.5%"
+    },
+    {
+     "id": "B5-G-DR-025_O3",
+     "text": "22.5%"
+    },
+    {
+     "id": "B5-G-DR-025_O4",
+     "text": "40.0%"
+    }
+   ],
+   "answer": 3,
+   "explanation": "Dr = (emax − e)/(emax − emin) = (0.8 − 0.62)/(0.8 − 0.35) = 40.0%.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  }
+ ]
+}

@@ -1,0 +1,4626 @@
+{
+ "generator": "generators/technical.py",
+ "seed": 2080,
+ "questions": [
+  {
+   "id": "B9-G-FV-001",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Time value of money",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Rs 10,000 is invested at 10% interest compounded annually. Its value after 2 years is:",
+   "options": [
+    {
+     "id": "B9-G-FV-001_O1",
+     "text": "Rs 12,100"
+    },
+    {
+     "id": "B9-G-FV-001_O2",
+     "text": "Rs 8,264"
+    },
+    {
+     "id": "B9-G-FV-001_O3",
+     "text": "Rs 11,000"
+    },
+    {
+     "id": "B9-G-FV-001_O4",
+     "text": "Rs 12,000"
+    }
+   ],
+   "answer": 0,
+   "explanation": "F = P(1 + i)ⁿ = 10,000 × 1.1^2 = Rs 12100. Simple interest would give 12000.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-FV-002",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Time value of money",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Rs 70,000 is invested at 5% interest compounded annually. Its value after 4 years is:",
+   "options": [
+    {
+     "id": "B9-G-FV-002_O1",
+     "text": "Rs 85,085"
+    },
+    {
+     "id": "B9-G-FV-002_O2",
+     "text": "Rs 84,000"
+    },
+    {
+     "id": "B9-G-FV-002_O3",
+     "text": "Rs 57,589"
+    },
+    {
+     "id": "B9-G-FV-002_O4",
+     "text": "Rs 81,034"
+    }
+   ],
+   "answer": 0,
+   "explanation": "F = P(1 + i)ⁿ = 70,000 × 1.05^4 = Rs 85085. Simple interest would give 84000.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-FV-003",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Time value of money",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Rs 100,000 is invested at 6% interest compounded annually. Its value after 4 years is:",
+   "options": [
+    {
+     "id": "B9-G-FV-003_O1",
+     "text": "Rs 119,102"
+    },
+    {
+     "id": "B9-G-FV-003_O2",
+     "text": "Rs 124,000"
+    },
+    {
+     "id": "B9-G-FV-003_O3",
+     "text": "Rs 79,209"
+    },
+    {
+     "id": "B9-G-FV-003_O4",
+     "text": "Rs 126,248"
+    }
+   ],
+   "answer": 3,
+   "explanation": "F = P(1 + i)ⁿ = 100,000 × 1.06^4 = Rs 126248. Simple interest would give 124000.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-FV-004",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Time value of money",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Rs 100,000 is invested at 12% interest compounded annually. Its value after 4 years is:",
+   "options": [
+    {
+     "id": "B9-G-FV-004_O1",
+     "text": "Rs 140,493"
+    },
+    {
+     "id": "B9-G-FV-004_O2",
+     "text": "Rs 63,552"
+    },
+    {
+     "id": "B9-G-FV-004_O3",
+     "text": "Rs 148,000"
+    },
+    {
+     "id": "B9-G-FV-004_O4",
+     "text": "Rs 157,352"
+    }
+   ],
+   "answer": 3,
+   "explanation": "F = P(1 + i)ⁿ = 100,000 × 1.12^4 = Rs 157352. Simple interest would give 148000.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-FV-005",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Time value of money",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Rs 130,000 is invested at 10% interest compounded annually. Its value after 5 years is:",
+   "options": [
+    {
+     "id": "B9-G-FV-005_O1",
+     "text": "Rs 209,366"
+    },
+    {
+     "id": "B9-G-FV-005_O2",
+     "text": "Rs 80,720"
+    },
+    {
+     "id": "B9-G-FV-005_O3",
+     "text": "Rs 195,000"
+    },
+    {
+     "id": "B9-G-FV-005_O4",
+     "text": "Rs 190,333"
+    }
+   ],
+   "answer": 0,
+   "explanation": "F = P(1 + i)ⁿ = 130,000 × 1.1^5 = Rs 209366. Simple interest would give 195000.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-FV-006",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Time value of money",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Rs 40,000 is invested at 6% interest compounded annually. Its value after 3 years is:",
+   "options": [
+    {
+     "id": "B9-G-FV-006_O1",
+     "text": "Rs 33,585"
+    },
+    {
+     "id": "B9-G-FV-006_O2",
+     "text": "Rs 44,944"
+    },
+    {
+     "id": "B9-G-FV-006_O3",
+     "text": "Rs 47,200"
+    },
+    {
+     "id": "B9-G-FV-006_O4",
+     "text": "Rs 47,641"
+    }
+   ],
+   "answer": 3,
+   "explanation": "F = P(1 + i)ⁿ = 40,000 × 1.06^3 = Rs 47641. Simple interest would give 47200.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-FV-007",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Time value of money",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Rs 50,000 is invested at 12% interest compounded annually. Its value after 3 years is:",
+   "options": [
+    {
+     "id": "B9-G-FV-007_O1",
+     "text": "Rs 68,000"
+    },
+    {
+     "id": "B9-G-FV-007_O2",
+     "text": "Rs 35,589"
+    },
+    {
+     "id": "B9-G-FV-007_O3",
+     "text": "Rs 70,246"
+    },
+    {
+     "id": "B9-G-FV-007_O4",
+     "text": "Rs 62,720"
+    }
+   ],
+   "answer": 2,
+   "explanation": "F = P(1 + i)ⁿ = 50,000 × 1.12^3 = Rs 70246. Simple interest would give 68000.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-FV-008",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Time value of money",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Rs 40,000 is invested at 6% interest compounded annually. Its value after 5 years is:",
+   "options": [
+    {
+     "id": "B9-G-FV-008_O1",
+     "text": "Rs 29,890"
+    },
+    {
+     "id": "B9-G-FV-008_O2",
+     "text": "Rs 50,499"
+    },
+    {
+     "id": "B9-G-FV-008_O3",
+     "text": "Rs 52,000"
+    },
+    {
+     "id": "B9-G-FV-008_O4",
+     "text": "Rs 53,529"
+    }
+   ],
+   "answer": 3,
+   "explanation": "F = P(1 + i)ⁿ = 40,000 × 1.06^5 = Rs 53529. Simple interest would give 52000.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-FV-009",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Time value of money",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Rs 20,000 is invested at 12% interest compounded annually. Its value after 4 years is:",
+   "options": [
+    {
+     "id": "B9-G-FV-009_O1",
+     "text": "Rs 12,710"
+    },
+    {
+     "id": "B9-G-FV-009_O2",
+     "text": "Rs 31,470"
+    },
+    {
+     "id": "B9-G-FV-009_O3",
+     "text": "Rs 28,099"
+    },
+    {
+     "id": "B9-G-FV-009_O4",
+     "text": "Rs 29,600"
+    }
+   ],
+   "answer": 1,
+   "explanation": "F = P(1 + i)ⁿ = 20,000 × 1.12^4 = Rs 31470. Simple interest would give 29600.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-FV-010",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Time value of money",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Rs 140,000 is invested at 6% interest compounded annually. Its value after 5 years is:",
+   "options": [
+    {
+     "id": "B9-G-FV-010_O1",
+     "text": "Rs 187,352"
+    },
+    {
+     "id": "B9-G-FV-010_O2",
+     "text": "Rs 176,747"
+    },
+    {
+     "id": "B9-G-FV-010_O3",
+     "text": "Rs 104,616"
+    },
+    {
+     "id": "B9-G-FV-010_O4",
+     "text": "Rs 182,000"
+    }
+   ],
+   "answer": 0,
+   "explanation": "F = P(1 + i)ⁿ = 140,000 × 1.06^5 = Rs 187352. Simple interest would give 182000.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-FV-011",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Time value of money",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Rs 170,000 is invested at 12% interest compounded annually. Its value after 5 years is:",
+   "options": [
+    {
+     "id": "B9-G-FV-011_O1",
+     "text": "Rs 299,598"
+    },
+    {
+     "id": "B9-G-FV-011_O2",
+     "text": "Rs 267,498"
+    },
+    {
+     "id": "B9-G-FV-011_O3",
+     "text": "Rs 96,463"
+    },
+    {
+     "id": "B9-G-FV-011_O4",
+     "text": "Rs 272,000"
+    }
+   ],
+   "answer": 0,
+   "explanation": "F = P(1 + i)ⁿ = 170,000 × 1.12^5 = Rs 299598. Simple interest would give 272000.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-FV-012",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Time value of money",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Rs 160,000 is invested at 8% interest compounded annually. Its value after 4 years is:",
+   "options": [
+    {
+     "id": "B9-G-FV-012_O1",
+     "text": "Rs 201,554"
+    },
+    {
+     "id": "B9-G-FV-012_O2",
+     "text": "Rs 217,678"
+    },
+    {
+     "id": "B9-G-FV-012_O3",
+     "text": "Rs 211,200"
+    },
+    {
+     "id": "B9-G-FV-012_O4",
+     "text": "Rs 117,605"
+    }
+   ],
+   "answer": 1,
+   "explanation": "F = P(1 + i)ⁿ = 160,000 × 1.08^4 = Rs 217678. Simple interest would give 211200.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-FV-013",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Time value of money",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Rs 70,000 is invested at 5% interest compounded annually. Its value after 5 years is:",
+   "options": [
+    {
+     "id": "B9-G-FV-013_O1",
+     "text": "Rs 89,340"
+    },
+    {
+     "id": "B9-G-FV-013_O2",
+     "text": "Rs 87,500"
+    },
+    {
+     "id": "B9-G-FV-013_O3",
+     "text": "Rs 54,847"
+    },
+    {
+     "id": "B9-G-FV-013_O4",
+     "text": "Rs 85,085"
+    }
+   ],
+   "answer": 0,
+   "explanation": "F = P(1 + i)ⁿ = 70,000 × 1.05^5 = Rs 89340. Simple interest would give 87500.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-FV-014",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Time value of money",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Rs 30,000 is invested at 10% interest compounded annually. Its value after 5 years is:",
+   "options": [
+    {
+     "id": "B9-G-FV-014_O1",
+     "text": "Rs 48,315"
+    },
+    {
+     "id": "B9-G-FV-014_O2",
+     "text": "Rs 18,628"
+    },
+    {
+     "id": "B9-G-FV-014_O3",
+     "text": "Rs 43,923"
+    },
+    {
+     "id": "B9-G-FV-014_O4",
+     "text": "Rs 45,000"
+    }
+   ],
+   "answer": 0,
+   "explanation": "F = P(1 + i)ⁿ = 30,000 × 1.1^5 = Rs 48315. Simple interest would give 45000.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-FV-015",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Time value of money",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Rs 20,000 is invested at 8% interest compounded annually. Its value after 2 years is:",
+   "options": [
+    {
+     "id": "B9-G-FV-015_O1",
+     "text": "Rs 23,200"
+    },
+    {
+     "id": "B9-G-FV-015_O2",
+     "text": "Rs 21,600"
+    },
+    {
+     "id": "B9-G-FV-015_O3",
+     "text": "Rs 17,147"
+    },
+    {
+     "id": "B9-G-FV-015_O4",
+     "text": "Rs 23,328"
+    }
+   ],
+   "answer": 3,
+   "explanation": "F = P(1 + i)ⁿ = 20,000 × 1.08^2 = Rs 23328. Simple interest would give 23200.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-FV-016",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Time value of money",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Rs 50,000 is invested at 6% interest compounded annually. Its value after 2 years is:",
+   "options": [
+    {
+     "id": "B9-G-FV-016_O1",
+     "text": "Rs 53,000"
+    },
+    {
+     "id": "B9-G-FV-016_O2",
+     "text": "Rs 56,180"
+    },
+    {
+     "id": "B9-G-FV-016_O3",
+     "text": "Rs 44,500"
+    },
+    {
+     "id": "B9-G-FV-016_O4",
+     "text": "Rs 56,000"
+    }
+   ],
+   "answer": 1,
+   "explanation": "F = P(1 + i)ⁿ = 50,000 × 1.06^2 = Rs 56180. Simple interest would give 56000.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-FV-017",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Time value of money",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Rs 20,000 is invested at 8% interest compounded annually. Its value after 4 years is:",
+   "options": [
+    {
+     "id": "B9-G-FV-017_O1",
+     "text": "Rs 14,701"
+    },
+    {
+     "id": "B9-G-FV-017_O2",
+     "text": "Rs 27,210"
+    },
+    {
+     "id": "B9-G-FV-017_O3",
+     "text": "Rs 26,400"
+    },
+    {
+     "id": "B9-G-FV-017_O4",
+     "text": "Rs 25,194"
+    }
+   ],
+   "answer": 1,
+   "explanation": "F = P(1 + i)ⁿ = 20,000 × 1.08^4 = Rs 27210. Simple interest would give 26400.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-FV-018",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Time value of money",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Rs 30,000 is invested at 10% interest compounded annually. Its value after 3 years is:",
+   "options": [
+    {
+     "id": "B9-G-FV-018_O1",
+     "text": "Rs 36,300"
+    },
+    {
+     "id": "B9-G-FV-018_O2",
+     "text": "Rs 39,000"
+    },
+    {
+     "id": "B9-G-FV-018_O3",
+     "text": "Rs 22,539"
+    },
+    {
+     "id": "B9-G-FV-018_O4",
+     "text": "Rs 39,930"
+    }
+   ],
+   "answer": 3,
+   "explanation": "F = P(1 + i)ⁿ = 30,000 × 1.1^3 = Rs 39930. Simple interest would give 39000.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-FV-019",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Time value of money",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Rs 190,000 is invested at 5% interest compounded annually. Its value after 2 years is:",
+   "options": [
+    {
+     "id": "B9-G-FV-019_O1",
+     "text": "Rs 199,500"
+    },
+    {
+     "id": "B9-G-FV-019_O2",
+     "text": "Rs 209,475"
+    },
+    {
+     "id": "B9-G-FV-019_O3",
+     "text": "Rs 209,000"
+    },
+    {
+     "id": "B9-G-FV-019_O4",
+     "text": "Rs 172,336"
+    }
+   ],
+   "answer": 1,
+   "explanation": "F = P(1 + i)ⁿ = 190,000 × 1.05^2 = Rs 209475. Simple interest would give 209000.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-FV-020",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Time value of money",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Rs 40,000 is invested at 5% interest compounded annually. Its value after 3 years is:",
+   "options": [
+    {
+     "id": "B9-G-FV-020_O1",
+     "text": "Rs 44,100"
+    },
+    {
+     "id": "B9-G-FV-020_O2",
+     "text": "Rs 46,000"
+    },
+    {
+     "id": "B9-G-FV-020_O3",
+     "text": "Rs 34,554"
+    },
+    {
+     "id": "B9-G-FV-020_O4",
+     "text": "Rs 46,305"
+    }
+   ],
+   "answer": 3,
+   "explanation": "F = P(1 + i)ⁿ = 40,000 × 1.05^3 = Rs 46305. Simple interest would give 46000.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-FV-021",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Time value of money",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Rs 180,000 is invested at 12% interest compounded annually. Its value after 5 years is:",
+   "options": [
+    {
+     "id": "B9-G-FV-021_O1",
+     "text": "Rs 102,137"
+    },
+    {
+     "id": "B9-G-FV-021_O2",
+     "text": "Rs 288,000"
+    },
+    {
+     "id": "B9-G-FV-021_O3",
+     "text": "Rs 283,233"
+    },
+    {
+     "id": "B9-G-FV-021_O4",
+     "text": "Rs 317,222"
+    }
+   ],
+   "answer": 3,
+   "explanation": "F = P(1 + i)ⁿ = 180,000 × 1.12^5 = Rs 317222. Simple interest would give 288000.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-FV-022",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Time value of money",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Rs 180,000 is invested at 5% interest compounded annually. Its value after 2 years is:",
+   "options": [
+    {
+     "id": "B9-G-FV-022_O1",
+     "text": "Rs 198,000"
+    },
+    {
+     "id": "B9-G-FV-022_O2",
+     "text": "Rs 189,000"
+    },
+    {
+     "id": "B9-G-FV-022_O3",
+     "text": "Rs 163,265"
+    },
+    {
+     "id": "B9-G-FV-022_O4",
+     "text": "Rs 198,450"
+    }
+   ],
+   "answer": 3,
+   "explanation": "F = P(1 + i)ⁿ = 180,000 × 1.05^2 = Rs 198450. Simple interest would give 198000.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-FV-023",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Time value of money",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Rs 70,000 is invested at 12% interest compounded annually. Its value after 2 years is:",
+   "options": [
+    {
+     "id": "B9-G-FV-023_O1",
+     "text": "Rs 55,804"
+    },
+    {
+     "id": "B9-G-FV-023_O2",
+     "text": "Rs 86,800"
+    },
+    {
+     "id": "B9-G-FV-023_O3",
+     "text": "Rs 87,808"
+    },
+    {
+     "id": "B9-G-FV-023_O4",
+     "text": "Rs 78,400"
+    }
+   ],
+   "answer": 2,
+   "explanation": "F = P(1 + i)ⁿ = 70,000 × 1.12^2 = Rs 87808. Simple interest would give 86800.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-FV-024",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Time value of money",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Rs 50,000 is invested at 5% interest compounded annually. Its value after 5 years is:",
+   "options": [
+    {
+     "id": "B9-G-FV-024_O1",
+     "text": "Rs 62,500"
+    },
+    {
+     "id": "B9-G-FV-024_O2",
+     "text": "Rs 63,814"
+    },
+    {
+     "id": "B9-G-FV-024_O3",
+     "text": "Rs 39,176"
+    },
+    {
+     "id": "B9-G-FV-024_O4",
+     "text": "Rs 60,775"
+    }
+   ],
+   "answer": 1,
+   "explanation": "F = P(1 + i)ⁿ = 50,000 × 1.05^5 = Rs 63814. Simple interest would give 62500.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-FV-025",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Time value of money",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Rs 30,000 is invested at 5% interest compounded annually. Its value after 2 years is:",
+   "options": [
+    {
+     "id": "B9-G-FV-025_O1",
+     "text": "Rs 33,000"
+    },
+    {
+     "id": "B9-G-FV-025_O2",
+     "text": "Rs 31,500"
+    },
+    {
+     "id": "B9-G-FV-025_O3",
+     "text": "Rs 27,211"
+    },
+    {
+     "id": "B9-G-FV-025_O4",
+     "text": "Rs 33,075"
+    }
+   ],
+   "answer": 3,
+   "explanation": "F = P(1 + i)ⁿ = 30,000 × 1.05^2 = Rs 33075. Simple interest would give 33000.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-PV-001",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Time value of money",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The present worth of Rs 80,000 receivable after 2 years at 5% per annum (compound) is:",
+   "options": [
+    {
+     "id": "B9-G-PV-001_O1",
+     "text": "Rs 88,200"
+    },
+    {
+     "id": "B9-G-PV-001_O2",
+     "text": "Rs 72,000"
+    },
+    {
+     "id": "B9-G-PV-001_O3",
+     "text": "Rs 72,727"
+    },
+    {
+     "id": "B9-G-PV-001_O4",
+     "text": "Rs 72,562"
+    }
+   ],
+   "answer": 3,
+   "explanation": "P = F/(1 + i)ⁿ = 80,000/1.05^2 = Rs 72562.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-PV-002",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Time value of money",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The present worth of Rs 80,000 receivable after 5 years at 12% per annum (compound) is:",
+   "options": [
+    {
+     "id": "B9-G-PV-002_O1",
+     "text": "Rs 50,000"
+    },
+    {
+     "id": "B9-G-PV-002_O2",
+     "text": "Rs 45,394"
+    },
+    {
+     "id": "B9-G-PV-002_O3",
+     "text": "Rs 32,000"
+    },
+    {
+     "id": "B9-G-PV-002_O4",
+     "text": "Rs 140,987"
+    }
+   ],
+   "answer": 1,
+   "explanation": "P = F/(1 + i)ⁿ = 80,000/1.12^5 = Rs 45394.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-PV-003",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Time value of money",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The present worth of Rs 30,000 receivable after 3 years at 5% per annum (compound) is:",
+   "options": [
+    {
+     "id": "B9-G-PV-003_O1",
+     "text": "Rs 34,729"
+    },
+    {
+     "id": "B9-G-PV-003_O2",
+     "text": "Rs 26,087"
+    },
+    {
+     "id": "B9-G-PV-003_O3",
+     "text": "Rs 25,915"
+    },
+    {
+     "id": "B9-G-PV-003_O4",
+     "text": "Rs 25,500"
+    }
+   ],
+   "answer": 2,
+   "explanation": "P = F/(1 + i)ⁿ = 30,000/1.05^3 = Rs 25915.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-PV-004",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Time value of money",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The present worth of Rs 130,000 receivable after 4 years at 5% per annum (compound) is:",
+   "options": [
+    {
+     "id": "B9-G-PV-004_O1",
+     "text": "Rs 158,016"
+    },
+    {
+     "id": "B9-G-PV-004_O2",
+     "text": "Rs 106,951"
+    },
+    {
+     "id": "B9-G-PV-004_O3",
+     "text": "Rs 104,000"
+    },
+    {
+     "id": "B9-G-PV-004_O4",
+     "text": "Rs 108,333"
+    }
+   ],
+   "answer": 1,
+   "explanation": "P = F/(1 + i)ⁿ = 130,000/1.05^4 = Rs 106951.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-PV-005",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Time value of money",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The present worth of Rs 30,000 receivable after 3 years at 8% per annum (compound) is:",
+   "options": [
+    {
+     "id": "B9-G-PV-005_O1",
+     "text": "Rs 23,815"
+    },
+    {
+     "id": "B9-G-PV-005_O2",
+     "text": "Rs 24,194"
+    },
+    {
+     "id": "B9-G-PV-005_O3",
+     "text": "Rs 22,800"
+    },
+    {
+     "id": "B9-G-PV-005_O4",
+     "text": "Rs 37,791"
+    }
+   ],
+   "answer": 0,
+   "explanation": "P = F/(1 + i)ⁿ = 30,000/1.08^3 = Rs 23815.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-PV-006",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Time value of money",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The present worth of Rs 120,000 receivable after 4 years at 10% per annum (compound) is:",
+   "options": [
+    {
+     "id": "B9-G-PV-006_O1",
+     "text": "Rs 85,714"
+    },
+    {
+     "id": "B9-G-PV-006_O2",
+     "text": "Rs 175,692"
+    },
+    {
+     "id": "B9-G-PV-006_O3",
+     "text": "Rs 72,000"
+    },
+    {
+     "id": "B9-G-PV-006_O4",
+     "text": "Rs 81,962"
+    }
+   ],
+   "answer": 3,
+   "explanation": "P = F/(1 + i)ⁿ = 120,000/1.1^4 = Rs 81962.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-PV-007",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Time value of money",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The present worth of Rs 150,000 receivable after 4 years at 12% per annum (compound) is:",
+   "options": [
+    {
+     "id": "B9-G-PV-007_O1",
+     "text": "Rs 78,000"
+    },
+    {
+     "id": "B9-G-PV-007_O2",
+     "text": "Rs 236,028"
+    },
+    {
+     "id": "B9-G-PV-007_O3",
+     "text": "Rs 95,328"
+    },
+    {
+     "id": "B9-G-PV-007_O4",
+     "text": "Rs 101,351"
+    }
+   ],
+   "answer": 2,
+   "explanation": "P = F/(1 + i)ⁿ = 150,000/1.12^4 = Rs 95328.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-PV-008",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Time value of money",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The present worth of Rs 80,000 receivable after 4 years at 12% per annum (compound) is:",
+   "options": [
+    {
+     "id": "B9-G-PV-008_O1",
+     "text": "Rs 50,841"
+    },
+    {
+     "id": "B9-G-PV-008_O2",
+     "text": "Rs 125,882"
+    },
+    {
+     "id": "B9-G-PV-008_O3",
+     "text": "Rs 54,054"
+    },
+    {
+     "id": "B9-G-PV-008_O4",
+     "text": "Rs 41,600"
+    }
+   ],
+   "answer": 0,
+   "explanation": "P = F/(1 + i)ⁿ = 80,000/1.12^4 = Rs 50841.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-PV-009",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Time value of money",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The present worth of Rs 120,000 receivable after 4 years at 12% per annum (compound) is:",
+   "options": [
+    {
+     "id": "B9-G-PV-009_O1",
+     "text": "Rs 76,262"
+    },
+    {
+     "id": "B9-G-PV-009_O2",
+     "text": "Rs 62,400"
+    },
+    {
+     "id": "B9-G-PV-009_O3",
+     "text": "Rs 188,822"
+    },
+    {
+     "id": "B9-G-PV-009_O4",
+     "text": "Rs 81,081"
+    }
+   ],
+   "answer": 0,
+   "explanation": "P = F/(1 + i)ⁿ = 120,000/1.12^4 = Rs 76262.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-PV-010",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Time value of money",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The present worth of Rs 40,000 receivable after 4 years at 10% per annum (compound) is:",
+   "options": [
+    {
+     "id": "B9-G-PV-010_O1",
+     "text": "Rs 24,000"
+    },
+    {
+     "id": "B9-G-PV-010_O2",
+     "text": "Rs 27,321"
+    },
+    {
+     "id": "B9-G-PV-010_O3",
+     "text": "Rs 28,571"
+    },
+    {
+     "id": "B9-G-PV-010_O4",
+     "text": "Rs 58,564"
+    }
+   ],
+   "answer": 1,
+   "explanation": "P = F/(1 + i)ⁿ = 40,000/1.1^4 = Rs 27321.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-PV-011",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Time value of money",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The present worth of Rs 20,000 receivable after 2 years at 5% per annum (compound) is:",
+   "options": [
+    {
+     "id": "B9-G-PV-011_O1",
+     "text": "Rs 18,000"
+    },
+    {
+     "id": "B9-G-PV-011_O2",
+     "text": "Rs 18,182"
+    },
+    {
+     "id": "B9-G-PV-011_O3",
+     "text": "Rs 22,050"
+    },
+    {
+     "id": "B9-G-PV-011_O4",
+     "text": "Rs 18,141"
+    }
+   ],
+   "answer": 3,
+   "explanation": "P = F/(1 + i)ⁿ = 20,000/1.05^2 = Rs 18141.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-PV-012",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Time value of money",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The present worth of Rs 60,000 receivable after 3 years at 5% per annum (compound) is:",
+   "options": [
+    {
+     "id": "B9-G-PV-012_O1",
+     "text": "Rs 51,000"
+    },
+    {
+     "id": "B9-G-PV-012_O2",
+     "text": "Rs 51,830"
+    },
+    {
+     "id": "B9-G-PV-012_O3",
+     "text": "Rs 52,174"
+    },
+    {
+     "id": "B9-G-PV-012_O4",
+     "text": "Rs 69,458"
+    }
+   ],
+   "answer": 1,
+   "explanation": "P = F/(1 + i)ⁿ = 60,000/1.05^3 = Rs 51830.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-PV-013",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Time value of money",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The present worth of Rs 40,000 receivable after 3 years at 10% per annum (compound) is:",
+   "options": [
+    {
+     "id": "B9-G-PV-013_O1",
+     "text": "Rs 28,000"
+    },
+    {
+     "id": "B9-G-PV-013_O2",
+     "text": "Rs 30,053"
+    },
+    {
+     "id": "B9-G-PV-013_O3",
+     "text": "Rs 53,240"
+    },
+    {
+     "id": "B9-G-PV-013_O4",
+     "text": "Rs 30,769"
+    }
+   ],
+   "answer": 1,
+   "explanation": "P = F/(1 + i)ⁿ = 40,000/1.1^3 = Rs 30053.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-PV-014",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Time value of money",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The present worth of Rs 10,000 receivable after 3 years at 5% per annum (compound) is:",
+   "options": [
+    {
+     "id": "B9-G-PV-014_O1",
+     "text": "Rs 8,500"
+    },
+    {
+     "id": "B9-G-PV-014_O2",
+     "text": "Rs 8,638"
+    },
+    {
+     "id": "B9-G-PV-014_O3",
+     "text": "Rs 8,696"
+    },
+    {
+     "id": "B9-G-PV-014_O4",
+     "text": "Rs 11,576"
+    }
+   ],
+   "answer": 1,
+   "explanation": "P = F/(1 + i)ⁿ = 10,000/1.05^3 = Rs 8638.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-PV-015",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Time value of money",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The present worth of Rs 60,000 receivable after 2 years at 10% per annum (compound) is:",
+   "options": [
+    {
+     "id": "B9-G-PV-015_O1",
+     "text": "Rs 72,600"
+    },
+    {
+     "id": "B9-G-PV-015_O2",
+     "text": "Rs 48,000"
+    },
+    {
+     "id": "B9-G-PV-015_O3",
+     "text": "Rs 50,000"
+    },
+    {
+     "id": "B9-G-PV-015_O4",
+     "text": "Rs 49,587"
+    }
+   ],
+   "answer": 3,
+   "explanation": "P = F/(1 + i)ⁿ = 60,000/1.1^2 = Rs 49587.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-PV-016",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Time value of money",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The present worth of Rs 180,000 receivable after 4 years at 10% per annum (compound) is:",
+   "options": [
+    {
+     "id": "B9-G-PV-016_O1",
+     "text": "Rs 128,571"
+    },
+    {
+     "id": "B9-G-PV-016_O2",
+     "text": "Rs 263,538"
+    },
+    {
+     "id": "B9-G-PV-016_O3",
+     "text": "Rs 108,000"
+    },
+    {
+     "id": "B9-G-PV-016_O4",
+     "text": "Rs 122,942"
+    }
+   ],
+   "answer": 3,
+   "explanation": "P = F/(1 + i)ⁿ = 180,000/1.1^4 = Rs 122942.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-PV-017",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Time value of money",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The present worth of Rs 30,000 receivable after 4 years at 12% per annum (compound) is:",
+   "options": [
+    {
+     "id": "B9-G-PV-017_O1",
+     "text": "Rs 15,600"
+    },
+    {
+     "id": "B9-G-PV-017_O2",
+     "text": "Rs 20,270"
+    },
+    {
+     "id": "B9-G-PV-017_O3",
+     "text": "Rs 47,206"
+    },
+    {
+     "id": "B9-G-PV-017_O4",
+     "text": "Rs 19,066"
+    }
+   ],
+   "answer": 3,
+   "explanation": "P = F/(1 + i)ⁿ = 30,000/1.12^4 = Rs 19066.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-PV-018",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Time value of money",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The present worth of Rs 20,000 receivable after 2 years at 10% per annum (compound) is:",
+   "options": [
+    {
+     "id": "B9-G-PV-018_O1",
+     "text": "Rs 16,529"
+    },
+    {
+     "id": "B9-G-PV-018_O2",
+     "text": "Rs 16,000"
+    },
+    {
+     "id": "B9-G-PV-018_O3",
+     "text": "Rs 24,200"
+    },
+    {
+     "id": "B9-G-PV-018_O4",
+     "text": "Rs 16,667"
+    }
+   ],
+   "answer": 0,
+   "explanation": "P = F/(1 + i)ⁿ = 20,000/1.1^2 = Rs 16529.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-PV-019",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Time value of money",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The present worth of Rs 50,000 receivable after 2 years at 12% per annum (compound) is:",
+   "options": [
+    {
+     "id": "B9-G-PV-019_O1",
+     "text": "Rs 40,323"
+    },
+    {
+     "id": "B9-G-PV-019_O2",
+     "text": "Rs 38,000"
+    },
+    {
+     "id": "B9-G-PV-019_O3",
+     "text": "Rs 39,860"
+    },
+    {
+     "id": "B9-G-PV-019_O4",
+     "text": "Rs 62,720"
+    }
+   ],
+   "answer": 2,
+   "explanation": "P = F/(1 + i)ⁿ = 50,000/1.12^2 = Rs 39860.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-PV-020",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Time value of money",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The present worth of Rs 190,000 receivable after 5 years at 5% per annum (compound) is:",
+   "options": [
+    {
+     "id": "B9-G-PV-020_O1",
+     "text": "Rs 148,870"
+    },
+    {
+     "id": "B9-G-PV-020_O2",
+     "text": "Rs 142,500"
+    },
+    {
+     "id": "B9-G-PV-020_O3",
+     "text": "Rs 152,000"
+    },
+    {
+     "id": "B9-G-PV-020_O4",
+     "text": "Rs 242,493"
+    }
+   ],
+   "answer": 0,
+   "explanation": "P = F/(1 + i)ⁿ = 190,000/1.05^5 = Rs 148870.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-PV-021",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Time value of money",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The present worth of Rs 170,000 receivable after 2 years at 10% per annum (compound) is:",
+   "options": [
+    {
+     "id": "B9-G-PV-021_O1",
+     "text": "Rs 141,667"
+    },
+    {
+     "id": "B9-G-PV-021_O2",
+     "text": "Rs 140,496"
+    },
+    {
+     "id": "B9-G-PV-021_O3",
+     "text": "Rs 136,000"
+    },
+    {
+     "id": "B9-G-PV-021_O4",
+     "text": "Rs 205,700"
+    }
+   ],
+   "answer": 1,
+   "explanation": "P = F/(1 + i)ⁿ = 170,000/1.1^2 = Rs 140496.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-PV-022",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Time value of money",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The present worth of Rs 30,000 receivable after 4 years at 5% per annum (compound) is:",
+   "options": [
+    {
+     "id": "B9-G-PV-022_O1",
+     "text": "Rs 24,681"
+    },
+    {
+     "id": "B9-G-PV-022_O2",
+     "text": "Rs 36,465"
+    },
+    {
+     "id": "B9-G-PV-022_O3",
+     "text": "Rs 25,000"
+    },
+    {
+     "id": "B9-G-PV-022_O4",
+     "text": "Rs 24,000"
+    }
+   ],
+   "answer": 0,
+   "explanation": "P = F/(1 + i)ⁿ = 30,000/1.05^4 = Rs 24681.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-PV-023",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Time value of money",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The present worth of Rs 190,000 receivable after 3 years at 12% per annum (compound) is:",
+   "options": [
+    {
+     "id": "B9-G-PV-023_O1",
+     "text": "Rs 266,936"
+    },
+    {
+     "id": "B9-G-PV-023_O2",
+     "text": "Rs 135,238"
+    },
+    {
+     "id": "B9-G-PV-023_O3",
+     "text": "Rs 121,600"
+    },
+    {
+     "id": "B9-G-PV-023_O4",
+     "text": "Rs 139,706"
+    }
+   ],
+   "answer": 1,
+   "explanation": "P = F/(1 + i)ⁿ = 190,000/1.12^3 = Rs 135238.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-PV-024",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Time value of money",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The present worth of Rs 170,000 receivable after 4 years at 10% per annum (compound) is:",
+   "options": [
+    {
+     "id": "B9-G-PV-024_O1",
+     "text": "Rs 121,429"
+    },
+    {
+     "id": "B9-G-PV-024_O2",
+     "text": "Rs 102,000"
+    },
+    {
+     "id": "B9-G-PV-024_O3",
+     "text": "Rs 248,897"
+    },
+    {
+     "id": "B9-G-PV-024_O4",
+     "text": "Rs 116,112"
+    }
+   ],
+   "answer": 3,
+   "explanation": "P = F/(1 + i)ⁿ = 170,000/1.1^4 = Rs 116112.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-PV-025",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Time value of money",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The present worth of Rs 180,000 receivable after 3 years at 12% per annum (compound) is:",
+   "options": [
+    {
+     "id": "B9-G-PV-025_O1",
+     "text": "Rs 115,200"
+    },
+    {
+     "id": "B9-G-PV-025_O2",
+     "text": "Rs 252,887"
+    },
+    {
+     "id": "B9-G-PV-025_O3",
+     "text": "Rs 128,120"
+    },
+    {
+     "id": "B9-G-PV-025_O4",
+     "text": "Rs 132,353"
+    }
+   ],
+   "answer": 2,
+   "explanation": "P = F/(1 + i)ⁿ = 180,000/1.12^3 = Rs 128120.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-PAYBACK-001",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Project evaluation",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A project costs Rs 1,800,000 and gives a uniform net annual cash inflow of Rs 250,000. Its simple payback period is:",
+   "options": [
+    {
+     "id": "B9-G-PAYBACK-001_O1",
+     "text": "1.39 years"
+    },
+    {
+     "id": "B9-G-PAYBACK-001_O2",
+     "text": "3.60 years"
+    },
+    {
+     "id": "B9-G-PAYBACK-001_O3",
+     "text": "7.20 years"
+    },
+    {
+     "id": "B9-G-PAYBACK-001_O4",
+     "text": "8.20 years"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Payback = initial cost / annual net inflow = 1,800,000/250,000 = 7.20 years. It ignores the time value of money.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-PAYBACK-002",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Project evaluation",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A project costs Rs 2,100,000 and gives a uniform net annual cash inflow of Rs 100,000. Its simple payback period is:",
+   "options": [
+    {
+     "id": "B9-G-PAYBACK-002_O1",
+     "text": "21.00 years"
+    },
+    {
+     "id": "B9-G-PAYBACK-002_O2",
+     "text": "10.50 years"
+    },
+    {
+     "id": "B9-G-PAYBACK-002_O3",
+     "text": "22.00 years"
+    },
+    {
+     "id": "B9-G-PAYBACK-002_O4",
+     "text": "0.48 years"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Payback = initial cost / annual net inflow = 2,100,000/100,000 = 21.00 years. It ignores the time value of money.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-PAYBACK-003",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Project evaluation",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A project costs Rs 2,200,000 and gives a uniform net annual cash inflow of Rs 150,000. Its simple payback period is:",
+   "options": [
+    {
+     "id": "B9-G-PAYBACK-003_O1",
+     "text": "7.33 years"
+    },
+    {
+     "id": "B9-G-PAYBACK-003_O2",
+     "text": "14.67 years"
+    },
+    {
+     "id": "B9-G-PAYBACK-003_O3",
+     "text": "15.67 years"
+    },
+    {
+     "id": "B9-G-PAYBACK-003_O4",
+     "text": "0.68 years"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Payback = initial cost / annual net inflow = 2,200,000/150,000 = 14.67 years. It ignores the time value of money.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-PAYBACK-004",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Project evaluation",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A project costs Rs 1,100,000 and gives a uniform net annual cash inflow of Rs 80,000. Its simple payback period is:",
+   "options": [
+    {
+     "id": "B9-G-PAYBACK-004_O1",
+     "text": "14.75 years"
+    },
+    {
+     "id": "B9-G-PAYBACK-004_O2",
+     "text": "6.88 years"
+    },
+    {
+     "id": "B9-G-PAYBACK-004_O3",
+     "text": "13.75 years"
+    },
+    {
+     "id": "B9-G-PAYBACK-004_O4",
+     "text": "0.73 years"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Payback = initial cost / annual net inflow = 1,100,000/80,000 = 13.75 years. It ignores the time value of money.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-PAYBACK-005",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Project evaluation",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A project costs Rs 2,900,000 and gives a uniform net annual cash inflow of Rs 200,000. Its simple payback period is:",
+   "options": [
+    {
+     "id": "B9-G-PAYBACK-005_O1",
+     "text": "0.69 years"
+    },
+    {
+     "id": "B9-G-PAYBACK-005_O2",
+     "text": "7.25 years"
+    },
+    {
+     "id": "B9-G-PAYBACK-005_O3",
+     "text": "14.50 years"
+    },
+    {
+     "id": "B9-G-PAYBACK-005_O4",
+     "text": "15.50 years"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Payback = initial cost / annual net inflow = 2,900,000/200,000 = 14.50 years. It ignores the time value of money.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-PAYBACK-006",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Project evaluation",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A project costs Rs 2,200,000 and gives a uniform net annual cash inflow of Rs 80,000. Its simple payback period is:",
+   "options": [
+    {
+     "id": "B9-G-PAYBACK-006_O1",
+     "text": "13.75 years"
+    },
+    {
+     "id": "B9-G-PAYBACK-006_O2",
+     "text": "0.36 years"
+    },
+    {
+     "id": "B9-G-PAYBACK-006_O3",
+     "text": "28.50 years"
+    },
+    {
+     "id": "B9-G-PAYBACK-006_O4",
+     "text": "27.50 years"
+    }
+   ],
+   "answer": 3,
+   "explanation": "Payback = initial cost / annual net inflow = 2,200,000/80,000 = 27.50 years. It ignores the time value of money.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-PAYBACK-007",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Project evaluation",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A project costs Rs 1,100,000 and gives a uniform net annual cash inflow of Rs 125,000. Its simple payback period is:",
+   "options": [
+    {
+     "id": "B9-G-PAYBACK-007_O1",
+     "text": "9.80 years"
+    },
+    {
+     "id": "B9-G-PAYBACK-007_O2",
+     "text": "1.14 years"
+    },
+    {
+     "id": "B9-G-PAYBACK-007_O3",
+     "text": "4.40 years"
+    },
+    {
+     "id": "B9-G-PAYBACK-007_O4",
+     "text": "8.80 years"
+    }
+   ],
+   "answer": 3,
+   "explanation": "Payback = initial cost / annual net inflow = 1,100,000/125,000 = 8.80 years. It ignores the time value of money.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-PAYBACK-008",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Project evaluation",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A project costs Rs 2,400,000 and gives a uniform net annual cash inflow of Rs 50,000. Its simple payback period is:",
+   "options": [
+    {
+     "id": "B9-G-PAYBACK-008_O1",
+     "text": "0.21 years"
+    },
+    {
+     "id": "B9-G-PAYBACK-008_O2",
+     "text": "48.00 years"
+    },
+    {
+     "id": "B9-G-PAYBACK-008_O3",
+     "text": "24.00 years"
+    },
+    {
+     "id": "B9-G-PAYBACK-008_O4",
+     "text": "49.00 years"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Payback = initial cost / annual net inflow = 2,400,000/50,000 = 48.00 years. It ignores the time value of money.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-PAYBACK-009",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Project evaluation",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A project costs Rs 2,600,000 and gives a uniform net annual cash inflow of Rs 150,000. Its simple payback period is:",
+   "options": [
+    {
+     "id": "B9-G-PAYBACK-009_O1",
+     "text": "0.58 years"
+    },
+    {
+     "id": "B9-G-PAYBACK-009_O2",
+     "text": "18.33 years"
+    },
+    {
+     "id": "B9-G-PAYBACK-009_O3",
+     "text": "8.67 years"
+    },
+    {
+     "id": "B9-G-PAYBACK-009_O4",
+     "text": "17.33 years"
+    }
+   ],
+   "answer": 3,
+   "explanation": "Payback = initial cost / annual net inflow = 2,600,000/150,000 = 17.33 years. It ignores the time value of money.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-PAYBACK-010",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Project evaluation",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A project costs Rs 1,600,000 and gives a uniform net annual cash inflow of Rs 250,000. Its simple payback period is:",
+   "options": [
+    {
+     "id": "B9-G-PAYBACK-010_O1",
+     "text": "3.20 years"
+    },
+    {
+     "id": "B9-G-PAYBACK-010_O2",
+     "text": "7.40 years"
+    },
+    {
+     "id": "B9-G-PAYBACK-010_O3",
+     "text": "6.40 years"
+    },
+    {
+     "id": "B9-G-PAYBACK-010_O4",
+     "text": "1.56 years"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Payback = initial cost / annual net inflow = 1,600,000/250,000 = 6.40 years. It ignores the time value of money.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-PAYBACK-011",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Project evaluation",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A project costs Rs 300,000 and gives a uniform net annual cash inflow of Rs 200,000. Its simple payback period is:",
+   "options": [
+    {
+     "id": "B9-G-PAYBACK-011_O1",
+     "text": "0.75 years"
+    },
+    {
+     "id": "B9-G-PAYBACK-011_O2",
+     "text": "2.50 years"
+    },
+    {
+     "id": "B9-G-PAYBACK-011_O3",
+     "text": "6.67 years"
+    },
+    {
+     "id": "B9-G-PAYBACK-011_O4",
+     "text": "1.50 years"
+    }
+   ],
+   "answer": 3,
+   "explanation": "Payback = initial cost / annual net inflow = 300,000/200,000 = 1.50 years. It ignores the time value of money.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-PAYBACK-012",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Project evaluation",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A project costs Rs 2,300,000 and gives a uniform net annual cash inflow of Rs 80,000. Its simple payback period is:",
+   "options": [
+    {
+     "id": "B9-G-PAYBACK-012_O1",
+     "text": "28.75 years"
+    },
+    {
+     "id": "B9-G-PAYBACK-012_O2",
+     "text": "0.35 years"
+    },
+    {
+     "id": "B9-G-PAYBACK-012_O3",
+     "text": "14.38 years"
+    },
+    {
+     "id": "B9-G-PAYBACK-012_O4",
+     "text": "29.75 years"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Payback = initial cost / annual net inflow = 2,300,000/80,000 = 28.75 years. It ignores the time value of money.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-PAYBACK-013",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Project evaluation",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A project costs Rs 2,200,000 and gives a uniform net annual cash inflow of Rs 100,000. Its simple payback period is:",
+   "options": [
+    {
+     "id": "B9-G-PAYBACK-013_O1",
+     "text": "0.45 years"
+    },
+    {
+     "id": "B9-G-PAYBACK-013_O2",
+     "text": "11.00 years"
+    },
+    {
+     "id": "B9-G-PAYBACK-013_O3",
+     "text": "22.00 years"
+    },
+    {
+     "id": "B9-G-PAYBACK-013_O4",
+     "text": "23.00 years"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Payback = initial cost / annual net inflow = 2,200,000/100,000 = 22.00 years. It ignores the time value of money.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-PAYBACK-014",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Project evaluation",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A project costs Rs 700,000 and gives a uniform net annual cash inflow of Rs 100,000. Its simple payback period is:",
+   "options": [
+    {
+     "id": "B9-G-PAYBACK-014_O1",
+     "text": "8.00 years"
+    },
+    {
+     "id": "B9-G-PAYBACK-014_O2",
+     "text": "3.50 years"
+    },
+    {
+     "id": "B9-G-PAYBACK-014_O3",
+     "text": "7.00 years"
+    },
+    {
+     "id": "B9-G-PAYBACK-014_O4",
+     "text": "1.43 years"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Payback = initial cost / annual net inflow = 700,000/100,000 = 7.00 years. It ignores the time value of money.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-PAYBACK-015",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Project evaluation",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A project costs Rs 600,000 and gives a uniform net annual cash inflow of Rs 250,000. Its simple payback period is:",
+   "options": [
+    {
+     "id": "B9-G-PAYBACK-015_O1",
+     "text": "4.17 years"
+    },
+    {
+     "id": "B9-G-PAYBACK-015_O2",
+     "text": "2.40 years"
+    },
+    {
+     "id": "B9-G-PAYBACK-015_O3",
+     "text": "3.40 years"
+    },
+    {
+     "id": "B9-G-PAYBACK-015_O4",
+     "text": "1.20 years"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Payback = initial cost / annual net inflow = 600,000/250,000 = 2.40 years. It ignores the time value of money.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-PAYBACK-016",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Project evaluation",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A project costs Rs 2,400,000 and gives a uniform net annual cash inflow of Rs 200,000. Its simple payback period is:",
+   "options": [
+    {
+     "id": "B9-G-PAYBACK-016_O1",
+     "text": "13.00 years"
+    },
+    {
+     "id": "B9-G-PAYBACK-016_O2",
+     "text": "0.83 years"
+    },
+    {
+     "id": "B9-G-PAYBACK-016_O3",
+     "text": "12.00 years"
+    },
+    {
+     "id": "B9-G-PAYBACK-016_O4",
+     "text": "6.00 years"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Payback = initial cost / annual net inflow = 2,400,000/200,000 = 12.00 years. It ignores the time value of money.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-PAYBACK-017",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Project evaluation",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A project costs Rs 2,800,000 and gives a uniform net annual cash inflow of Rs 150,000. Its simple payback period is:",
+   "options": [
+    {
+     "id": "B9-G-PAYBACK-017_O1",
+     "text": "9.33 years"
+    },
+    {
+     "id": "B9-G-PAYBACK-017_O2",
+     "text": "18.67 years"
+    },
+    {
+     "id": "B9-G-PAYBACK-017_O3",
+     "text": "0.54 years"
+    },
+    {
+     "id": "B9-G-PAYBACK-017_O4",
+     "text": "19.67 years"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Payback = initial cost / annual net inflow = 2,800,000/150,000 = 18.67 years. It ignores the time value of money.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-PAYBACK-018",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Project evaluation",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A project costs Rs 800,000 and gives a uniform net annual cash inflow of Rs 250,000. Its simple payback period is:",
+   "options": [
+    {
+     "id": "B9-G-PAYBACK-018_O1",
+     "text": "3.20 years"
+    },
+    {
+     "id": "B9-G-PAYBACK-018_O2",
+     "text": "1.60 years"
+    },
+    {
+     "id": "B9-G-PAYBACK-018_O3",
+     "text": "4.20 years"
+    },
+    {
+     "id": "B9-G-PAYBACK-018_O4",
+     "text": "3.12 years"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Payback = initial cost / annual net inflow = 800,000/250,000 = 3.20 years. It ignores the time value of money.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-PAYBACK-019",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Project evaluation",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A project costs Rs 2,700,000 and gives a uniform net annual cash inflow of Rs 80,000. Its simple payback period is:",
+   "options": [
+    {
+     "id": "B9-G-PAYBACK-019_O1",
+     "text": "33.75 years"
+    },
+    {
+     "id": "B9-G-PAYBACK-019_O2",
+     "text": "16.88 years"
+    },
+    {
+     "id": "B9-G-PAYBACK-019_O3",
+     "text": "34.75 years"
+    },
+    {
+     "id": "B9-G-PAYBACK-019_O4",
+     "text": "0.30 years"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Payback = initial cost / annual net inflow = 2,700,000/80,000 = 33.75 years. It ignores the time value of money.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-PAYBACK-020",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Project evaluation",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A project costs Rs 1,400,000 and gives a uniform net annual cash inflow of Rs 150,000. Its simple payback period is:",
+   "options": [
+    {
+     "id": "B9-G-PAYBACK-020_O1",
+     "text": "10.33 years"
+    },
+    {
+     "id": "B9-G-PAYBACK-020_O2",
+     "text": "9.33 years"
+    },
+    {
+     "id": "B9-G-PAYBACK-020_O3",
+     "text": "1.07 years"
+    },
+    {
+     "id": "B9-G-PAYBACK-020_O4",
+     "text": "4.67 years"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Payback = initial cost / annual net inflow = 1,400,000/150,000 = 9.33 years. It ignores the time value of money.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-PAYBACK-021",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Project evaluation",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A project costs Rs 2,000,000 and gives a uniform net annual cash inflow of Rs 100,000. Its simple payback period is:",
+   "options": [
+    {
+     "id": "B9-G-PAYBACK-021_O1",
+     "text": "0.50 years"
+    },
+    {
+     "id": "B9-G-PAYBACK-021_O2",
+     "text": "20.00 years"
+    },
+    {
+     "id": "B9-G-PAYBACK-021_O3",
+     "text": "10.00 years"
+    },
+    {
+     "id": "B9-G-PAYBACK-021_O4",
+     "text": "21.00 years"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Payback = initial cost / annual net inflow = 2,000,000/100,000 = 20.00 years. It ignores the time value of money.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-PAYBACK-022",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Project evaluation",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A project costs Rs 400,000 and gives a uniform net annual cash inflow of Rs 50,000. Its simple payback period is:",
+   "options": [
+    {
+     "id": "B9-G-PAYBACK-022_O1",
+     "text": "1.25 years"
+    },
+    {
+     "id": "B9-G-PAYBACK-022_O2",
+     "text": "8.00 years"
+    },
+    {
+     "id": "B9-G-PAYBACK-022_O3",
+     "text": "4.00 years"
+    },
+    {
+     "id": "B9-G-PAYBACK-022_O4",
+     "text": "9.00 years"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Payback = initial cost / annual net inflow = 400,000/50,000 = 8.00 years. It ignores the time value of money.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-PAYBACK-023",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Project evaluation",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A project costs Rs 2,500,000 and gives a uniform net annual cash inflow of Rs 80,000. Its simple payback period is:",
+   "options": [
+    {
+     "id": "B9-G-PAYBACK-023_O1",
+     "text": "32.25 years"
+    },
+    {
+     "id": "B9-G-PAYBACK-023_O2",
+     "text": "31.25 years"
+    },
+    {
+     "id": "B9-G-PAYBACK-023_O3",
+     "text": "0.32 years"
+    },
+    {
+     "id": "B9-G-PAYBACK-023_O4",
+     "text": "15.62 years"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Payback = initial cost / annual net inflow = 2,500,000/80,000 = 31.25 years. It ignores the time value of money.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-PAYBACK-024",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Project evaluation",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A project costs Rs 1,000,000 and gives a uniform net annual cash inflow of Rs 150,000. Its simple payback period is:",
+   "options": [
+    {
+     "id": "B9-G-PAYBACK-024_O1",
+     "text": "7.67 years"
+    },
+    {
+     "id": "B9-G-PAYBACK-024_O2",
+     "text": "6.67 years"
+    },
+    {
+     "id": "B9-G-PAYBACK-024_O3",
+     "text": "1.50 years"
+    },
+    {
+     "id": "B9-G-PAYBACK-024_O4",
+     "text": "3.33 years"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Payback = initial cost / annual net inflow = 1,000,000/150,000 = 6.67 years. It ignores the time value of money.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-PAYBACK-025",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Project evaluation",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A project costs Rs 2,900,000 and gives a uniform net annual cash inflow of Rs 250,000. Its simple payback period is:",
+   "options": [
+    {
+     "id": "B9-G-PAYBACK-025_O1",
+     "text": "11.60 years"
+    },
+    {
+     "id": "B9-G-PAYBACK-025_O2",
+     "text": "5.80 years"
+    },
+    {
+     "id": "B9-G-PAYBACK-025_O3",
+     "text": "0.86 years"
+    },
+    {
+     "id": "B9-G-PAYBACK-025_O4",
+     "text": "12.60 years"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Payback = initial cost / annual net inflow = 2,900,000/250,000 = 11.60 years. It ignores the time value of money.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-BCR-001",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Project evaluation",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The present worth of benefits of a road project is Rs 54 lakh and that of costs is Rs 153 lakh. The benefit–cost ratio is:",
+   "options": [
+    {
+     "id": "B9-G-BCR-001_O1",
+     "text": "0.32"
+    },
+    {
+     "id": "B9-G-BCR-001_O2",
+     "text": "0.35"
+    },
+    {
+     "id": "B9-G-BCR-001_O3",
+     "text": "2.83"
+    },
+    {
+     "id": "B9-G-BCR-001_O4",
+     "text": "0.39"
+    }
+   ],
+   "answer": 1,
+   "explanation": "BCR = PW benefits / PW costs = 54/153 = 0.35, so the project is not acceptable (BCR < 1).",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-BCR-002",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Project evaluation",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The present worth of benefits of a road project is Rs 267 lakh and that of costs is Rs 226 lakh. The benefit–cost ratio is:",
+   "options": [
+    {
+     "id": "B9-G-BCR-002_O1",
+     "text": "0.18"
+    },
+    {
+     "id": "B9-G-BCR-002_O2",
+     "text": "1.18"
+    },
+    {
+     "id": "B9-G-BCR-002_O3",
+     "text": "0.85"
+    },
+    {
+     "id": "B9-G-BCR-002_O4",
+     "text": "0.15"
+    }
+   ],
+   "answer": 1,
+   "explanation": "BCR = PW benefits / PW costs = 267/226 = 1.18, so the project is acceptable (BCR > 1).",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-BCR-003",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Project evaluation",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The present worth of benefits of a road project is Rs 75 lakh and that of costs is Rs 89 lakh. The benefit–cost ratio is:",
+   "options": [
+    {
+     "id": "B9-G-BCR-003_O1",
+     "text": "0.84"
+    },
+    {
+     "id": "B9-G-BCR-003_O2",
+     "text": "0.93"
+    },
+    {
+     "id": "B9-G-BCR-003_O3",
+     "text": "0.76"
+    },
+    {
+     "id": "B9-G-BCR-003_O4",
+     "text": "1.19"
+    }
+   ],
+   "answer": 0,
+   "explanation": "BCR = PW benefits / PW costs = 75/89 = 0.84, so the project is not acceptable (BCR < 1).",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-BCR-004",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Project evaluation",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The present worth of benefits of a road project is Rs 116 lakh and that of costs is Rs 167 lakh. The benefit–cost ratio is:",
+   "options": [
+    {
+     "id": "B9-G-BCR-004_O1",
+     "text": "0.69"
+    },
+    {
+     "id": "B9-G-BCR-004_O2",
+     "text": "0.63"
+    },
+    {
+     "id": "B9-G-BCR-004_O3",
+     "text": "1.44"
+    },
+    {
+     "id": "B9-G-BCR-004_O4",
+     "text": "0.76"
+    }
+   ],
+   "answer": 0,
+   "explanation": "BCR = PW benefits / PW costs = 116/167 = 0.69, so the project is not acceptable (BCR < 1).",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-BCR-005",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Project evaluation",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The present worth of benefits of a road project is Rs 248 lakh and that of costs is Rs 124 lakh. The benefit–cost ratio is:",
+   "options": [
+    {
+     "id": "B9-G-BCR-005_O1",
+     "text": "2.00"
+    },
+    {
+     "id": "B9-G-BCR-005_O2",
+     "text": "2.20"
+    },
+    {
+     "id": "B9-G-BCR-005_O3",
+     "text": "0.50"
+    },
+    {
+     "id": "B9-G-BCR-005_O4",
+     "text": "1.00"
+    }
+   ],
+   "answer": 0,
+   "explanation": "BCR = PW benefits / PW costs = 248/124 = 2.00, so the project is acceptable (BCR > 1).",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-BCR-006",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Project evaluation",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The present worth of benefits of a road project is Rs 199 lakh and that of costs is Rs 152 lakh. The benefit–cost ratio is:",
+   "options": [
+    {
+     "id": "B9-G-BCR-006_O1",
+     "text": "0.31"
+    },
+    {
+     "id": "B9-G-BCR-006_O2",
+     "text": "0.24"
+    },
+    {
+     "id": "B9-G-BCR-006_O3",
+     "text": "0.76"
+    },
+    {
+     "id": "B9-G-BCR-006_O4",
+     "text": "1.31"
+    }
+   ],
+   "answer": 3,
+   "explanation": "BCR = PW benefits / PW costs = 199/152 = 1.31, so the project is acceptable (BCR > 1).",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-BCR-007",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Project evaluation",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The present worth of benefits of a road project is Rs 194 lakh and that of costs is Rs 225 lakh. The benefit–cost ratio is:",
+   "options": [
+    {
+     "id": "B9-G-BCR-007_O1",
+     "text": "1.16"
+    },
+    {
+     "id": "B9-G-BCR-007_O2",
+     "text": "0.95"
+    },
+    {
+     "id": "B9-G-BCR-007_O3",
+     "text": "0.86"
+    },
+    {
+     "id": "B9-G-BCR-007_O4",
+     "text": "0.78"
+    }
+   ],
+   "answer": 2,
+   "explanation": "BCR = PW benefits / PW costs = 194/225 = 0.86, so the project is not acceptable (BCR < 1).",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-BCR-008",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Project evaluation",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The present worth of benefits of a road project is Rs 226 lakh and that of costs is Rs 97 lakh. The benefit–cost ratio is:",
+   "options": [
+    {
+     "id": "B9-G-BCR-008_O1",
+     "text": "1.33"
+    },
+    {
+     "id": "B9-G-BCR-008_O2",
+     "text": "0.57"
+    },
+    {
+     "id": "B9-G-BCR-008_O3",
+     "text": "0.43"
+    },
+    {
+     "id": "B9-G-BCR-008_O4",
+     "text": "2.33"
+    }
+   ],
+   "answer": 3,
+   "explanation": "BCR = PW benefits / PW costs = 226/97 = 2.33, so the project is acceptable (BCR > 1).",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-BCR-009",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Project evaluation",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The present worth of benefits of a road project is Rs 113 lakh and that of costs is Rs 198 lakh. The benefit–cost ratio is:",
+   "options": [
+    {
+     "id": "B9-G-BCR-009_O1",
+     "text": "0.63"
+    },
+    {
+     "id": "B9-G-BCR-009_O2",
+     "text": "0.51"
+    },
+    {
+     "id": "B9-G-BCR-009_O3",
+     "text": "1.75"
+    },
+    {
+     "id": "B9-G-BCR-009_O4",
+     "text": "0.57"
+    }
+   ],
+   "answer": 3,
+   "explanation": "BCR = PW benefits / PW costs = 113/198 = 0.57, so the project is not acceptable (BCR < 1).",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-BCR-010",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Project evaluation",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The present worth of benefits of a road project is Rs 98 lakh and that of costs is Rs 105 lakh. The benefit–cost ratio is:",
+   "options": [
+    {
+     "id": "B9-G-BCR-010_O1",
+     "text": "1.03"
+    },
+    {
+     "id": "B9-G-BCR-010_O2",
+     "text": "1.07"
+    },
+    {
+     "id": "B9-G-BCR-010_O3",
+     "text": "0.93"
+    },
+    {
+     "id": "B9-G-BCR-010_O4",
+     "text": "0.84"
+    }
+   ],
+   "answer": 2,
+   "explanation": "BCR = PW benefits / PW costs = 98/105 = 0.93, so the project is not acceptable (BCR < 1).",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-BCR-011",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Project evaluation",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The present worth of benefits of a road project is Rs 163 lakh and that of costs is Rs 56 lakh. The benefit–cost ratio is:",
+   "options": [
+    {
+     "id": "B9-G-BCR-011_O1",
+     "text": "1.91"
+    },
+    {
+     "id": "B9-G-BCR-011_O2",
+     "text": "0.34"
+    },
+    {
+     "id": "B9-G-BCR-011_O3",
+     "text": "0.66"
+    },
+    {
+     "id": "B9-G-BCR-011_O4",
+     "text": "2.91"
+    }
+   ],
+   "answer": 3,
+   "explanation": "BCR = PW benefits / PW costs = 163/56 = 2.91, so the project is acceptable (BCR > 1).",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-BCR-012",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Project evaluation",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The present worth of benefits of a road project is Rs 272 lakh and that of costs is Rs 46 lakh. The benefit–cost ratio is:",
+   "options": [
+    {
+     "id": "B9-G-BCR-012_O1",
+     "text": "5.91"
+    },
+    {
+     "id": "B9-G-BCR-012_O2",
+     "text": "0.83"
+    },
+    {
+     "id": "B9-G-BCR-012_O3",
+     "text": "0.17"
+    },
+    {
+     "id": "B9-G-BCR-012_O4",
+     "text": "4.91"
+    }
+   ],
+   "answer": 0,
+   "explanation": "BCR = PW benefits / PW costs = 272/46 = 5.91, so the project is acceptable (BCR > 1).",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-BCR-013",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Project evaluation",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The present worth of benefits of a road project is Rs 249 lakh and that of costs is Rs 247 lakh. The benefit–cost ratio is:",
+   "options": [
+    {
+     "id": "B9-G-BCR-013_O1",
+     "text": "1.01"
+    },
+    {
+     "id": "B9-G-BCR-013_O2",
+     "text": "1.11"
+    },
+    {
+     "id": "B9-G-BCR-013_O3",
+     "text": "0.01"
+    },
+    {
+     "id": "B9-G-BCR-013_O4",
+     "text": "0.99"
+    }
+   ],
+   "answer": 0,
+   "explanation": "BCR = PW benefits / PW costs = 249/247 = 1.01, so the project is acceptable (BCR > 1).",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-BCR-014",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Project evaluation",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The present worth of benefits of a road project is Rs 259 lakh and that of costs is Rs 51 lakh. The benefit–cost ratio is:",
+   "options": [
+    {
+     "id": "B9-G-BCR-014_O1",
+     "text": "0.20"
+    },
+    {
+     "id": "B9-G-BCR-014_O2",
+     "text": "4.08"
+    },
+    {
+     "id": "B9-G-BCR-014_O3",
+     "text": "5.08"
+    },
+    {
+     "id": "B9-G-BCR-014_O4",
+     "text": "0.80"
+    }
+   ],
+   "answer": 2,
+   "explanation": "BCR = PW benefits / PW costs = 259/51 = 5.08, so the project is acceptable (BCR > 1).",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-BCR-015",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Project evaluation",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The present worth of benefits of a road project is Rs 273 lakh and that of costs is Rs 50 lakh. The benefit–cost ratio is:",
+   "options": [
+    {
+     "id": "B9-G-BCR-015_O1",
+     "text": "0.18"
+    },
+    {
+     "id": "B9-G-BCR-015_O2",
+     "text": "5.46"
+    },
+    {
+     "id": "B9-G-BCR-015_O3",
+     "text": "4.46"
+    },
+    {
+     "id": "B9-G-BCR-015_O4",
+     "text": "0.82"
+    }
+   ],
+   "answer": 1,
+   "explanation": "BCR = PW benefits / PW costs = 273/50 = 5.46, so the project is acceptable (BCR > 1).",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-BCR-016",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Project evaluation",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The present worth of benefits of a road project is Rs 56 lakh and that of costs is Rs 251 lakh. The benefit–cost ratio is:",
+   "options": [
+    {
+     "id": "B9-G-BCR-016_O1",
+     "text": "0.22"
+    },
+    {
+     "id": "B9-G-BCR-016_O2",
+     "text": "0.25"
+    },
+    {
+     "id": "B9-G-BCR-016_O3",
+     "text": "4.48"
+    },
+    {
+     "id": "B9-G-BCR-016_O4",
+     "text": "0.20"
+    }
+   ],
+   "answer": 0,
+   "explanation": "BCR = PW benefits / PW costs = 56/251 = 0.22, so the project is not acceptable (BCR < 1).",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-BCR-017",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Project evaluation",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The present worth of benefits of a road project is Rs 191 lakh and that of costs is Rs 191 lakh. The benefit–cost ratio is:",
+   "options": [
+    {
+     "id": "B9-G-BCR-017_O1",
+     "text": "0.90"
+    },
+    {
+     "id": "B9-G-BCR-017_O2",
+     "text": "1.10"
+    },
+    {
+     "id": "B9-G-BCR-017_O3",
+     "text": "0.00"
+    },
+    {
+     "id": "B9-G-BCR-017_O4",
+     "text": "1.00"
+    }
+   ],
+   "answer": 3,
+   "explanation": "BCR = PW benefits / PW costs = 191/191 = 1.00, so the project is marginal.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-BCR-018",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Project evaluation",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The present worth of benefits of a road project is Rs 51 lakh and that of costs is Rs 90 lakh. The benefit–cost ratio is:",
+   "options": [
+    {
+     "id": "B9-G-BCR-018_O1",
+     "text": "0.62"
+    },
+    {
+     "id": "B9-G-BCR-018_O2",
+     "text": "0.57"
+    },
+    {
+     "id": "B9-G-BCR-018_O3",
+     "text": "0.51"
+    },
+    {
+     "id": "B9-G-BCR-018_O4",
+     "text": "1.76"
+    }
+   ],
+   "answer": 1,
+   "explanation": "BCR = PW benefits / PW costs = 51/90 = 0.57, so the project is not acceptable (BCR < 1).",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-BCR-019",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Project evaluation",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The present worth of benefits of a road project is Rs 243 lakh and that of costs is Rs 57 lakh. The benefit–cost ratio is:",
+   "options": [
+    {
+     "id": "B9-G-BCR-019_O1",
+     "text": "0.77"
+    },
+    {
+     "id": "B9-G-BCR-019_O2",
+     "text": "4.26"
+    },
+    {
+     "id": "B9-G-BCR-019_O3",
+     "text": "3.26"
+    },
+    {
+     "id": "B9-G-BCR-019_O4",
+     "text": "0.23"
+    }
+   ],
+   "answer": 1,
+   "explanation": "BCR = PW benefits / PW costs = 243/57 = 4.26, so the project is acceptable (BCR > 1).",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-BCR-020",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Project evaluation",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The present worth of benefits of a road project is Rs 114 lakh and that of costs is Rs 248 lakh. The benefit–cost ratio is:",
+   "options": [
+    {
+     "id": "B9-G-BCR-020_O1",
+     "text": "0.46"
+    },
+    {
+     "id": "B9-G-BCR-020_O2",
+     "text": "2.18"
+    },
+    {
+     "id": "B9-G-BCR-020_O3",
+     "text": "0.41"
+    },
+    {
+     "id": "B9-G-BCR-020_O4",
+     "text": "0.51"
+    }
+   ],
+   "answer": 0,
+   "explanation": "BCR = PW benefits / PW costs = 114/248 = 0.46, so the project is not acceptable (BCR < 1).",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-BCR-021",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Project evaluation",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The present worth of benefits of a road project is Rs 260 lakh and that of costs is Rs 154 lakh. The benefit–cost ratio is:",
+   "options": [
+    {
+     "id": "B9-G-BCR-021_O1",
+     "text": "1.69"
+    },
+    {
+     "id": "B9-G-BCR-021_O2",
+     "text": "0.41"
+    },
+    {
+     "id": "B9-G-BCR-021_O3",
+     "text": "0.59"
+    },
+    {
+     "id": "B9-G-BCR-021_O4",
+     "text": "0.69"
+    }
+   ],
+   "answer": 0,
+   "explanation": "BCR = PW benefits / PW costs = 260/154 = 1.69, so the project is acceptable (BCR > 1).",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-BCR-022",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Project evaluation",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The present worth of benefits of a road project is Rs 144 lakh and that of costs is Rs 220 lakh. The benefit–cost ratio is:",
+   "options": [
+    {
+     "id": "B9-G-BCR-022_O1",
+     "text": "1.53"
+    },
+    {
+     "id": "B9-G-BCR-022_O2",
+     "text": "0.72"
+    },
+    {
+     "id": "B9-G-BCR-022_O3",
+     "text": "0.59"
+    },
+    {
+     "id": "B9-G-BCR-022_O4",
+     "text": "0.65"
+    }
+   ],
+   "answer": 3,
+   "explanation": "BCR = PW benefits / PW costs = 144/220 = 0.65, so the project is not acceptable (BCR < 1).",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-BCR-023",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Project evaluation",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The present worth of benefits of a road project is Rs 144 lakh and that of costs is Rs 167 lakh. The benefit–cost ratio is:",
+   "options": [
+    {
+     "id": "B9-G-BCR-023_O1",
+     "text": "0.86"
+    },
+    {
+     "id": "B9-G-BCR-023_O2",
+     "text": "0.95"
+    },
+    {
+     "id": "B9-G-BCR-023_O3",
+     "text": "1.16"
+    },
+    {
+     "id": "B9-G-BCR-023_O4",
+     "text": "0.78"
+    }
+   ],
+   "answer": 0,
+   "explanation": "BCR = PW benefits / PW costs = 144/167 = 0.86, so the project is not acceptable (BCR < 1).",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-BCR-024",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Project evaluation",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The present worth of benefits of a road project is Rs 223 lakh and that of costs is Rs 109 lakh. The benefit–cost ratio is:",
+   "options": [
+    {
+     "id": "B9-G-BCR-024_O1",
+     "text": "1.05"
+    },
+    {
+     "id": "B9-G-BCR-024_O2",
+     "text": "0.51"
+    },
+    {
+     "id": "B9-G-BCR-024_O3",
+     "text": "2.05"
+    },
+    {
+     "id": "B9-G-BCR-024_O4",
+     "text": "0.49"
+    }
+   ],
+   "answer": 2,
+   "explanation": "BCR = PW benefits / PW costs = 223/109 = 2.05, so the project is acceptable (BCR > 1).",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-BCR-025",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Project evaluation",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The present worth of benefits of a road project is Rs 60 lakh and that of costs is Rs 223 lakh. The benefit–cost ratio is:",
+   "options": [
+    {
+     "id": "B9-G-BCR-025_O1",
+     "text": "3.72"
+    },
+    {
+     "id": "B9-G-BCR-025_O2",
+     "text": "0.30"
+    },
+    {
+     "id": "B9-G-BCR-025_O3",
+     "text": "0.27"
+    },
+    {
+     "id": "B9-G-BCR-025_O4",
+     "text": "0.24"
+    }
+   ],
+   "answer": 2,
+   "explanation": "BCR = PW benefits / PW costs = 60/223 = 0.27, so the project is not acceptable (BCR < 1).",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-NPV-001",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Project evaluation",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A project needs an investment of Rs 1,700,000 now and returns Rs 570,000 at the end of each year for 5 years. At 12% discount rate (P/A factor = 3.6048), the NPV is:",
+   "options": [
+    {
+     "id": "B9-G-NPV-001_O1",
+     "text": "Rs 354,722"
+    },
+    {
+     "id": "B9-G-NPV-001_O2",
+     "text": "Rs -82,833"
+    },
+    {
+     "id": "B9-G-NPV-001_O3",
+     "text": "Rs 2,054,722"
+    },
+    {
+     "id": "B9-G-NPV-001_O4",
+     "text": "Rs 1,150,000"
+    }
+   ],
+   "answer": 0,
+   "explanation": "NPV = −1,700,000 + 570,000 × 3.6048 = Rs 354722. A positive NPV means the project is acceptable.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-NPV-002",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Project evaluation",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A project needs an investment of Rs 1,700,000 now and returns Rs 540,000 at the end of each year for 5 years. At 10% discount rate (P/A factor = 3.7908), the NPV is:",
+   "options": [
+    {
+     "id": "B9-G-NPV-002_O1",
+     "text": "Rs -23,512"
+    },
+    {
+     "id": "B9-G-NPV-002_O2",
+     "text": "Rs 347,025"
+    },
+    {
+     "id": "B9-G-NPV-002_O3",
+     "text": "Rs 2,047,025"
+    },
+    {
+     "id": "B9-G-NPV-002_O4",
+     "text": "Rs 1,000,000"
+    }
+   ],
+   "answer": 1,
+   "explanation": "NPV = −1,700,000 + 540,000 × 3.7908 = Rs 347025. A positive NPV means the project is acceptable.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-NPV-003",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Project evaluation",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A project needs an investment of Rs 500,000 now and returns Rs 290,000 at the end of each year for 4 years. At 10% discount rate (P/A factor = 3.1699), the NPV is:",
+   "options": [
+    {
+     "id": "B9-G-NPV-003_O1",
+     "text": "Rs 419,261"
+    },
+    {
+     "id": "B9-G-NPV-003_O2",
+     "text": "Rs 660,000"
+    },
+    {
+     "id": "B9-G-NPV-003_O3",
+     "text": "Rs 292,296"
+    },
+    {
+     "id": "B9-G-NPV-003_O4",
+     "text": "Rs 919,261"
+    }
+   ],
+   "answer": 0,
+   "explanation": "NPV = −500,000 + 290,000 × 3.1699 = Rs 419261. A positive NPV means the project is acceptable.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-NPV-004",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Project evaluation",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A project needs an investment of Rs 700,000 now and returns Rs 500,000 at the end of each year for 3 years. At 10% discount rate (P/A factor = 2.4869), the NPV is:",
+   "options": [
+    {
+     "id": "B9-G-NPV-004_O1",
+     "text": "Rs 426,972"
+    },
+    {
+     "id": "B9-G-NPV-004_O2",
+     "text": "Rs 543,426"
+    },
+    {
+     "id": "B9-G-NPV-004_O3",
+     "text": "Rs 1,243,426"
+    },
+    {
+     "id": "B9-G-NPV-004_O4",
+     "text": "Rs 800,000"
+    }
+   ],
+   "answer": 1,
+   "explanation": "NPV = −700,000 + 500,000 × 2.4869 = Rs 543426. A positive NPV means the project is acceptable.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-NPV-005",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Project evaluation",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A project needs an investment of Rs 1,200,000 now and returns Rs 580,000 at the end of each year for 5 years. At 12% discount rate (P/A factor = 3.6048), the NPV is:",
+   "options": [
+    {
+     "id": "B9-G-NPV-005_O1",
+     "text": "Rs 2,090,770"
+    },
+    {
+     "id": "B9-G-NPV-005_O2",
+     "text": "Rs 445,538"
+    },
+    {
+     "id": "B9-G-NPV-005_O3",
+     "text": "Rs 1,700,000"
+    },
+    {
+     "id": "B9-G-NPV-005_O4",
+     "text": "Rs 890,770"
+    }
+   ],
+   "answer": 3,
+   "explanation": "NPV = −1,200,000 + 580,000 × 3.6048 = Rs 890770. A positive NPV means the project is acceptable.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-NPV-006",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Project evaluation",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A project needs an investment of Rs 1,900,000 now and returns Rs 490,000 at the end of each year for 5 years. At 8% discount rate (P/A factor = 3.9927), the NPV is:",
+   "options": [
+    {
+     "id": "B9-G-NPV-006_O1",
+     "text": "Rs 550,000"
+    },
+    {
+     "id": "B9-G-NPV-006_O2",
+     "text": "Rs 1,956,428"
+    },
+    {
+     "id": "B9-G-NPV-006_O3",
+     "text": "Rs 56,428"
+    },
+    {
+     "id": "B9-G-NPV-006_O4",
+     "text": "Rs -232,571"
+    }
+   ],
+   "answer": 2,
+   "explanation": "NPV = −1,900,000 + 490,000 × 3.9927 = Rs 56428. A positive NPV means the project is acceptable.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-NPV-007",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Project evaluation",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A project needs an investment of Rs 600,000 now and returns Rs 360,000 at the end of each year for 5 years. At 10% discount rate (P/A factor = 3.7908), the NPV is:",
+   "options": [
+    {
+     "id": "B9-G-NPV-007_O1",
+     "text": "Rs 1,364,683"
+    },
+    {
+     "id": "B9-G-NPV-007_O2",
+     "text": "Rs 517,658"
+    },
+    {
+     "id": "B9-G-NPV-007_O3",
+     "text": "Rs 1,200,000"
+    },
+    {
+     "id": "B9-G-NPV-007_O4",
+     "text": "Rs 764,683"
+    }
+   ],
+   "answer": 3,
+   "explanation": "NPV = −600,000 + 360,000 × 3.7908 = Rs 764683. A positive NPV means the project is acceptable.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-NPV-008",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Project evaluation",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A project needs an investment of Rs 1,800,000 now and returns Rs 660,000 at the end of each year for 4 years. At 8% discount rate (P/A factor = 3.3121), the NPV is:",
+   "options": [
+    {
+     "id": "B9-G-NPV-008_O1",
+     "text": "Rs 140,479"
+    },
+    {
+     "id": "B9-G-NPV-008_O2",
+     "text": "Rs 2,186,004"
+    },
+    {
+     "id": "B9-G-NPV-008_O3",
+     "text": "Rs 840,000"
+    },
+    {
+     "id": "B9-G-NPV-008_O4",
+     "text": "Rs 386,004"
+    }
+   ],
+   "answer": 3,
+   "explanation": "NPV = −1,800,000 + 660,000 × 3.3121 = Rs 386004. A positive NPV means the project is acceptable.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-NPV-009",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Project evaluation",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A project needs an investment of Rs 400,000 now and returns Rs 130,000 at the end of each year for 4 years. At 8% discount rate (P/A factor = 3.3121), the NPV is:",
+   "options": [
+    {
+     "id": "B9-G-NPV-009_O1",
+     "text": "Rs 430,576"
+    },
+    {
+     "id": "B9-G-NPV-009_O2",
+     "text": "Rs -17,784"
+    },
+    {
+     "id": "B9-G-NPV-009_O3",
+     "text": "Rs 120,000"
+    },
+    {
+     "id": "B9-G-NPV-009_O4",
+     "text": "Rs 30,576"
+    }
+   ],
+   "answer": 3,
+   "explanation": "NPV = −400,000 + 130,000 × 3.3121 = Rs 30576. A positive NPV means the project is acceptable.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-NPV-010",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Project evaluation",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A project needs an investment of Rs 1,200,000 now and returns Rs 460,000 at the end of each year for 4 years. At 10% discount rate (P/A factor = 3.1699), the NPV is:",
+   "options": [
+    {
+     "id": "B9-G-NPV-010_O1",
+     "text": "Rs 56,745"
+    },
+    {
+     "id": "B9-G-NPV-010_O2",
+     "text": "Rs 1,458,138"
+    },
+    {
+     "id": "B9-G-NPV-010_O3",
+     "text": "Rs 258,138"
+    },
+    {
+     "id": "B9-G-NPV-010_O4",
+     "text": "Rs 640,000"
+    }
+   ],
+   "answer": 2,
+   "explanation": "NPV = −1,200,000 + 460,000 × 3.1699 = Rs 258138. A positive NPV means the project is acceptable.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-NPV-011",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Project evaluation",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A project needs an investment of Rs 1,800,000 now and returns Rs 690,000 at the end of each year for 4 years. At 10% discount rate (P/A factor = 3.1699), the NPV is:",
+   "options": [
+    {
+     "id": "B9-G-NPV-011_O1",
+     "text": "Rs 960,000"
+    },
+    {
+     "id": "B9-G-NPV-011_O2",
+     "text": "Rs 387,207"
+    },
+    {
+     "id": "B9-G-NPV-011_O3",
+     "text": "Rs 2,187,207"
+    },
+    {
+     "id": "B9-G-NPV-011_O4",
+     "text": "Rs 85,117"
+    }
+   ],
+   "answer": 1,
+   "explanation": "NPV = −1,800,000 + 690,000 × 3.1699 = Rs 387207. A positive NPV means the project is acceptable.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-NPV-012",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Project evaluation",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A project needs an investment of Rs 400,000 now and returns Rs 200,000 at the end of each year for 3 years. At 10% discount rate (P/A factor = 2.4869), the NPV is:",
+   "options": [
+    {
+     "id": "B9-G-NPV-012_O1",
+     "text": "Rs 97,370"
+    },
+    {
+     "id": "B9-G-NPV-012_O2",
+     "text": "Rs 497,370"
+    },
+    {
+     "id": "B9-G-NPV-012_O3",
+     "text": "Rs 200,000"
+    },
+    {
+     "id": "B9-G-NPV-012_O4",
+     "text": "Rs 50,789"
+    }
+   ],
+   "answer": 0,
+   "explanation": "NPV = −400,000 + 200,000 × 2.4869 = Rs 97370. A positive NPV means the project is acceptable.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-NPV-013",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Project evaluation",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A project needs an investment of Rs 1,600,000 now and returns Rs 640,000 at the end of each year for 4 years. At 12% discount rate (P/A factor = 3.0373), the NPV is:",
+   "options": [
+    {
+     "id": "B9-G-NPV-013_O1",
+     "text": "Rs 1,943,904"
+    },
+    {
+     "id": "B9-G-NPV-013_O2",
+     "text": "Rs 343,904"
+    },
+    {
+     "id": "B9-G-NPV-013_O3",
+     "text": "Rs 960,000"
+    },
+    {
+     "id": "B9-G-NPV-013_O4",
+     "text": "Rs 26,926"
+    }
+   ],
+   "answer": 1,
+   "explanation": "NPV = −1,600,000 + 640,000 × 3.0373 = Rs 343904. A positive NPV means the project is acceptable.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-NPV-014",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Project evaluation",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A project needs an investment of Rs 800,000 now and returns Rs 310,000 at the end of each year for 4 years. At 10% discount rate (P/A factor = 3.1699), the NPV is:",
+   "options": [
+    {
+     "id": "B9-G-NPV-014_O1",
+     "text": "Rs 982,658"
+    },
+    {
+     "id": "B9-G-NPV-014_O2",
+     "text": "Rs 182,658"
+    },
+    {
+     "id": "B9-G-NPV-014_O3",
+     "text": "Rs 46,937"
+    },
+    {
+     "id": "B9-G-NPV-014_O4",
+     "text": "Rs 440,000"
+    }
+   ],
+   "answer": 1,
+   "explanation": "NPV = −800,000 + 310,000 × 3.1699 = Rs 182658. A positive NPV means the project is acceptable.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-NPV-015",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Project evaluation",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A project needs an investment of Rs 1,100,000 now and returns Rs 370,000 at the end of each year for 5 years. At 12% discount rate (P/A factor = 3.6048), the NPV is:",
+   "options": [
+    {
+     "id": "B9-G-NPV-015_O1",
+     "text": "Rs 1,333,767"
+    },
+    {
+     "id": "B9-G-NPV-015_O2",
+     "text": "Rs 233,767"
+    },
+    {
+     "id": "B9-G-NPV-015_O3",
+     "text": "Rs -50,260"
+    },
+    {
+     "id": "B9-G-NPV-015_O4",
+     "text": "Rs 750,000"
+    }
+   ],
+   "answer": 1,
+   "explanation": "NPV = −1,100,000 + 370,000 × 3.6048 = Rs 233767. A positive NPV means the project is acceptable.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-NPV-016",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Project evaluation",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A project needs an investment of Rs 1,500,000 now and returns Rs 540,000 at the end of each year for 5 years. At 12% discount rate (P/A factor = 3.6048), the NPV is:",
+   "options": [
+    {
+     "id": "B9-G-NPV-016_O1",
+     "text": "Rs 32,053"
+    },
+    {
+     "id": "B9-G-NPV-016_O2",
+     "text": "Rs 446,579"
+    },
+    {
+     "id": "B9-G-NPV-016_O3",
+     "text": "Rs 1,200,000"
+    },
+    {
+     "id": "B9-G-NPV-016_O4",
+     "text": "Rs 1,946,579"
+    }
+   ],
+   "answer": 1,
+   "explanation": "NPV = −1,500,000 + 540,000 × 3.6048 = Rs 446579. A positive NPV means the project is acceptable.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-NPV-017",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Project evaluation",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A project needs an investment of Rs 900,000 now and returns Rs 530,000 at the end of each year for 4 years. At 12% discount rate (P/A factor = 3.0373), the NPV is:",
+   "options": [
+    {
+     "id": "B9-G-NPV-017_O1",
+     "text": "Rs 1,609,795"
+    },
+    {
+     "id": "B9-G-NPV-017_O2",
+     "text": "Rs 709,795"
+    },
+    {
+     "id": "B9-G-NPV-017_O3",
+     "text": "Rs 447,298"
+    },
+    {
+     "id": "B9-G-NPV-017_O4",
+     "text": "Rs 1,220,000"
+    }
+   ],
+   "answer": 1,
+   "explanation": "NPV = −900,000 + 530,000 × 3.0373 = Rs 709795. A positive NPV means the project is acceptable.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-NPV-018",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Project evaluation",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A project needs an investment of Rs 1,900,000 now and returns Rs 720,000 at the end of each year for 4 years. At 10% discount rate (P/A factor = 3.1699), the NPV is:",
+   "options": [
+    {
+     "id": "B9-G-NPV-018_O1",
+     "text": "Rs 67,079"
+    },
+    {
+     "id": "B9-G-NPV-018_O2",
+     "text": "Rs 980,000"
+    },
+    {
+     "id": "B9-G-NPV-018_O3",
+     "text": "Rs 2,282,303"
+    },
+    {
+     "id": "B9-G-NPV-018_O4",
+     "text": "Rs 382,303"
+    }
+   ],
+   "answer": 3,
+   "explanation": "NPV = −1,900,000 + 720,000 × 3.1699 = Rs 382303. A positive NPV means the project is acceptable.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-NPV-019",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Project evaluation",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A project needs an investment of Rs 1,300,000 now and returns Rs 570,000 at the end of each year for 5 years. At 8% discount rate (P/A factor = 3.9927), the NPV is:",
+   "options": [
+    {
+     "id": "B9-G-NPV-019_O1",
+     "text": "Rs 1,550,000"
+    },
+    {
+     "id": "B9-G-NPV-019_O2",
+     "text": "Rs 975,845"
+    },
+    {
+     "id": "B9-G-NPV-019_O3",
+     "text": "Rs 639,662"
+    },
+    {
+     "id": "B9-G-NPV-019_O4",
+     "text": "Rs 2,275,845"
+    }
+   ],
+   "answer": 1,
+   "explanation": "NPV = −1,300,000 + 570,000 × 3.9927 = Rs 975845. A positive NPV means the project is acceptable.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-NPV-020",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Project evaluation",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A project needs an investment of Rs 1,600,000 now and returns Rs 780,000 at the end of each year for 3 years. At 10% discount rate (P/A factor = 2.4869), the NPV is:",
+   "options": [
+    {
+     "id": "B9-G-NPV-020_O1",
+     "text": "Rs 740,000"
+    },
+    {
+     "id": "B9-G-NPV-020_O2",
+     "text": "Rs 1,939,745"
+    },
+    {
+     "id": "B9-G-NPV-020_O3",
+     "text": "Rs 158,077"
+    },
+    {
+     "id": "B9-G-NPV-020_O4",
+     "text": "Rs 339,745"
+    }
+   ],
+   "answer": 3,
+   "explanation": "NPV = −1,600,000 + 780,000 × 2.4869 = Rs 339745. A positive NPV means the project is acceptable.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-NPV-021",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Project evaluation",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A project needs an investment of Rs 1,000,000 now and returns Rs 530,000 at the end of each year for 3 years. At 8% discount rate (P/A factor = 2.5771), the NPV is:",
+   "options": [
+    {
+     "id": "B9-G-NPV-021_O1",
+     "text": "Rs 590,000"
+    },
+    {
+     "id": "B9-G-NPV-021_O2",
+     "text": "Rs 262,193"
+    },
+    {
+     "id": "B9-G-NPV-021_O3",
+     "text": "Rs 365,861"
+    },
+    {
+     "id": "B9-G-NPV-021_O4",
+     "text": "Rs 1,365,861"
+    }
+   ],
+   "answer": 2,
+   "explanation": "NPV = −1,000,000 + 530,000 × 2.5771 = Rs 365861. A positive NPV means the project is acceptable.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-NPV-022",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Project evaluation",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A project needs an investment of Rs 500,000 now and returns Rs 320,000 at the end of each year for 4 years. At 10% discount rate (P/A factor = 3.1699), the NPV is:",
+   "options": [
+    {
+     "id": "B9-G-NPV-022_O1",
+     "text": "Rs 374,257"
+    },
+    {
+     "id": "B9-G-NPV-022_O2",
+     "text": "Rs 514,357"
+    },
+    {
+     "id": "B9-G-NPV-022_O3",
+     "text": "Rs 780,000"
+    },
+    {
+     "id": "B9-G-NPV-022_O4",
+     "text": "Rs 1,014,357"
+    }
+   ],
+   "answer": 1,
+   "explanation": "NPV = −500,000 + 320,000 × 3.1699 = Rs 514357. A positive NPV means the project is acceptable.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-NPV-023",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Project evaluation",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A project needs an investment of Rs 800,000 now and returns Rs 570,000 at the end of each year for 4 years. At 12% discount rate (P/A factor = 3.0373), the NPV is:",
+   "options": [
+    {
+     "id": "B9-G-NPV-023_O1",
+     "text": "Rs 1,480,000"
+    },
+    {
+     "id": "B9-G-NPV-023_O2",
+     "text": "Rs 931,289"
+    },
+    {
+     "id": "B9-G-NPV-023_O3",
+     "text": "Rs 648,981"
+    },
+    {
+     "id": "B9-G-NPV-023_O4",
+     "text": "Rs 1,731,289"
+    }
+   ],
+   "answer": 1,
+   "explanation": "NPV = −800,000 + 570,000 × 3.0373 = Rs 931289. A positive NPV means the project is acceptable.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-NPV-024",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Project evaluation",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A project needs an investment of Rs 1,300,000 now and returns Rs 520,000 at the end of each year for 4 years. At 12% discount rate (P/A factor = 3.0373), the NPV is:",
+   "options": [
+    {
+     "id": "B9-G-NPV-024_O1",
+     "text": "Rs 21,878"
+    },
+    {
+     "id": "B9-G-NPV-024_O2",
+     "text": "Rs 279,422"
+    },
+    {
+     "id": "B9-G-NPV-024_O3",
+     "text": "Rs 1,579,422"
+    },
+    {
+     "id": "B9-G-NPV-024_O4",
+     "text": "Rs 780,000"
+    }
+   ],
+   "answer": 1,
+   "explanation": "NPV = −1,300,000 + 520,000 × 3.0373 = Rs 279422. A positive NPV means the project is acceptable.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-NPV-025",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Project evaluation",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A project needs an investment of Rs 1,800,000 now and returns Rs 840,000 at the end of each year for 3 years. At 8% discount rate (P/A factor = 2.5771), the NPV is:",
+   "options": [
+    {
+     "id": "B9-G-NPV-025_O1",
+     "text": "Rs 2,164,761"
+    },
+    {
+     "id": "B9-G-NPV-025_O2",
+     "text": "Rs 200,457"
+    },
+    {
+     "id": "B9-G-NPV-025_O3",
+     "text": "Rs 720,000"
+    },
+    {
+     "id": "B9-G-NPV-025_O4",
+     "text": "Rs 364,761"
+    }
+   ],
+   "answer": 3,
+   "explanation": "NPV = −1,800,000 + 840,000 × 2.5771 = Rs 364761. A positive NPV means the project is acceptable.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-EFFECTIVE-001",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Interest",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A nominal interest rate of 8% per year is compounded semi-annually. The effective annual rate is:",
+   "options": [
+    {
+     "id": "B9-G-EFFECTIVE-001_O1",
+     "text": "8.16%"
+    },
+    {
+     "id": "B9-G-EFFECTIVE-001_O2",
+     "text": "8.20%"
+    },
+    {
+     "id": "B9-G-EFFECTIVE-001_O3",
+     "text": "8.00%"
+    },
+    {
+     "id": "B9-G-EFFECTIVE-001_O4",
+     "text": "16.00%"
+    }
+   ],
+   "answer": 0,
+   "explanation": "i_eff = (1 + r/m)^m − 1 = (1 + 0.08/2)^2 − 1 = 8.16%.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-EFFECTIVE-002",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Interest",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A nominal interest rate of 8% per year is compounded quarterly. The effective annual rate is:",
+   "options": [
+    {
+     "id": "B9-G-EFFECTIVE-002_O1",
+     "text": "8.00%"
+    },
+    {
+     "id": "B9-G-EFFECTIVE-002_O2",
+     "text": "8.40%"
+    },
+    {
+     "id": "B9-G-EFFECTIVE-002_O3",
+     "text": "10.67%"
+    },
+    {
+     "id": "B9-G-EFFECTIVE-002_O4",
+     "text": "8.24%"
+    }
+   ],
+   "answer": 3,
+   "explanation": "i_eff = (1 + r/m)^m − 1 = (1 + 0.08/4)^4 − 1 = 8.24%.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-EFFECTIVE-003",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Interest",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A nominal interest rate of 10% per year is compounded monthly. The effective annual rate is:",
+   "options": [
+    {
+     "id": "B9-G-EFFECTIVE-003_O1",
+     "text": "10.00%"
+    },
+    {
+     "id": "B9-G-EFFECTIVE-003_O2",
+     "text": "10.91%"
+    },
+    {
+     "id": "B9-G-EFFECTIVE-003_O3",
+     "text": "11.20%"
+    },
+    {
+     "id": "B9-G-EFFECTIVE-003_O4",
+     "text": "10.47%"
+    }
+   ],
+   "answer": 3,
+   "explanation": "i_eff = (1 + r/m)^m − 1 = (1 + 0.1/12)^12 − 1 = 10.47%.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-EFFECTIVE-004",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Interest",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A nominal interest rate of 10% per year is compounded semi-annually. The effective annual rate is:",
+   "options": [
+    {
+     "id": "B9-G-EFFECTIVE-004_O1",
+     "text": "20.00%"
+    },
+    {
+     "id": "B9-G-EFFECTIVE-004_O2",
+     "text": "10.20%"
+    },
+    {
+     "id": "B9-G-EFFECTIVE-004_O3",
+     "text": "10.00%"
+    },
+    {
+     "id": "B9-G-EFFECTIVE-004_O4",
+     "text": "10.25%"
+    }
+   ],
+   "answer": 3,
+   "explanation": "i_eff = (1 + r/m)^m − 1 = (1 + 0.1/2)^2 − 1 = 10.25%.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-EFFECTIVE-005",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Interest",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A nominal interest rate of 6% per year is compounded monthly. The effective annual rate is:",
+   "options": [
+    {
+     "id": "B9-G-EFFECTIVE-005_O1",
+     "text": "6.17%"
+    },
+    {
+     "id": "B9-G-EFFECTIVE-005_O2",
+     "text": "6.55%"
+    },
+    {
+     "id": "B9-G-EFFECTIVE-005_O3",
+     "text": "7.20%"
+    },
+    {
+     "id": "B9-G-EFFECTIVE-005_O4",
+     "text": "6.00%"
+    }
+   ],
+   "answer": 0,
+   "explanation": "i_eff = (1 + r/m)^m − 1 = (1 + 0.06/12)^12 − 1 = 6.17%.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-EFFECTIVE-006",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Interest",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A nominal interest rate of 12% per year is compounded semi-annually. The effective annual rate is:",
+   "options": [
+    {
+     "id": "B9-G-EFFECTIVE-006_O1",
+     "text": "12.20%"
+    },
+    {
+     "id": "B9-G-EFFECTIVE-006_O2",
+     "text": "12.36%"
+    },
+    {
+     "id": "B9-G-EFFECTIVE-006_O3",
+     "text": "12.00%"
+    },
+    {
+     "id": "B9-G-EFFECTIVE-006_O4",
+     "text": "24.00%"
+    }
+   ],
+   "answer": 1,
+   "explanation": "i_eff = (1 + r/m)^m − 1 = (1 + 0.12/2)^2 − 1 = 12.36%.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-EFFECTIVE-007",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Interest",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A nominal interest rate of 10% per year is compounded quarterly. The effective annual rate is:",
+   "options": [
+    {
+     "id": "B9-G-EFFECTIVE-007_O1",
+     "text": "10.40%"
+    },
+    {
+     "id": "B9-G-EFFECTIVE-007_O2",
+     "text": "10.00%"
+    },
+    {
+     "id": "B9-G-EFFECTIVE-007_O3",
+     "text": "13.33%"
+    },
+    {
+     "id": "B9-G-EFFECTIVE-007_O4",
+     "text": "10.38%"
+    }
+   ],
+   "answer": 3,
+   "explanation": "i_eff = (1 + r/m)^m − 1 = (1 + 0.1/4)^4 − 1 = 10.38%.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-EFFECTIVE-008",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Interest",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A nominal interest rate of 8% per year is compounded monthly. The effective annual rate is:",
+   "options": [
+    {
+     "id": "B9-G-EFFECTIVE-008_O1",
+     "text": "8.00%"
+    },
+    {
+     "id": "B9-G-EFFECTIVE-008_O2",
+     "text": "8.73%"
+    },
+    {
+     "id": "B9-G-EFFECTIVE-008_O3",
+     "text": "9.20%"
+    },
+    {
+     "id": "B9-G-EFFECTIVE-008_O4",
+     "text": "8.30%"
+    }
+   ],
+   "answer": 3,
+   "explanation": "i_eff = (1 + r/m)^m − 1 = (1 + 0.08/12)^12 − 1 = 8.30%.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-EFFECTIVE-009",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Interest",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A nominal interest rate of 15% per year is compounded monthly. The effective annual rate is:",
+   "options": [
+    {
+     "id": "B9-G-EFFECTIVE-009_O1",
+     "text": "16.08%"
+    },
+    {
+     "id": "B9-G-EFFECTIVE-009_O2",
+     "text": "16.20%"
+    },
+    {
+     "id": "B9-G-EFFECTIVE-009_O3",
+     "text": "15.00%"
+    },
+    {
+     "id": "B9-G-EFFECTIVE-009_O4",
+     "text": "16.36%"
+    }
+   ],
+   "answer": 0,
+   "explanation": "i_eff = (1 + r/m)^m − 1 = (1 + 0.15/12)^12 − 1 = 16.08%.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-EFFECTIVE-010",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Interest",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A nominal interest rate of 15% per year is compounded quarterly. The effective annual rate is:",
+   "options": [
+    {
+     "id": "B9-G-EFFECTIVE-010_O1",
+     "text": "15.40%"
+    },
+    {
+     "id": "B9-G-EFFECTIVE-010_O2",
+     "text": "15.00%"
+    },
+    {
+     "id": "B9-G-EFFECTIVE-010_O3",
+     "text": "20.00%"
+    },
+    {
+     "id": "B9-G-EFFECTIVE-010_O4",
+     "text": "15.87%"
+    }
+   ],
+   "answer": 3,
+   "explanation": "i_eff = (1 + r/m)^m − 1 = (1 + 0.15/4)^4 − 1 = 15.87%.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-EFFECTIVE-011",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Interest",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A nominal interest rate of 6% per year is compounded semi-annually. The effective annual rate is:",
+   "options": [
+    {
+     "id": "B9-G-EFFECTIVE-011_O1",
+     "text": "12.00%"
+    },
+    {
+     "id": "B9-G-EFFECTIVE-011_O2",
+     "text": "6.00%"
+    },
+    {
+     "id": "B9-G-EFFECTIVE-011_O3",
+     "text": "6.09%"
+    },
+    {
+     "id": "B9-G-EFFECTIVE-011_O4",
+     "text": "6.20%"
+    }
+   ],
+   "answer": 2,
+   "explanation": "i_eff = (1 + r/m)^m − 1 = (1 + 0.06/2)^2 − 1 = 6.09%.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-EFFECTIVE-012",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Interest",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A nominal interest rate of 15% per year is compounded semi-annually. The effective annual rate is:",
+   "options": [
+    {
+     "id": "B9-G-EFFECTIVE-012_O1",
+     "text": "15.00%"
+    },
+    {
+     "id": "B9-G-EFFECTIVE-012_O2",
+     "text": "15.20%"
+    },
+    {
+     "id": "B9-G-EFFECTIVE-012_O3",
+     "text": "30.00%"
+    },
+    {
+     "id": "B9-G-EFFECTIVE-012_O4",
+     "text": "15.56%"
+    }
+   ],
+   "answer": 3,
+   "explanation": "i_eff = (1 + r/m)^m − 1 = (1 + 0.15/2)^2 − 1 = 15.56%.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-EFFECTIVE-013",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Interest",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A nominal interest rate of 12% per year is compounded monthly. The effective annual rate is:",
+   "options": [
+    {
+     "id": "B9-G-EFFECTIVE-013_O1",
+     "text": "13.09%"
+    },
+    {
+     "id": "B9-G-EFFECTIVE-013_O2",
+     "text": "12.68%"
+    },
+    {
+     "id": "B9-G-EFFECTIVE-013_O3",
+     "text": "12.00%"
+    },
+    {
+     "id": "B9-G-EFFECTIVE-013_O4",
+     "text": "13.20%"
+    }
+   ],
+   "answer": 1,
+   "explanation": "i_eff = (1 + r/m)^m − 1 = (1 + 0.12/12)^12 − 1 = 12.68%.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-EFFECTIVE-014",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Interest",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A nominal interest rate of 6% per year is compounded quarterly. The effective annual rate is:",
+   "options": [
+    {
+     "id": "B9-G-EFFECTIVE-014_O1",
+     "text": "6.14%"
+    },
+    {
+     "id": "B9-G-EFFECTIVE-014_O2",
+     "text": "6.40%"
+    },
+    {
+     "id": "B9-G-EFFECTIVE-014_O3",
+     "text": "8.00%"
+    },
+    {
+     "id": "B9-G-EFFECTIVE-014_O4",
+     "text": "6.00%"
+    }
+   ],
+   "answer": 0,
+   "explanation": "i_eff = (1 + r/m)^m − 1 = (1 + 0.06/4)^4 − 1 = 6.14%.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B9-G-EFFECTIVE-015",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Interest",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A nominal interest rate of 12% per year is compounded quarterly. The effective annual rate is:",
+   "options": [
+    {
+     "id": "B9-G-EFFECTIVE-015_O1",
+     "text": "12.55%"
+    },
+    {
+     "id": "B9-G-EFFECTIVE-015_O2",
+     "text": "16.00%"
+    },
+    {
+     "id": "B9-G-EFFECTIVE-015_O3",
+     "text": "12.40%"
+    },
+    {
+     "id": "B9-G-EFFECTIVE-015_O4",
+     "text": "12.00%"
+    }
+   ],
+   "answer": 0,
+   "explanation": "i_eff = (1 + r/m)^m − 1 = (1 + 0.12/4)^4 − 1 = 12.55%.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  }
+ ]
+}

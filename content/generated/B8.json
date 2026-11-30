@@ -1,0 +1,1788 @@
+{
+ "generator": "generators/technical.py",
+ "seed": 2080,
+ "questions": [
+  {
+   "id": "B8-G-SCALE-001",
+   "unit": "B8",
+   "part": "B",
+   "subject": "Engineering Drawing",
+   "topic": "Scales",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A wall 6 m long is to be drawn to a scale of 1:50. Its length on the drawing is:",
+   "options": [
+    {
+     "id": "B8-G-SCALE-001_O1",
+     "text": "120.0 mm"
+    },
+    {
+     "id": "B8-G-SCALE-001_O2",
+     "text": "0.3 mm"
+    },
+    {
+     "id": "B8-G-SCALE-001_O3",
+     "text": "12.0 mm"
+    },
+    {
+     "id": "B8-G-SCALE-001_O4",
+     "text": "1200.0 mm"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Drawing length = 6 m × 1000 / 50 = 120.0 mm.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B8-G-SCALE-002",
+   "unit": "B8",
+   "part": "B",
+   "subject": "Engineering Drawing",
+   "topic": "Scales",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A wall 15 m long is to be drawn to a scale of 1:500. Its length on the drawing is:",
+   "options": [
+    {
+     "id": "B8-G-SCALE-002_O1",
+     "text": "3.0 mm"
+    },
+    {
+     "id": "B8-G-SCALE-002_O2",
+     "text": "300.0 mm"
+    },
+    {
+     "id": "B8-G-SCALE-002_O3",
+     "text": "30.0 mm"
+    },
+    {
+     "id": "B8-G-SCALE-002_O4",
+     "text": "7.5 mm"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Drawing length = 15 m × 1000 / 500 = 30.0 mm.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B8-G-SCALE-003",
+   "unit": "B8",
+   "part": "B",
+   "subject": "Engineering Drawing",
+   "topic": "Scales",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A wall 3 m long is to be drawn to a scale of 1:200. Its length on the drawing is:",
+   "options": [
+    {
+     "id": "B8-G-SCALE-003_O1",
+     "text": "15.0 mm"
+    },
+    {
+     "id": "B8-G-SCALE-003_O2",
+     "text": "0.6 mm"
+    },
+    {
+     "id": "B8-G-SCALE-003_O3",
+     "text": "150.0 mm"
+    },
+    {
+     "id": "B8-G-SCALE-003_O4",
+     "text": "1.5 mm"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Drawing length = 3 m × 1000 / 200 = 15.0 mm.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B8-G-SCALE-004",
+   "unit": "B8",
+   "part": "B",
+   "subject": "Engineering Drawing",
+   "topic": "Scales",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A wall 9 m long is to be drawn to a scale of 1:500. Its length on the drawing is:",
+   "options": [
+    {
+     "id": "B8-G-SCALE-004_O1",
+     "text": "18.0 mm"
+    },
+    {
+     "id": "B8-G-SCALE-004_O2",
+     "text": "4.5 mm"
+    },
+    {
+     "id": "B8-G-SCALE-004_O3",
+     "text": "1.8 mm"
+    },
+    {
+     "id": "B8-G-SCALE-004_O4",
+     "text": "180.0 mm"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Drawing length = 9 m × 1000 / 500 = 18.0 mm.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B8-G-SCALE-005",
+   "unit": "B8",
+   "part": "B",
+   "subject": "Engineering Drawing",
+   "topic": "Scales",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A wall 12 m long is to be drawn to a scale of 1:500. Its length on the drawing is:",
+   "options": [
+    {
+     "id": "B8-G-SCALE-005_O1",
+     "text": "2.4 mm"
+    },
+    {
+     "id": "B8-G-SCALE-005_O2",
+     "text": "240.0 mm"
+    },
+    {
+     "id": "B8-G-SCALE-005_O3",
+     "text": "6.0 mm"
+    },
+    {
+     "id": "B8-G-SCALE-005_O4",
+     "text": "24.0 mm"
+    }
+   ],
+   "answer": 3,
+   "explanation": "Drawing length = 12 m × 1000 / 500 = 24.0 mm.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B8-G-SCALE-006",
+   "unit": "B8",
+   "part": "B",
+   "subject": "Engineering Drawing",
+   "topic": "Scales",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A wall 3 m long is to be drawn to a scale of 1:50. Its length on the drawing is:",
+   "options": [
+    {
+     "id": "B8-G-SCALE-006_O1",
+     "text": "6.0 mm"
+    },
+    {
+     "id": "B8-G-SCALE-006_O2",
+     "text": "600.0 mm"
+    },
+    {
+     "id": "B8-G-SCALE-006_O3",
+     "text": "0.1 mm"
+    },
+    {
+     "id": "B8-G-SCALE-006_O4",
+     "text": "60.0 mm"
+    }
+   ],
+   "answer": 3,
+   "explanation": "Drawing length = 3 m × 1000 / 50 = 60.0 mm.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B8-G-SCALE-007",
+   "unit": "B8",
+   "part": "B",
+   "subject": "Engineering Drawing",
+   "topic": "Scales",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A wall 7.2 m long is to be drawn to a scale of 1:20. Its length on the drawing is:",
+   "options": [
+    {
+     "id": "B8-G-SCALE-007_O1",
+     "text": "3600.0 mm"
+    },
+    {
+     "id": "B8-G-SCALE-007_O2",
+     "text": "36.0 mm"
+    },
+    {
+     "id": "B8-G-SCALE-007_O3",
+     "text": "360.0 mm"
+    },
+    {
+     "id": "B8-G-SCALE-007_O4",
+     "text": "0.1 mm"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Drawing length = 7.2 m × 1000 / 20 = 360.0 mm.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B8-G-SCALE-008",
+   "unit": "B8",
+   "part": "B",
+   "subject": "Engineering Drawing",
+   "topic": "Scales",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A wall 3 m long is to be drawn to a scale of 1:100. Its length on the drawing is:",
+   "options": [
+    {
+     "id": "B8-G-SCALE-008_O1",
+     "text": "3.0 mm"
+    },
+    {
+     "id": "B8-G-SCALE-008_O2",
+     "text": "300.0 mm"
+    },
+    {
+     "id": "B8-G-SCALE-008_O3",
+     "text": "30.0 mm"
+    },
+    {
+     "id": "B8-G-SCALE-008_O4",
+     "text": "0.3 mm"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Drawing length = 3 m × 1000 / 100 = 30.0 mm.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B8-G-SCALE-009",
+   "unit": "B8",
+   "part": "B",
+   "subject": "Engineering Drawing",
+   "topic": "Scales",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A wall 6 m long is to be drawn to a scale of 1:20. Its length on the drawing is:",
+   "options": [
+    {
+     "id": "B8-G-SCALE-009_O1",
+     "text": "0.1 mm"
+    },
+    {
+     "id": "B8-G-SCALE-009_O2",
+     "text": "30.0 mm"
+    },
+    {
+     "id": "B8-G-SCALE-009_O3",
+     "text": "300.0 mm"
+    },
+    {
+     "id": "B8-G-SCALE-009_O4",
+     "text": "3000.0 mm"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Drawing length = 6 m × 1000 / 20 = 300.0 mm.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B8-G-SCALE-010",
+   "unit": "B8",
+   "part": "B",
+   "subject": "Engineering Drawing",
+   "topic": "Scales",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A wall 9 m long is to be drawn to a scale of 1:100. Its length on the drawing is:",
+   "options": [
+    {
+     "id": "B8-G-SCALE-010_O1",
+     "text": "900.0 mm"
+    },
+    {
+     "id": "B8-G-SCALE-010_O2",
+     "text": "0.9 mm"
+    },
+    {
+     "id": "B8-G-SCALE-010_O3",
+     "text": "90.0 mm"
+    },
+    {
+     "id": "B8-G-SCALE-010_O4",
+     "text": "9.0 mm"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Drawing length = 9 m × 1000 / 100 = 90.0 mm.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B8-G-SCALE-011",
+   "unit": "B8",
+   "part": "B",
+   "subject": "Engineering Drawing",
+   "topic": "Scales",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A wall 7.2 m long is to be drawn to a scale of 1:500. Its length on the drawing is:",
+   "options": [
+    {
+     "id": "B8-G-SCALE-011_O1",
+     "text": "14.4 mm"
+    },
+    {
+     "id": "B8-G-SCALE-011_O2",
+     "text": "1.4 mm"
+    },
+    {
+     "id": "B8-G-SCALE-011_O3",
+     "text": "3.6 mm"
+    },
+    {
+     "id": "B8-G-SCALE-011_O4",
+     "text": "144.0 mm"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Drawing length = 7.2 m × 1000 / 500 = 14.4 mm.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B8-G-SCALE-012",
+   "unit": "B8",
+   "part": "B",
+   "subject": "Engineering Drawing",
+   "topic": "Scales",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A wall 4.5 m long is to be drawn to a scale of 1:500. Its length on the drawing is:",
+   "options": [
+    {
+     "id": "B8-G-SCALE-012_O1",
+     "text": "9.0 mm"
+    },
+    {
+     "id": "B8-G-SCALE-012_O2",
+     "text": "90.0 mm"
+    },
+    {
+     "id": "B8-G-SCALE-012_O3",
+     "text": "0.9 mm"
+    },
+    {
+     "id": "B8-G-SCALE-012_O4",
+     "text": "2.2 mm"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Drawing length = 4.5 m × 1000 / 500 = 9.0 mm.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B8-G-SCALE-013",
+   "unit": "B8",
+   "part": "B",
+   "subject": "Engineering Drawing",
+   "topic": "Scales",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A wall 6 m long is to be drawn to a scale of 1:200. Its length on the drawing is:",
+   "options": [
+    {
+     "id": "B8-G-SCALE-013_O1",
+     "text": "3.0 mm"
+    },
+    {
+     "id": "B8-G-SCALE-013_O2",
+     "text": "300.0 mm"
+    },
+    {
+     "id": "B8-G-SCALE-013_O3",
+     "text": "1.2 mm"
+    },
+    {
+     "id": "B8-G-SCALE-013_O4",
+     "text": "30.0 mm"
+    }
+   ],
+   "answer": 3,
+   "explanation": "Drawing length = 6 m × 1000 / 200 = 30.0 mm.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B8-G-SCALE-014",
+   "unit": "B8",
+   "part": "B",
+   "subject": "Engineering Drawing",
+   "topic": "Scales",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A wall 9 m long is to be drawn to a scale of 1:200. Its length on the drawing is:",
+   "options": [
+    {
+     "id": "B8-G-SCALE-014_O1",
+     "text": "45.0 mm"
+    },
+    {
+     "id": "B8-G-SCALE-014_O2",
+     "text": "4.5 mm"
+    },
+    {
+     "id": "B8-G-SCALE-014_O3",
+     "text": "450.0 mm"
+    },
+    {
+     "id": "B8-G-SCALE-014_O4",
+     "text": "1.8 mm"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Drawing length = 9 m × 1000 / 200 = 45.0 mm.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B8-G-SCALE-015",
+   "unit": "B8",
+   "part": "B",
+   "subject": "Engineering Drawing",
+   "topic": "Scales",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A wall 4.5 m long is to be drawn to a scale of 1:200. Its length on the drawing is:",
+   "options": [
+    {
+     "id": "B8-G-SCALE-015_O1",
+     "text": "22.5 mm"
+    },
+    {
+     "id": "B8-G-SCALE-015_O2",
+     "text": "0.9 mm"
+    },
+    {
+     "id": "B8-G-SCALE-015_O3",
+     "text": "2.2 mm"
+    },
+    {
+     "id": "B8-G-SCALE-015_O4",
+     "text": "225.0 mm"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Drawing length = 4.5 m × 1000 / 200 = 22.5 mm.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B8-G-SCALE-016",
+   "unit": "B8",
+   "part": "B",
+   "subject": "Engineering Drawing",
+   "topic": "Scales",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A wall 4.5 m long is to be drawn to a scale of 1:100. Its length on the drawing is:",
+   "options": [
+    {
+     "id": "B8-G-SCALE-016_O1",
+     "text": "450.0 mm"
+    },
+    {
+     "id": "B8-G-SCALE-016_O2",
+     "text": "4.5 mm"
+    },
+    {
+     "id": "B8-G-SCALE-016_O3",
+     "text": "45.0 mm"
+    },
+    {
+     "id": "B8-G-SCALE-016_O4",
+     "text": "0.5 mm"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Drawing length = 4.5 m × 1000 / 100 = 45.0 mm.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B8-G-SCALE-017",
+   "unit": "B8",
+   "part": "B",
+   "subject": "Engineering Drawing",
+   "topic": "Scales",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A wall 7.2 m long is to be drawn to a scale of 1:50. Its length on the drawing is:",
+   "options": [
+    {
+     "id": "B8-G-SCALE-017_O1",
+     "text": "14.4 mm"
+    },
+    {
+     "id": "B8-G-SCALE-017_O2",
+     "text": "144.0 mm"
+    },
+    {
+     "id": "B8-G-SCALE-017_O3",
+     "text": "0.4 mm"
+    },
+    {
+     "id": "B8-G-SCALE-017_O4",
+     "text": "1440.0 mm"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Drawing length = 7.2 m × 1000 / 50 = 144.0 mm.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B8-G-SCALE-018",
+   "unit": "B8",
+   "part": "B",
+   "subject": "Engineering Drawing",
+   "topic": "Scales",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A wall 15 m long is to be drawn to a scale of 1:20. Its length on the drawing is:",
+   "options": [
+    {
+     "id": "B8-G-SCALE-018_O1",
+     "text": "0.3 mm"
+    },
+    {
+     "id": "B8-G-SCALE-018_O2",
+     "text": "75.0 mm"
+    },
+    {
+     "id": "B8-G-SCALE-018_O3",
+     "text": "7500.0 mm"
+    },
+    {
+     "id": "B8-G-SCALE-018_O4",
+     "text": "750.0 mm"
+    }
+   ],
+   "answer": 3,
+   "explanation": "Drawing length = 15 m × 1000 / 20 = 750.0 mm.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B8-G-SCALE-019",
+   "unit": "B8",
+   "part": "B",
+   "subject": "Engineering Drawing",
+   "topic": "Scales",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A wall 15 m long is to be drawn to a scale of 1:50. Its length on the drawing is:",
+   "options": [
+    {
+     "id": "B8-G-SCALE-019_O1",
+     "text": "300.0 mm"
+    },
+    {
+     "id": "B8-G-SCALE-019_O2",
+     "text": "30.0 mm"
+    },
+    {
+     "id": "B8-G-SCALE-019_O3",
+     "text": "0.8 mm"
+    },
+    {
+     "id": "B8-G-SCALE-019_O4",
+     "text": "3000.0 mm"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Drawing length = 15 m × 1000 / 50 = 300.0 mm.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B8-G-SCALE-020",
+   "unit": "B8",
+   "part": "B",
+   "subject": "Engineering Drawing",
+   "topic": "Scales",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A wall 3 m long is to be drawn to a scale of 1:500. Its length on the drawing is:",
+   "options": [
+    {
+     "id": "B8-G-SCALE-020_O1",
+     "text": "1.5 mm"
+    },
+    {
+     "id": "B8-G-SCALE-020_O2",
+     "text": "0.6 mm"
+    },
+    {
+     "id": "B8-G-SCALE-020_O3",
+     "text": "60.0 mm"
+    },
+    {
+     "id": "B8-G-SCALE-020_O4",
+     "text": "6.0 mm"
+    }
+   ],
+   "answer": 3,
+   "explanation": "Drawing length = 3 m × 1000 / 500 = 6.0 mm.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B8-G-SCALE-021",
+   "unit": "B8",
+   "part": "B",
+   "subject": "Engineering Drawing",
+   "topic": "Scales",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A wall 6 m long is to be drawn to a scale of 1:100. Its length on the drawing is:",
+   "options": [
+    {
+     "id": "B8-G-SCALE-021_O1",
+     "text": "60.0 mm"
+    },
+    {
+     "id": "B8-G-SCALE-021_O2",
+     "text": "0.6 mm"
+    },
+    {
+     "id": "B8-G-SCALE-021_O3",
+     "text": "600.0 mm"
+    },
+    {
+     "id": "B8-G-SCALE-021_O4",
+     "text": "6.0 mm"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Drawing length = 6 m × 1000 / 100 = 60.0 mm.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B8-G-SCALE-022",
+   "unit": "B8",
+   "part": "B",
+   "subject": "Engineering Drawing",
+   "topic": "Scales",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A wall 4.5 m long is to be drawn to a scale of 1:20. Its length on the drawing is:",
+   "options": [
+    {
+     "id": "B8-G-SCALE-022_O1",
+     "text": "2250.0 mm"
+    },
+    {
+     "id": "B8-G-SCALE-022_O2",
+     "text": "22.5 mm"
+    },
+    {
+     "id": "B8-G-SCALE-022_O3",
+     "text": "225.0 mm"
+    },
+    {
+     "id": "B8-G-SCALE-022_O4",
+     "text": "0.1 mm"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Drawing length = 4.5 m × 1000 / 20 = 225.0 mm.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B8-G-SCALE-023",
+   "unit": "B8",
+   "part": "B",
+   "subject": "Engineering Drawing",
+   "topic": "Scales",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A wall 9 m long is to be drawn to a scale of 1:50. Its length on the drawing is:",
+   "options": [
+    {
+     "id": "B8-G-SCALE-023_O1",
+     "text": "1800.0 mm"
+    },
+    {
+     "id": "B8-G-SCALE-023_O2",
+     "text": "0.5 mm"
+    },
+    {
+     "id": "B8-G-SCALE-023_O3",
+     "text": "18.0 mm"
+    },
+    {
+     "id": "B8-G-SCALE-023_O4",
+     "text": "180.0 mm"
+    }
+   ],
+   "answer": 3,
+   "explanation": "Drawing length = 9 m × 1000 / 50 = 180.0 mm.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B8-G-SCALE-024",
+   "unit": "B8",
+   "part": "B",
+   "subject": "Engineering Drawing",
+   "topic": "Scales",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A wall 15 m long is to be drawn to a scale of 1:200. Its length on the drawing is:",
+   "options": [
+    {
+     "id": "B8-G-SCALE-024_O1",
+     "text": "750.0 mm"
+    },
+    {
+     "id": "B8-G-SCALE-024_O2",
+     "text": "7.5 mm"
+    },
+    {
+     "id": "B8-G-SCALE-024_O3",
+     "text": "75.0 mm"
+    },
+    {
+     "id": "B8-G-SCALE-024_O4",
+     "text": "3.0 mm"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Drawing length = 15 m × 1000 / 200 = 75.0 mm.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B8-G-SCALE-025",
+   "unit": "B8",
+   "part": "B",
+   "subject": "Engineering Drawing",
+   "topic": "Scales",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A wall 12 m long is to be drawn to a scale of 1:20. Its length on the drawing is:",
+   "options": [
+    {
+     "id": "B8-G-SCALE-025_O1",
+     "text": "60.0 mm"
+    },
+    {
+     "id": "B8-G-SCALE-025_O2",
+     "text": "600.0 mm"
+    },
+    {
+     "id": "B8-G-SCALE-025_O3",
+     "text": "6000.0 mm"
+    },
+    {
+     "id": "B8-G-SCALE-025_O4",
+     "text": "0.2 mm"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Drawing length = 12 m × 1000 / 20 = 600.0 mm.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B8-G-SHEET-001",
+   "unit": "B8",
+   "part": "B",
+   "subject": "Engineering Drawing",
+   "topic": "Drawing sheets",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The trimmed size of an A1 drawing sheet is:",
+   "options": [
+    {
+     "id": "B8-G-SHEET-001_O1",
+     "text": "297 × 420 mm"
+    },
+    {
+     "id": "B8-G-SHEET-001_O2",
+     "text": "841 × 1189 mm"
+    },
+    {
+     "id": "B8-G-SHEET-001_O3",
+     "text": "594 × 841 mm"
+    },
+    {
+     "id": "B8-G-SHEET-001_O4",
+     "text": "210 × 297 mm"
+    }
+   ],
+   "answer": 2,
+   "explanation": "ISO A-series: A0 = 841×1189 mm (1 m²); each next size halves the area. A1 = 594 × 841 mm.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B8-G-SHEET-002",
+   "unit": "B8",
+   "part": "B",
+   "subject": "Engineering Drawing",
+   "topic": "Drawing sheets",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The trimmed size of an A4 drawing sheet is:",
+   "options": [
+    {
+     "id": "B8-G-SHEET-002_O1",
+     "text": "210 × 297 mm"
+    },
+    {
+     "id": "B8-G-SHEET-002_O2",
+     "text": "841 × 1189 mm"
+    },
+    {
+     "id": "B8-G-SHEET-002_O3",
+     "text": "420 × 594 mm"
+    },
+    {
+     "id": "B8-G-SHEET-002_O4",
+     "text": "297 × 420 mm"
+    }
+   ],
+   "answer": 0,
+   "explanation": "ISO A-series: A0 = 841×1189 mm (1 m²); each next size halves the area. A4 = 210 × 297 mm.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B8-G-SHEET-003",
+   "unit": "B8",
+   "part": "B",
+   "subject": "Engineering Drawing",
+   "topic": "Drawing sheets",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The trimmed size of an A0 drawing sheet is:",
+   "options": [
+    {
+     "id": "B8-G-SHEET-003_O1",
+     "text": "420 × 594 mm"
+    },
+    {
+     "id": "B8-G-SHEET-003_O2",
+     "text": "841 × 1189 mm"
+    },
+    {
+     "id": "B8-G-SHEET-003_O3",
+     "text": "210 × 297 mm"
+    },
+    {
+     "id": "B8-G-SHEET-003_O4",
+     "text": "297 × 420 mm"
+    }
+   ],
+   "answer": 1,
+   "explanation": "ISO A-series: A0 = 841×1189 mm (1 m²); each next size halves the area. A0 = 841 × 1189 mm.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B8-G-SHEET-004",
+   "unit": "B8",
+   "part": "B",
+   "subject": "Engineering Drawing",
+   "topic": "Drawing sheets",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The trimmed size of an A3 drawing sheet is:",
+   "options": [
+    {
+     "id": "B8-G-SHEET-004_O1",
+     "text": "297 × 420 mm"
+    },
+    {
+     "id": "B8-G-SHEET-004_O2",
+     "text": "210 × 297 mm"
+    },
+    {
+     "id": "B8-G-SHEET-004_O3",
+     "text": "594 × 841 mm"
+    },
+    {
+     "id": "B8-G-SHEET-004_O4",
+     "text": "420 × 594 mm"
+    }
+   ],
+   "answer": 0,
+   "explanation": "ISO A-series: A0 = 841×1189 mm (1 m²); each next size halves the area. A3 = 297 × 420 mm.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B8-G-SHEET-005",
+   "unit": "B8",
+   "part": "B",
+   "subject": "Engineering Drawing",
+   "topic": "Drawing sheets",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The trimmed size of an A2 drawing sheet is:",
+   "options": [
+    {
+     "id": "B8-G-SHEET-005_O1",
+     "text": "210 × 297 mm"
+    },
+    {
+     "id": "B8-G-SHEET-005_O2",
+     "text": "420 × 594 mm"
+    },
+    {
+     "id": "B8-G-SHEET-005_O3",
+     "text": "594 × 841 mm"
+    },
+    {
+     "id": "B8-G-SHEET-005_O4",
+     "text": "297 × 420 mm"
+    }
+   ],
+   "answer": 1,
+   "explanation": "ISO A-series: A0 = 841×1189 mm (1 m²); each next size halves the area. A2 = 420 × 594 mm.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B8-G-AREA_SCALE-001",
+   "unit": "B8",
+   "part": "B",
+   "subject": "Engineering Drawing",
+   "topic": "Scales",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "On a plan drawn to 1:50, a room measures 4 cm² in area. Its actual floor area is:",
+   "options": [
+    {
+     "id": "B8-G-AREA_SCALE-001_O1",
+     "text": "2.00 m²"
+    },
+    {
+     "id": "B8-G-AREA_SCALE-001_O2",
+     "text": "100.00 m²"
+    },
+    {
+     "id": "B8-G-AREA_SCALE-001_O3",
+     "text": "1.00 m²"
+    },
+    {
+     "id": "B8-G-AREA_SCALE-001_O4",
+     "text": "0.10 m²"
+    }
+   ],
+   "answer": 2,
+   "explanation": "1 cm = 0.5 m, so 1 cm² = 0.25 m²; area = 4 × 0.25 = 1.00 m². Areas scale with the square of the scale.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B8-G-AREA_SCALE-002",
+   "unit": "B8",
+   "part": "B",
+   "subject": "Engineering Drawing",
+   "topic": "Scales",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "On a plan drawn to 1:50, a room measures 20 cm² in area. Its actual floor area is:",
+   "options": [
+    {
+     "id": "B8-G-AREA_SCALE-002_O1",
+     "text": "0.50 m²"
+    },
+    {
+     "id": "B8-G-AREA_SCALE-002_O2",
+     "text": "500.00 m²"
+    },
+    {
+     "id": "B8-G-AREA_SCALE-002_O3",
+     "text": "5.00 m²"
+    },
+    {
+     "id": "B8-G-AREA_SCALE-002_O4",
+     "text": "10.00 m²"
+    }
+   ],
+   "answer": 2,
+   "explanation": "1 cm = 0.5 m, so 1 cm² = 0.25 m²; area = 20 × 0.25 = 5.00 m². Areas scale with the square of the scale.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B8-G-AREA_SCALE-003",
+   "unit": "B8",
+   "part": "B",
+   "subject": "Engineering Drawing",
+   "topic": "Scales",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "On a plan drawn to 1:200, a room measures 6 cm² in area. Its actual floor area is:",
+   "options": [
+    {
+     "id": "B8-G-AREA_SCALE-003_O1",
+     "text": "24.00 m²"
+    },
+    {
+     "id": "B8-G-AREA_SCALE-003_O2",
+     "text": "2400.00 m²"
+    },
+    {
+     "id": "B8-G-AREA_SCALE-003_O3",
+     "text": "2.40 m²"
+    },
+    {
+     "id": "B8-G-AREA_SCALE-003_O4",
+     "text": "12.00 m²"
+    }
+   ],
+   "answer": 0,
+   "explanation": "1 cm = 2 m, so 1 cm² = 4 m²; area = 6 × 4 = 24.00 m². Areas scale with the square of the scale.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B8-G-AREA_SCALE-004",
+   "unit": "B8",
+   "part": "B",
+   "subject": "Engineering Drawing",
+   "topic": "Scales",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "On a plan drawn to 1:50, a room measures 25 cm² in area. Its actual floor area is:",
+   "options": [
+    {
+     "id": "B8-G-AREA_SCALE-004_O1",
+     "text": "625.00 m²"
+    },
+    {
+     "id": "B8-G-AREA_SCALE-004_O2",
+     "text": "0.62 m²"
+    },
+    {
+     "id": "B8-G-AREA_SCALE-004_O3",
+     "text": "12.50 m²"
+    },
+    {
+     "id": "B8-G-AREA_SCALE-004_O4",
+     "text": "6.25 m²"
+    }
+   ],
+   "answer": 3,
+   "explanation": "1 cm = 0.5 m, so 1 cm² = 0.25 m²; area = 25 × 0.25 = 6.25 m². Areas scale with the square of the scale.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B8-G-AREA_SCALE-005",
+   "unit": "B8",
+   "part": "B",
+   "subject": "Engineering Drawing",
+   "topic": "Scales",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "On a plan drawn to 1:50, a room measures 12.5 cm² in area. Its actual floor area is:",
+   "options": [
+    {
+     "id": "B8-G-AREA_SCALE-005_O1",
+     "text": "0.31 m²"
+    },
+    {
+     "id": "B8-G-AREA_SCALE-005_O2",
+     "text": "3.12 m²"
+    },
+    {
+     "id": "B8-G-AREA_SCALE-005_O3",
+     "text": "312.50 m²"
+    },
+    {
+     "id": "B8-G-AREA_SCALE-005_O4",
+     "text": "6.25 m²"
+    }
+   ],
+   "answer": 1,
+   "explanation": "1 cm = 0.5 m, so 1 cm² = 0.25 m²; area = 12.5 × 0.25 = 3.12 m². Areas scale with the square of the scale.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B8-G-AREA_SCALE-006",
+   "unit": "B8",
+   "part": "B",
+   "subject": "Engineering Drawing",
+   "topic": "Scales",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "On a plan drawn to 1:50, a room measures 6 cm² in area. Its actual floor area is:",
+   "options": [
+    {
+     "id": "B8-G-AREA_SCALE-006_O1",
+     "text": "3.00 m²"
+    },
+    {
+     "id": "B8-G-AREA_SCALE-006_O2",
+     "text": "150.00 m²"
+    },
+    {
+     "id": "B8-G-AREA_SCALE-006_O3",
+     "text": "1.50 m²"
+    },
+    {
+     "id": "B8-G-AREA_SCALE-006_O4",
+     "text": "0.15 m²"
+    }
+   ],
+   "answer": 2,
+   "explanation": "1 cm = 0.5 m, so 1 cm² = 0.25 m²; area = 6 × 0.25 = 1.50 m². Areas scale with the square of the scale.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B8-G-AREA_SCALE-007",
+   "unit": "B8",
+   "part": "B",
+   "subject": "Engineering Drawing",
+   "topic": "Scales",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "On a plan drawn to 1:500, a room measures 25 cm² in area. Its actual floor area is:",
+   "options": [
+    {
+     "id": "B8-G-AREA_SCALE-007_O1",
+     "text": "125.00 m²"
+    },
+    {
+     "id": "B8-G-AREA_SCALE-007_O2",
+     "text": "62.50 m²"
+    },
+    {
+     "id": "B8-G-AREA_SCALE-007_O3",
+     "text": "625.00 m²"
+    },
+    {
+     "id": "B8-G-AREA_SCALE-007_O4",
+     "text": "62500.00 m²"
+    }
+   ],
+   "answer": 2,
+   "explanation": "1 cm = 5 m, so 1 cm² = 25 m²; area = 25 × 25 = 625.00 m². Areas scale with the square of the scale.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B8-G-AREA_SCALE-008",
+   "unit": "B8",
+   "part": "B",
+   "subject": "Engineering Drawing",
+   "topic": "Scales",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "On a plan drawn to 1:100, a room measures 6 cm² in area. Its actual floor area is:",
+   "options": [
+    {
+     "id": "B8-G-AREA_SCALE-008_O1",
+     "text": "6.00 m²"
+    },
+    {
+     "id": "B8-G-AREA_SCALE-008_O2",
+     "text": "0.60 m²"
+    },
+    {
+     "id": "B8-G-AREA_SCALE-008_O3",
+     "text": "600.00 m²"
+    },
+    {
+     "id": "B8-G-AREA_SCALE-008_O4",
+     "text": "6.60 m²"
+    }
+   ],
+   "answer": 0,
+   "explanation": "1 cm = 1 m, so 1 cm² = 1 m²; area = 6 × 1 = 6.00 m². Areas scale with the square of the scale.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B8-G-AREA_SCALE-009",
+   "unit": "B8",
+   "part": "B",
+   "subject": "Engineering Drawing",
+   "topic": "Scales",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "On a plan drawn to 1:100, a room measures 8 cm² in area. Its actual floor area is:",
+   "options": [
+    {
+     "id": "B8-G-AREA_SCALE-009_O1",
+     "text": "8.80 m²"
+    },
+    {
+     "id": "B8-G-AREA_SCALE-009_O2",
+     "text": "0.80 m²"
+    },
+    {
+     "id": "B8-G-AREA_SCALE-009_O3",
+     "text": "800.00 m²"
+    },
+    {
+     "id": "B8-G-AREA_SCALE-009_O4",
+     "text": "8.00 m²"
+    }
+   ],
+   "answer": 3,
+   "explanation": "1 cm = 1 m, so 1 cm² = 1 m²; area = 8 × 1 = 8.00 m². Areas scale with the square of the scale.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B8-G-AREA_SCALE-010",
+   "unit": "B8",
+   "part": "B",
+   "subject": "Engineering Drawing",
+   "topic": "Scales",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "On a plan drawn to 1:100, a room measures 25 cm² in area. Its actual floor area is:",
+   "options": [
+    {
+     "id": "B8-G-AREA_SCALE-010_O1",
+     "text": "2500.00 m²"
+    },
+    {
+     "id": "B8-G-AREA_SCALE-010_O2",
+     "text": "25.00 m²"
+    },
+    {
+     "id": "B8-G-AREA_SCALE-010_O3",
+     "text": "2.50 m²"
+    },
+    {
+     "id": "B8-G-AREA_SCALE-010_O4",
+     "text": "27.50 m²"
+    }
+   ],
+   "answer": 1,
+   "explanation": "1 cm = 1 m, so 1 cm² = 1 m²; area = 25 × 1 = 25.00 m². Areas scale with the square of the scale.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B8-G-AREA_SCALE-011",
+   "unit": "B8",
+   "part": "B",
+   "subject": "Engineering Drawing",
+   "topic": "Scales",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "On a plan drawn to 1:100, a room measures 4 cm² in area. Its actual floor area is:",
+   "options": [
+    {
+     "id": "B8-G-AREA_SCALE-011_O1",
+     "text": "0.40 m²"
+    },
+    {
+     "id": "B8-G-AREA_SCALE-011_O2",
+     "text": "4.00 m²"
+    },
+    {
+     "id": "B8-G-AREA_SCALE-011_O3",
+     "text": "4.40 m²"
+    },
+    {
+     "id": "B8-G-AREA_SCALE-011_O4",
+     "text": "400.00 m²"
+    }
+   ],
+   "answer": 1,
+   "explanation": "1 cm = 1 m, so 1 cm² = 1 m²; area = 4 × 1 = 4.00 m². Areas scale with the square of the scale.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B8-G-AREA_SCALE-012",
+   "unit": "B8",
+   "part": "B",
+   "subject": "Engineering Drawing",
+   "topic": "Scales",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "On a plan drawn to 1:500, a room measures 20 cm² in area. Its actual floor area is:",
+   "options": [
+    {
+     "id": "B8-G-AREA_SCALE-012_O1",
+     "text": "100.00 m²"
+    },
+    {
+     "id": "B8-G-AREA_SCALE-012_O2",
+     "text": "500.00 m²"
+    },
+    {
+     "id": "B8-G-AREA_SCALE-012_O3",
+     "text": "50000.00 m²"
+    },
+    {
+     "id": "B8-G-AREA_SCALE-012_O4",
+     "text": "50.00 m²"
+    }
+   ],
+   "answer": 1,
+   "explanation": "1 cm = 5 m, so 1 cm² = 25 m²; area = 20 × 25 = 500.00 m². Areas scale with the square of the scale.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B8-G-AREA_SCALE-013",
+   "unit": "B8",
+   "part": "B",
+   "subject": "Engineering Drawing",
+   "topic": "Scales",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "On a plan drawn to 1:50, a room measures 8 cm² in area. Its actual floor area is:",
+   "options": [
+    {
+     "id": "B8-G-AREA_SCALE-013_O1",
+     "text": "200.00 m²"
+    },
+    {
+     "id": "B8-G-AREA_SCALE-013_O2",
+     "text": "4.00 m²"
+    },
+    {
+     "id": "B8-G-AREA_SCALE-013_O3",
+     "text": "2.00 m²"
+    },
+    {
+     "id": "B8-G-AREA_SCALE-013_O4",
+     "text": "0.20 m²"
+    }
+   ],
+   "answer": 2,
+   "explanation": "1 cm = 0.5 m, so 1 cm² = 0.25 m²; area = 8 × 0.25 = 2.00 m². Areas scale with the square of the scale.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B8-G-AREA_SCALE-014",
+   "unit": "B8",
+   "part": "B",
+   "subject": "Engineering Drawing",
+   "topic": "Scales",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "On a plan drawn to 1:500, a room measures 12.5 cm² in area. Its actual floor area is:",
+   "options": [
+    {
+     "id": "B8-G-AREA_SCALE-014_O1",
+     "text": "62.50 m²"
+    },
+    {
+     "id": "B8-G-AREA_SCALE-014_O2",
+     "text": "31250.00 m²"
+    },
+    {
+     "id": "B8-G-AREA_SCALE-014_O3",
+     "text": "312.50 m²"
+    },
+    {
+     "id": "B8-G-AREA_SCALE-014_O4",
+     "text": "31.25 m²"
+    }
+   ],
+   "answer": 2,
+   "explanation": "1 cm = 5 m, so 1 cm² = 25 m²; area = 12.5 × 25 = 312.50 m². Areas scale with the square of the scale.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B8-G-AREA_SCALE-015",
+   "unit": "B8",
+   "part": "B",
+   "subject": "Engineering Drawing",
+   "topic": "Scales",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "On a plan drawn to 1:200, a room measures 25 cm² in area. Its actual floor area is:",
+   "options": [
+    {
+     "id": "B8-G-AREA_SCALE-015_O1",
+     "text": "50.00 m²"
+    },
+    {
+     "id": "B8-G-AREA_SCALE-015_O2",
+     "text": "10.00 m²"
+    },
+    {
+     "id": "B8-G-AREA_SCALE-015_O3",
+     "text": "10000.00 m²"
+    },
+    {
+     "id": "B8-G-AREA_SCALE-015_O4",
+     "text": "100.00 m²"
+    }
+   ],
+   "answer": 3,
+   "explanation": "1 cm = 2 m, so 1 cm² = 4 m²; area = 25 × 4 = 100.00 m². Areas scale with the square of the scale.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B8-G-AREA_SCALE-016",
+   "unit": "B8",
+   "part": "B",
+   "subject": "Engineering Drawing",
+   "topic": "Scales",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "On a plan drawn to 1:500, a room measures 6 cm² in area. Its actual floor area is:",
+   "options": [
+    {
+     "id": "B8-G-AREA_SCALE-016_O1",
+     "text": "15.00 m²"
+    },
+    {
+     "id": "B8-G-AREA_SCALE-016_O2",
+     "text": "30.00 m²"
+    },
+    {
+     "id": "B8-G-AREA_SCALE-016_O3",
+     "text": "150.00 m²"
+    },
+    {
+     "id": "B8-G-AREA_SCALE-016_O4",
+     "text": "15000.00 m²"
+    }
+   ],
+   "answer": 2,
+   "explanation": "1 cm = 5 m, so 1 cm² = 25 m²; area = 6 × 25 = 150.00 m². Areas scale with the square of the scale.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B8-G-AREA_SCALE-017",
+   "unit": "B8",
+   "part": "B",
+   "subject": "Engineering Drawing",
+   "topic": "Scales",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "On a plan drawn to 1:100, a room measures 12.5 cm² in area. Its actual floor area is:",
+   "options": [
+    {
+     "id": "B8-G-AREA_SCALE-017_O1",
+     "text": "1.25 m²"
+    },
+    {
+     "id": "B8-G-AREA_SCALE-017_O2",
+     "text": "12.50 m²"
+    },
+    {
+     "id": "B8-G-AREA_SCALE-017_O3",
+     "text": "13.75 m²"
+    },
+    {
+     "id": "B8-G-AREA_SCALE-017_O4",
+     "text": "1250.00 m²"
+    }
+   ],
+   "answer": 1,
+   "explanation": "1 cm = 1 m, so 1 cm² = 1 m²; area = 12.5 × 1 = 12.50 m². Areas scale with the square of the scale.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B8-G-AREA_SCALE-018",
+   "unit": "B8",
+   "part": "B",
+   "subject": "Engineering Drawing",
+   "topic": "Scales",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "On a plan drawn to 1:200, a room measures 4 cm² in area. Its actual floor area is:",
+   "options": [
+    {
+     "id": "B8-G-AREA_SCALE-018_O1",
+     "text": "16.00 m²"
+    },
+    {
+     "id": "B8-G-AREA_SCALE-018_O2",
+     "text": "1.60 m²"
+    },
+    {
+     "id": "B8-G-AREA_SCALE-018_O3",
+     "text": "1600.00 m²"
+    },
+    {
+     "id": "B8-G-AREA_SCALE-018_O4",
+     "text": "8.00 m²"
+    }
+   ],
+   "answer": 0,
+   "explanation": "1 cm = 2 m, so 1 cm² = 4 m²; area = 4 × 4 = 16.00 m². Areas scale with the square of the scale.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B8-G-AREA_SCALE-019",
+   "unit": "B8",
+   "part": "B",
+   "subject": "Engineering Drawing",
+   "topic": "Scales",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "On a plan drawn to 1:100, a room measures 20 cm² in area. Its actual floor area is:",
+   "options": [
+    {
+     "id": "B8-G-AREA_SCALE-019_O1",
+     "text": "20.00 m²"
+    },
+    {
+     "id": "B8-G-AREA_SCALE-019_O2",
+     "text": "2.00 m²"
+    },
+    {
+     "id": "B8-G-AREA_SCALE-019_O3",
+     "text": "2000.00 m²"
+    },
+    {
+     "id": "B8-G-AREA_SCALE-019_O4",
+     "text": "22.00 m²"
+    }
+   ],
+   "answer": 0,
+   "explanation": "1 cm = 1 m, so 1 cm² = 1 m²; area = 20 × 1 = 20.00 m². Areas scale with the square of the scale.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B8-G-AREA_SCALE-020",
+   "unit": "B8",
+   "part": "B",
+   "subject": "Engineering Drawing",
+   "topic": "Scales",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "On a plan drawn to 1:200, a room measures 8 cm² in area. Its actual floor area is:",
+   "options": [
+    {
+     "id": "B8-G-AREA_SCALE-020_O1",
+     "text": "16.00 m²"
+    },
+    {
+     "id": "B8-G-AREA_SCALE-020_O2",
+     "text": "32.00 m²"
+    },
+    {
+     "id": "B8-G-AREA_SCALE-020_O3",
+     "text": "3200.00 m²"
+    },
+    {
+     "id": "B8-G-AREA_SCALE-020_O4",
+     "text": "3.20 m²"
+    }
+   ],
+   "answer": 1,
+   "explanation": "1 cm = 2 m, so 1 cm² = 4 m²; area = 8 × 4 = 32.00 m². Areas scale with the square of the scale.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B8-G-AREA_SCALE-021",
+   "unit": "B8",
+   "part": "B",
+   "subject": "Engineering Drawing",
+   "topic": "Scales",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "On a plan drawn to 1:200, a room measures 20 cm² in area. Its actual floor area is:",
+   "options": [
+    {
+     "id": "B8-G-AREA_SCALE-021_O1",
+     "text": "8.00 m²"
+    },
+    {
+     "id": "B8-G-AREA_SCALE-021_O2",
+     "text": "40.00 m²"
+    },
+    {
+     "id": "B8-G-AREA_SCALE-021_O3",
+     "text": "80.00 m²"
+    },
+    {
+     "id": "B8-G-AREA_SCALE-021_O4",
+     "text": "8000.00 m²"
+    }
+   ],
+   "answer": 2,
+   "explanation": "1 cm = 2 m, so 1 cm² = 4 m²; area = 20 × 4 = 80.00 m². Areas scale with the square of the scale.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B8-G-AREA_SCALE-022",
+   "unit": "B8",
+   "part": "B",
+   "subject": "Engineering Drawing",
+   "topic": "Scales",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "On a plan drawn to 1:500, a room measures 4 cm² in area. Its actual floor area is:",
+   "options": [
+    {
+     "id": "B8-G-AREA_SCALE-022_O1",
+     "text": "10.00 m²"
+    },
+    {
+     "id": "B8-G-AREA_SCALE-022_O2",
+     "text": "10000.00 m²"
+    },
+    {
+     "id": "B8-G-AREA_SCALE-022_O3",
+     "text": "100.00 m²"
+    },
+    {
+     "id": "B8-G-AREA_SCALE-022_O4",
+     "text": "20.00 m²"
+    }
+   ],
+   "answer": 2,
+   "explanation": "1 cm = 5 m, so 1 cm² = 25 m²; area = 4 × 25 = 100.00 m². Areas scale with the square of the scale.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B8-G-AREA_SCALE-023",
+   "unit": "B8",
+   "part": "B",
+   "subject": "Engineering Drawing",
+   "topic": "Scales",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "On a plan drawn to 1:200, a room measures 12.5 cm² in area. Its actual floor area is:",
+   "options": [
+    {
+     "id": "B8-G-AREA_SCALE-023_O1",
+     "text": "5000.00 m²"
+    },
+    {
+     "id": "B8-G-AREA_SCALE-023_O2",
+     "text": "25.00 m²"
+    },
+    {
+     "id": "B8-G-AREA_SCALE-023_O3",
+     "text": "5.00 m²"
+    },
+    {
+     "id": "B8-G-AREA_SCALE-023_O4",
+     "text": "50.00 m²"
+    }
+   ],
+   "answer": 3,
+   "explanation": "1 cm = 2 m, so 1 cm² = 4 m²; area = 12.5 × 4 = 50.00 m². Areas scale with the square of the scale.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  },
+  {
+   "id": "B8-G-AREA_SCALE-024",
+   "unit": "B8",
+   "part": "B",
+   "subject": "Engineering Drawing",
+   "topic": "Scales",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "On a plan drawn to 1:500, a room measures 8 cm² in area. Its actual floor area is:",
+   "options": [
+    {
+     "id": "B8-G-AREA_SCALE-024_O1",
+     "text": "20000.00 m²"
+    },
+    {
+     "id": "B8-G-AREA_SCALE-024_O2",
+     "text": "40.00 m²"
+    },
+    {
+     "id": "B8-G-AREA_SCALE-024_O3",
+     "text": "200.00 m²"
+    },
+    {
+     "id": "B8-G-AREA_SCALE-024_O4",
+     "text": "20.00 m²"
+    }
+   ],
+   "answer": 2,
+   "explanation": "1 cm = 5 m, so 1 cm² = 25 m²; area = 8 × 25 = 200.00 m². Areas scale with the square of the scale.",
+   "source": "Generated practice item (answer computed by generators/technical.py)",
+   "status": "generated"
+  }
+ ]
+}

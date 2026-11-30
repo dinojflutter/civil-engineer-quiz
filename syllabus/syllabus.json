@@ -1,0 +1,208 @@
+{
+ "exam": "Civil Engineer (7th level, Gazetted Third Class), Nepal Engineering Service, Civil Group – Paper I: General Subject",
+ "exam_np": "इन्जिनियर (सातौं तह, राजपत्राङ्कित तृतीय श्रेणी), नेपाल इन्जिनियरिङ सेवा, सिभिल समूह – प्रथम पत्र",
+ "syllabusApproved": "2080/07/20 BS (as reported by secondary sites; confirm against the official psc.gov.np PDF)",
+ "subgroups": [
+  "General",
+  "Highway",
+  "Hydropower",
+  "Irrigation",
+  "Sanitary",
+  "Airport"
+ ],
+ "subgroupNote": "Paper I is common to the whole Civil Group. Subgroup-specific topics are only in Paper II (subjective).",
+ "verified": false,
+ "sources": [
+  "https://arunpanthi.com.np/Psc-preparation/Syllabus/General",
+  "https://www.engineeringnepal.com.np/p/lok-sewa-civil-engineer-syllabus.html",
+  "https://eve-construction.com/lok-sewa/psc-civil-engineer-7th-level-syllabus/"
+ ],
+ "examScheme": {
+  "phase1": {
+   "paperI": {
+    "marks": 100,
+    "type": "Objective MCQ",
+    "questions": 100,
+    "marksPerQuestion": 1,
+    "durationMinutes": 90,
+    "passMarks": 40,
+    "negativeMarkingPerWrong": 0.2,
+    "calculator": false
+   },
+   "paperII": {
+    "marks": 100,
+    "type": "Subjective",
+    "format": "4 x 5 (short) + 8 x 10 (long)",
+    "durationMinutes": 180,
+    "passMarks": 40
+   }
+  },
+  "phase2": {
+   "groupTest": 10,
+   "interview": 30
+  },
+  "total": 240
+ },
+ "pattern": {
+  "questions": 100,
+  "marksPerQuestion": 1,
+  "durationMinutes": 90,
+  "passMarks": 40,
+  "negativeMarkingPerWrong": 0.2
+ },
+ "parts": {
+  "A": {
+   "name": "General Awareness and Reasoning",
+   "questions": 50
+  },
+  "B": {
+   "name": "General Technical Subject (Civil)",
+   "questions": 50
+  }
+ },
+ "units": [
+  {
+   "code": "A1",
+   "part": "A",
+   "perPaper": 25,
+   "target": 2500,
+   "name": "General Awareness and Contemporary Issues",
+   "scope": "Nepal geography, demography, resources; modern history; current periodic plan; environment, climate, science and technology; UN, SAARC, BIMSTEC; Constitution (Parts 1-5, Schedules); three-tier governance; Civil Service Act; Public Service Charter; public policy; management basics; planning, budgeting, accounting; current affairs",
+   "reuse": "Section Officer units A1.1-A1.8",
+   "name_np": "सामान्य ज्ञान तथा समसामयिक विषय"
+  },
+  {
+   "code": "A2.1",
+   "part": "A",
+   "perPaper": 9,
+   "target": 900,
+   "name": "Logical Reasoning",
+   "scope": "Verbal reasoning, alphanumeric series, analogy, coding-decoding, direction, blood relation, assertion-reason, Venn diagram",
+   "reuse": "Section Officer generators/partb.py (verbal, mental ability)",
+   "name_np": "तार्किक क्षमता"
+  },
+  {
+   "code": "A2.2",
+   "part": "A",
+   "perPaper": 8,
+   "target": 800,
+   "name": "Numerical Reasoning",
+   "scope": "Number series, arithmetic, fraction, percentage, ratio, profit and loss, time and work, calendar, data interpretation",
+   "reuse": "Section Officer generators/partb.py (quantitative, data interpretation)",
+   "name_np": "संख्यात्मक क्षमता"
+  },
+  {
+   "code": "A2.3",
+   "part": "A",
+   "perPaper": 8,
+   "target": 800,
+   "name": "Spatial Reasoning",
+   "scope": "Figure series, analogy, matrix, embedded figures, mirror and water images, paper folding and cutting",
+   "reuse": "Section Officer generators/partb.py (non-verbal); needs SVG figures",
+   "name_np": "स्थानिक क्षमता"
+  },
+  {
+   "code": "B1",
+   "part": "B",
+   "perPaper": 5,
+   "target": 500,
+   "name": "Structural Engineering",
+   "scope": "Centroid, moment of inertia; stress and strain; SFD/BMD; analysis of beams and frames; determinate and indeterminate structures; plastic analysis",
+   "name_np": "संरचना इन्जिनियरिङ"
+  },
+  {
+   "code": "B2",
+   "part": "B",
+   "perPaper": 7,
+   "target": 700,
+   "name": "Engineering Survey",
+   "scope": "Chain, compass, plane table; levelling, contouring; theodolite traversing; tacheometry; total station, GPS; curves; mass haul",
+   "name_np": "इन्जिनियरिङ सर्भे"
+  },
+  {
+   "code": "B3",
+   "part": "B",
+   "perPaper": 6,
+   "target": 600,
+   "name": "Construction Materials",
+   "scope": "Stone, brick, cement, lime, steel, timber, bitumen, paints; soil as material; local materials",
+   "name_np": "निर्माण सामग्री"
+  },
+  {
+   "code": "B4",
+   "part": "B",
+   "perPaper": 5,
+   "target": 500,
+   "name": "Concrete Technology",
+   "scope": "Constituents, water-cement ratio, workability, mix design, admixtures, curing, testing, high-strength and prestressed concrete",
+   "name_np": "कंक्रिट प्रविधि"
+  },
+  {
+   "code": "B5",
+   "part": "B",
+   "perPaper": 6,
+   "target": 600,
+   "name": "Geotechnical Engineering",
+   "scope": "Soil formation and classification, three-phase relations, index properties, rocks, seismic and fault lines of Nepal, tunnelling",
+   "name_np": "जियोटेक्निकल इन्जिनियरिङ"
+  },
+  {
+   "code": "B6",
+   "part": "B",
+   "perPaper": 6,
+   "target": 600,
+   "name": "Construction Management",
+   "scope": "Bar chart, CPM, PERT; contract types and bidding; Public Procurement Act/Rules; cost, quality and time control; occupational health and safety; QA/QC plan",
+   "name_np": "निर्माण व्यवस्थापन"
+  },
+  {
+   "code": "B7",
+   "part": "B",
+   "perPaper": 5,
+   "target": 500,
+   "name": "Estimating, Costing, Specification and Valuation",
+   "scope": "Types of estimate, quantity methods, rate analysis, norms, BOQ, specifications, valuation and depreciation",
+   "name_np": "इस्टिमेटिङ, कस्टिङ, स्पेसिफिकेसन र मूल्याङ्कन"
+  },
+  {
+   "code": "B8",
+   "part": "B",
+   "perPaper": 4,
+   "target": 400,
+   "name": "Engineering Drawing",
+   "scope": "Drawing sheet and scales, projections, conventions, topographic and structural drawings, building planning (school, hospital)",
+   "name_np": "इन्जिनियरिङ ड्रइङ"
+  },
+  {
+   "code": "B9",
+   "part": "B",
+   "perPaper": 3,
+   "target": 300,
+   "name": "Engineering Economics",
+   "scope": "Time value of money, benefit-cost ratio, NPV, IRR, payback, sensitivity, financial vs economic analysis",
+   "name_np": "इन्जिनियरिङ अर्थशास्त्र"
+  },
+  {
+   "code": "B10",
+   "part": "B",
+   "perPaper": 3,
+   "target": 300,
+   "name": "Professional Practices",
+   "scope": "Engineering ethics, Nepal Engineering Council Act 2055, Public Procurement Act 2063, National Building Code, building bylaws",
+   "name_np": "व्यावसायिक अभ्यास"
+  }
+ ],
+ "formats": [
+  "mcq",
+  "statements",
+  "match",
+  "assertion",
+  "order",
+  "odd",
+  "fill"
+ ],
+ "levels": {
+  "1": "Simple four-option multiple-choice question",
+  "2": "Statements, match the following, assertion-reason, order or odd one out given as four options"
+ }
+}
