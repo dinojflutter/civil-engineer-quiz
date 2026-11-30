@@ -1,6 +1,6 @@
 {
  "schemaVersion": "2.0",
- "version": "957249b2b9",
+ "version": "a96157edcb",
  "generated": "2026-11-30",
  "exam": "Civil Engineer (7th level, Gazetted Third Class), Nepal Engineering Service, Civil Group – Paper I: General Subject",
  "pattern": {
@@ -20,7 +20,7 @@
    "questions": 50
   }
  },
- "total": 5945,
+ "total": 6202,
  "units": [
   {
    "code": "A1",
@@ -28,8 +28,8 @@
    "name": "General Awareness and Contemporary Issues",
    "name_np": "सामान्य ज्ञान तथा समसामयिक विषय",
    "perPaper": 25,
-   "count": 1615,
-   "level2": 827
+   "count": 1681,
+   "level2": 833
   },
   {
    "code": "A2.1",
@@ -64,8 +64,8 @@
    "name": "Structural Engineering",
    "name_np": "संरचना इन्जिनियरिङ",
    "perPaper": 5,
-   "count": 279,
-   "level2": 2
+   "count": 305,
+   "level2": 3
   },
   {
    "code": "B2",
@@ -73,8 +73,8 @@
    "name": "Engineering Survey",
    "name_np": "इन्जिनियरिङ सर्भे",
    "perPaper": 7,
-   "count": 363,
-   "level2": 2
+   "count": 374,
+   "level2": 3
   },
   {
    "code": "B3",
@@ -82,8 +82,8 @@
    "name": "Construction Materials",
    "name_np": "निर्माण सामग्री",
    "perPaper": 6,
-   "count": 95,
-   "level2": 2
+   "count": 121,
+   "level2": 3
   },
   {
    "code": "B4",
@@ -91,8 +91,8 @@
    "name": "Concrete Technology",
    "name_np": "कंक्रिट प्रविधि",
    "perPaper": 5,
-   "count": 95,
-   "level2": 2
+   "count": 121,
+   "level2": 3
   },
   {
    "code": "B5",
@@ -100,8 +100,8 @@
    "name": "Geotechnical Engineering",
    "name_np": "जियोटेक्निकल इन्जिनियरिङ",
    "perPaper": 6,
-   "count": 237,
-   "level2": 3
+   "count": 257,
+   "level2": 5
   },
   {
    "code": "B6",
@@ -109,8 +109,8 @@
    "name": "Construction Management",
    "name_np": "निर्माण व्यवस्थापन",
    "perPaper": 6,
-   "count": 124,
-   "level2": 2
+   "count": 144,
+   "level2": 3
   },
   {
    "code": "B7",
@@ -118,8 +118,8 @@
    "name": "Estimating, Costing, Specification and Valuation",
    "name_np": "इस्टिमेटिङ, कस्टिङ, स्पेसिफिकेसन र मूल्याङ्कन",
    "perPaper": 5,
-   "count": 193,
-   "level2": 1
+   "count": 203,
+   "level2": 2
   },
   {
    "code": "B8",
@@ -127,8 +127,8 @@
    "name": "Engineering Drawing",
    "name_np": "इन्जिनियरिङ ड्रइङ",
    "perPaper": 4,
-   "count": 68,
-   "level2": 1
+   "count": 85,
+   "level2": 2
   },
   {
    "code": "B9",
@@ -136,8 +136,8 @@
    "name": "Engineering Economics",
    "name_np": "इन्जिनियरिङ अर्थशास्त्र",
    "perPaper": 3,
-   "count": 151,
-   "level2": 1
+   "count": 158,
+   "level2": 2
   },
   {
    "code": "B10",
@@ -145,13 +145,19 @@
    "name": "Professional Practices",
    "name_np": "व्यावसायिक अभ्यास",
    "perPaper": 3,
-   "count": 17,
-   "level2": 2
+   "count": 45,
+   "level2": 5
   }
  ],
  "mocks": {
   "count": 100,
   "complete": 100
  },
- "past": []
+ "past": [
+  {
+   "slug": "nec-model-question-civil-2082",
+   "name": "NEC Model Question (Civil) 2082",
+   "count": 35
+  }
+ ]
 }

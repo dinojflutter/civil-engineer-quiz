@@ -1,0 +1,5153 @@
+{
+ "source": "authoring/technical_batch2.py",
+ "questions": [
+  {
+   "id": "B10-T2-001",
+   "unit": "B10",
+   "part": "B",
+   "subject": "Professional Practices",
+   "topic": "NEC Act",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Under the Nepal Engineering Council Act 2055, engineering academic institutions conducting engineering programmes must be:",
+   "options": [
+    {
+     "id": "B10-T2-001_O1",
+     "text": "recognised by the Council"
+    },
+    {
+     "id": "B10-T2-001_O2",
+     "text": "approved by the Public Service Commission"
+    },
+    {
+     "id": "B10-T2-001_O3",
+     "text": "registered with the Department of Industry only"
+    },
+    {
+     "id": "B10-T2-001_O4",
+     "text": "affiliated to the Nepal Engineers' Association"
+    }
+   ],
+   "answer": 0,
+   "explanation": "The Council grants recognition to engineering programmes and institutions, and registers engineers who graduate from recognised programmes.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B10-T2-002",
+   "unit": "B10",
+   "part": "B",
+   "subject": "Professional Practices",
+   "topic": "NEC Act",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The Nepal Engineering Council is best described as:",
+   "options": [
+    {
+     "id": "B10-T2-002_O1",
+     "text": "a department under the Ministry of Physical Infrastructure"
+    },
+    {
+     "id": "B10-T2-002_O2",
+     "text": "a statutory body that registers engineers and regulates the engineering profession"
+    },
+    {
+     "id": "B10-T2-002_O3",
+     "text": "a non-government professional association"
+    },
+    {
+     "id": "B10-T2-002_O4",
+     "text": "a trade union of engineers"
+    }
+   ],
+   "answer": 1,
+   "explanation": "NEC was established by the NEC Act 2055. NEA, by contrast, is a voluntary professional association.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B10-T2-003",
+   "unit": "B10",
+   "part": "B",
+   "subject": "Professional Practices",
+   "topic": "NEC Act",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A person practising engineering in Nepal without registration with the Nepal Engineering Council:",
+   "options": [
+    {
+     "id": "B10-T2-003_O1",
+     "text": "commits no offence if employed by a private firm"
+    },
+    {
+     "id": "B10-T2-003_O2",
+     "text": "is liable to punishment under the NEC Act"
+    },
+    {
+     "id": "B10-T2-003_O3",
+     "text": "needs only a municipal licence"
+    },
+    {
+     "id": "B10-T2-003_O4",
+     "text": "needs only membership of the NEA"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Registration is mandatory for engineering practice; the Act prescribes penalties for practising without it.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B10-T2-004",
+   "unit": "B10",
+   "part": "B",
+   "subject": "Professional Practices",
+   "topic": "Building codes",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The Nepal National Building Code that gives mandatory rules of thumb for earthquake-resistant design of low-strength masonry buildings is:",
+   "options": [
+    {
+     "id": "B10-T2-004_O1",
+     "text": "NBC 202"
+    },
+    {
+     "id": "B10-T2-004_O2",
+     "text": "NBC 205"
+    },
+    {
+     "id": "B10-T2-004_O3",
+     "text": "NBC 204"
+    },
+    {
+     "id": "B10-T2-004_O4",
+     "text": "NBC 203"
+    }
+   ],
+   "answer": 3,
+   "explanation": "NBC 202: load-bearing masonry. NBC 203: low-strength masonry (stone/brick in mud). NBC 204: earthen buildings. NBC 205: low-rise RC buildings without masonry infill.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B10-T2-005",
+   "unit": "B10",
+   "part": "B",
+   "subject": "Professional Practices",
+   "topic": "Building codes",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Guidelines for earthen (adobe/rammed-earth) buildings are covered by:",
+   "options": [
+    {
+     "id": "B10-T2-005_O1",
+     "text": "NBC 204"
+    },
+    {
+     "id": "B10-T2-005_O2",
+     "text": "NBC 110"
+    },
+    {
+     "id": "B10-T2-005_O3",
+     "text": "NBC 203"
+    },
+    {
+     "id": "B10-T2-005_O4",
+     "text": "NBC 104"
+    }
+   ],
+   "answer": 0,
+   "explanation": "NBC 204 deals with earthen buildings.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B10-T2-006",
+   "unit": "B10",
+   "part": "B",
+   "subject": "Professional Practices",
+   "topic": "Building codes",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The Nepal National Building Code dealing with plain and reinforced concrete is:",
+   "options": [
+    {
+     "id": "B10-T2-006_O1",
+     "text": "NBC 109"
+    },
+    {
+     "id": "B10-T2-006_O2",
+     "text": "NBC 110"
+    },
+    {
+     "id": "B10-T2-006_O3",
+     "text": "NBC 111"
+    },
+    {
+     "id": "B10-T2-006_O4",
+     "text": "NBC 112"
+    }
+   ],
+   "answer": 1,
+   "explanation": "NBC 109: unreinforced masonry. NBC 110: plain and reinforced concrete. NBC 111: steel. NBC 112: timber.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B10-T2-007",
+   "unit": "B10",
+   "part": "B",
+   "subject": "Professional Practices",
+   "topic": "Building codes",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "NBC 114 of the Nepal National Building Code relates to:",
+   "options": [
+    {
+     "id": "B10-T2-007_O1",
+     "text": "construction safety"
+    },
+    {
+     "id": "B10-T2-007_O2",
+     "text": "fire safety"
+    },
+    {
+     "id": "B10-T2-007_O3",
+     "text": "seismic design"
+    },
+    {
+     "id": "B10-T2-007_O4",
+     "text": "timber structures"
+    }
+   ],
+   "answer": 0,
+   "explanation": "NBC 114 covers safety during construction. Fire safety is NBC 107.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B10-T2-008",
+   "unit": "B10",
+   "part": "B",
+   "subject": "Professional Practices",
+   "topic": "Building codes",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Unit weights of building materials to be used in load calculation are given in:",
+   "options": [
+    {
+     "id": "B10-T2-008_O1",
+     "text": "NBC 102"
+    },
+    {
+     "id": "B10-T2-008_O2",
+     "text": "NBC 106"
+    },
+    {
+     "id": "B10-T2-008_O3",
+     "text": "NBC 101"
+    },
+    {
+     "id": "B10-T2-008_O4",
+     "text": "NBC 103"
+    }
+   ],
+   "answer": 0,
+   "explanation": "NBC 101: materials specifications. NBC 102: unit weight of materials. NBC 103: occupancy (imposed) load. NBC 106: snow load.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B10-T2-009",
+   "unit": "B10",
+   "part": "B",
+   "subject": "Professional Practices",
+   "topic": "Building codes",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "As per NBC 105:2020, the importance factor for hospitals and other emergency facilities is:",
+   "options": [
+    {
+     "id": "B10-T2-009_O1",
+     "text": "1.25"
+    },
+    {
+     "id": "B10-T2-009_O2",
+     "text": "2.0"
+    },
+    {
+     "id": "B10-T2-009_O3",
+     "text": "1.0"
+    },
+    {
+     "id": "B10-T2-009_O4",
+     "text": "1.5"
+    }
+   ],
+   "answer": 3,
+   "explanation": "Ordinary buildings 1.0; buildings with large crowds (schools, cinemas) 1.25; critical/emergency facilities such as hospitals, fire and police stations 1.5.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B10-T2-010",
+   "unit": "B10",
+   "part": "B",
+   "subject": "Professional Practices",
+   "topic": "Building codes",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The Nepal National Building Code was first prepared mainly in response to the:",
+   "options": [
+    {
+     "id": "B10-T2-010_O1",
+     "text": "2015 Gorkha earthquake"
+    },
+    {
+     "id": "B10-T2-010_O2",
+     "text": "1988 (2045 BS) Udayapur earthquake"
+    },
+    {
+     "id": "B10-T2-010_O3",
+     "text": "1934 Bihar–Nepal earthquake"
+    },
+    {
+     "id": "B10-T2-010_O4",
+     "text": "2008 Koshi flood"
+    }
+   ],
+   "answer": 1,
+   "explanation": "The 1988 earthquake prompted the building code project; the Building Act 2055 then made the code legally enforceable.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B10-T2-011",
+   "unit": "B10",
+   "part": "B",
+   "subject": "Professional Practices",
+   "topic": "Building permit",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "In Nepal, approval of building drawings (building permit) for construction within a municipality is granted by the:",
+   "options": [
+    {
+     "id": "B10-T2-011_O1",
+     "text": "Nepal Engineering Council"
+    },
+    {
+     "id": "B10-T2-011_O2",
+     "text": "Chief District Officer"
+    },
+    {
+     "id": "B10-T2-011_O3",
+     "text": "concerned municipality/rural municipality"
+    },
+    {
+     "id": "B10-T2-011_O4",
+     "text": "Department of Roads"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Local governments issue building permits and check NBC compliance (Building Act and Local Government Operation Act).",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B10-T2-012",
+   "unit": "B10",
+   "part": "B",
+   "subject": "Professional Practices",
+   "topic": "Environment",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Under the Environment Protection Act 2076 and Rules 2077, the three levels of environmental study are:",
+   "options": [
+    {
+     "id": "B10-T2-012_O1",
+     "text": "EMP, IEE and EIA"
+    },
+    {
+     "id": "B10-T2-012_O2",
+     "text": "BES, EIA and Social Audit"
+    },
+    {
+     "id": "B10-T2-012_O3",
+     "text": "Brief Environmental Study (BES), IEE and EIA"
+    },
+    {
+     "id": "B10-T2-012_O4",
+     "text": "IEE, EIA and SEA only"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Projects are classified by scale into BES, IEE and EIA, listed in the schedules of the Rules.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B10-T2-013",
+   "unit": "B10",
+   "part": "B",
+   "subject": "Professional Practices",
+   "topic": "Environment",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Under the EPA 2076, preparation of a scoping document is mandatory for:",
+   "options": [
+    {
+     "id": "B10-T2-013_O1",
+     "text": "IEE only"
+    },
+    {
+     "id": "B10-T2-013_O2",
+     "text": "BES"
+    },
+    {
+     "id": "B10-T2-013_O3",
+     "text": "all projects, including those needing no study"
+    },
+    {
+     "id": "B10-T2-013_O4",
+     "text": "EIA"
+    }
+   ],
+   "answer": 3,
+   "explanation": "Scoping identifies key issues before a full EIA. IEE and BES proceed with terms of reference without full scoping.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B10-T2-014",
+   "unit": "B10",
+   "part": "B",
+   "subject": "Professional Practices",
+   "topic": "Procurement",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Under the Public Procurement Act 2063, after bid evaluation the public entity first issues a:",
+   "options": [
+    {
+     "id": "B10-T2-014_O1",
+     "text": "work order directly"
+    },
+    {
+     "id": "B10-T2-014_O2",
+     "text": "letter of intent (notice of intention to accept the bid)"
+    },
+    {
+     "id": "B10-T2-014_O3",
+     "text": "performance security"
+    },
+    {
+     "id": "B10-T2-014_O4",
+     "text": "letter of acceptance without notice"
+    }
+   ],
+   "answer": 1,
+   "explanation": "A notice of intention allows other bidders to apply for review; then the letter of acceptance is issued, performance security is submitted and the contract is signed.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B10-T2-015",
+   "unit": "B10",
+   "part": "B",
+   "subject": "Professional Practices",
+   "topic": "Procurement",
+   "level": 2,
+   "format": "order",
+   "difficulty": "hard",
+   "question": "Arrange the steps of public procurement of works in Nepal in correct order: 1. Letter of acceptance 2. Bid opening 3. Contract agreement 4. Letter of intent 5. Bid evaluation",
+   "options": [
+    {
+     "id": "B10-T2-015_O1",
+     "text": "2 → 5 → 4 → 1 → 3"
+    },
+    {
+     "id": "B10-T2-015_O2",
+     "text": "2 → 4 → 5 → 1 → 3"
+    },
+    {
+     "id": "B10-T2-015_O3",
+     "text": "2 → 5 → 1 → 4 → 3"
+    },
+    {
+     "id": "B10-T2-015_O4",
+     "text": "5 → 2 → 4 → 3 → 1"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Bid opening → evaluation → letter of intent → letter of acceptance → contract agreement.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B10-T2-016",
+   "unit": "B10",
+   "part": "B",
+   "subject": "Professional Practices",
+   "topic": "Procurement",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Execution of small local works through a committee formed by the beneficiaries themselves is called:",
+   "options": [
+    {
+     "id": "B10-T2-016_O1",
+     "text": "sealed quotation"
+    },
+    {
+     "id": "B10-T2-016_O2",
+     "text": "direct procurement"
+    },
+    {
+     "id": "B10-T2-016_O3",
+     "text": "force account by contractor"
+    },
+    {
+     "id": "B10-T2-016_O4",
+     "text": "procurement through users' committee"
+    }
+   ],
+   "answer": 3,
+   "explanation": "Users' committees (upabhokta samiti) execute local works with community participation, within limits set by the procurement rules.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B10-T2-017",
+   "unit": "B10",
+   "part": "B",
+   "subject": "Professional Practices",
+   "topic": "Ethics scenario",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "An engineer finds that a contractor has used fewer reinforcement bars than shown in the approved drawing in a school building column. The engineer's correct action is to:",
+   "options": [
+    {
+     "id": "B10-T2-017_O1",
+     "text": "allow concreting to avoid delay and note it in the diary"
+    },
+    {
+     "id": "B10-T2-017_O2",
+     "text": "approve it if the contractor promises to add steel in the next floor"
+    },
+    {
+     "id": "B10-T2-017_O3",
+     "text": "stop the work and require correction before concreting, and record it officially"
+    },
+    {
+     "id": "B10-T2-017_O4",
+     "text": "accept a payment from the contractor to stay silent"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Public safety is paramount; non-conforming work must be rejected before it is covered up.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B10-T2-018",
+   "unit": "B10",
+   "part": "B",
+   "subject": "Professional Practices",
+   "topic": "Ethics scenario",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "An engineer in a public office recommends that a tender be awarded to a firm owned by his brother. This behaviour is primarily:",
+   "options": [
+    {
+     "id": "B10-T2-018_O1",
+     "text": "plagiarism"
+    },
+    {
+     "id": "B10-T2-018_O2",
+     "text": "nepotism and a conflict of interest"
+    },
+    {
+     "id": "B10-T2-018_O3",
+     "text": "professional negligence"
+    },
+    {
+     "id": "B10-T2-018_O4",
+     "text": "embezzlement"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Favouring relatives in official decisions is nepotism; the engineer should disclose the interest and withdraw.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B10-T2-019",
+   "unit": "B10",
+   "part": "B",
+   "subject": "Professional Practices",
+   "topic": "Ethics scenario",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Using another engineer's design report and presenting it as one's own work is:",
+   "options": [
+    {
+     "id": "B10-T2-019_O1",
+     "text": "acceptable if the project is public"
+    },
+    {
+     "id": "B10-T2-019_O2",
+     "text": "peer review"
+    },
+    {
+     "id": "B10-T2-019_O3",
+     "text": "value engineering"
+    },
+    {
+     "id": "B10-T2-019_O4",
+     "text": "plagiarism, a breach of professional ethics"
+    }
+   ],
+   "answer": 3,
+   "explanation": "Engineers must credit others' work. Copying without credit is plagiarism.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B10-T2-020",
+   "unit": "B10",
+   "part": "B",
+   "subject": "Professional Practices",
+   "topic": "Ethics",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Whistle-blowing in engineering means:",
+   "options": [
+    {
+     "id": "B10-T2-020_O1",
+     "text": "publicising one's own achievements"
+    },
+    {
+     "id": "B10-T2-020_O2",
+     "text": "leaking a client's confidential design to a competitor"
+    },
+    {
+     "id": "B10-T2-020_O3",
+     "text": "warning workers with a whistle on site"
+    },
+    {
+     "id": "B10-T2-020_O4",
+     "text": "reporting wrongdoing that threatens public safety or interest to appropriate authorities"
+    }
+   ],
+   "answer": 3,
+   "explanation": "Whistle-blowing is disclosure of illegal or unsafe practice, ideally through proper channels first.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B10-T2-021",
+   "unit": "B10",
+   "part": "B",
+   "subject": "Professional Practices",
+   "topic": "Anti-corruption",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Cases of improper conduct and corruption by public office holders in Nepal are investigated by the:",
+   "options": [
+    {
+     "id": "B10-T2-021_O1",
+     "text": "Commission for the Investigation of Abuse of Authority (CIAA)"
+    },
+    {
+     "id": "B10-T2-021_O2",
+     "text": "Public Procurement Monitoring Office"
+    },
+    {
+     "id": "B10-T2-021_O3",
+     "text": "Nepal Engineering Council"
+    },
+    {
+     "id": "B10-T2-021_O4",
+     "text": "National Information Commission"
+    }
+   ],
+   "answer": 0,
+   "explanation": "CIAA is a constitutional body that investigates and files cases in the Special Court.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B10-T2-022",
+   "unit": "B10",
+   "part": "B",
+   "subject": "Professional Practices",
+   "topic": "Standards",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The 'NS' quality mark on products in Nepal is granted by the:",
+   "options": [
+    {
+     "id": "B10-T2-022_O1",
+     "text": "Nepal Bureau of Standards and Metrology"
+    },
+    {
+     "id": "B10-T2-022_O2",
+     "text": "Department of Commerce, Supplies and Consumer Protection"
+    },
+    {
+     "id": "B10-T2-022_O3",
+     "text": "Department of Industry"
+    },
+    {
+     "id": "B10-T2-022_O4",
+     "text": "Nepal Engineering Council"
+    }
+   ],
+   "answer": 0,
+   "explanation": "NBSM formulates Nepal Standards and certifies products with the NS mark.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B10-T2-023",
+   "unit": "B10",
+   "part": "B",
+   "subject": "Professional Practices",
+   "topic": "Labour",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Under the Labour Act 2074, normal working hours for a worker are:",
+   "options": [
+    {
+     "id": "B10-T2-023_O1",
+     "text": "8 hours a day and 48 hours a week"
+    },
+    {
+     "id": "B10-T2-023_O2",
+     "text": "10 hours a day and 60 hours a week"
+    },
+    {
+     "id": "B10-T2-023_O3",
+     "text": "9 hours a day and 54 hours a week"
+    },
+    {
+     "id": "B10-T2-023_O4",
+     "text": "6 hours a day and 36 hours a week"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Work beyond these limits is overtime, payable at 1.5 times the normal wage.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B10-T2-024",
+   "unit": "B10",
+   "part": "B",
+   "subject": "Professional Practices",
+   "topic": "Professional practice",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "An engineer's duty of confidentiality towards a client can be overridden when:",
+   "options": [
+    {
+     "id": "B10-T2-024_O1",
+     "text": "keeping the information secret would endanger public safety"
+    },
+    {
+     "id": "B10-T2-024_O2",
+     "text": "a competitor offers payment for it"
+    },
+    {
+     "id": "B10-T2-024_O3",
+     "text": "the client delays payment"
+    },
+    {
+     "id": "B10-T2-024_O4",
+     "text": "the engineer changes employer"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Public safety outranks confidentiality, but disclosure should be limited to the proper authority.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B10-T2-025",
+   "unit": "B10",
+   "part": "B",
+   "subject": "Professional Practices",
+   "topic": "Professional practice",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Which of the following documents usually forms part of a construction contract?",
+   "options": [
+    {
+     "id": "B10-T2-025_O1",
+     "text": "the newspaper notice only"
+    },
+    {
+     "id": "B10-T2-025_O2",
+     "text": "the engineer's personal CV"
+    },
+    {
+     "id": "B10-T2-025_O3",
+     "text": "the municipality's annual budget"
+    },
+    {
+     "id": "B10-T2-025_O4",
+     "text": "conditions of contract, specifications, drawings and bill of quantities"
+    }
+   ],
+   "answer": 3,
+   "explanation": "The contract documents together define scope, quality, quantities, price and legal obligations.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B10-T2-026",
+   "unit": "B10",
+   "part": "B",
+   "subject": "Professional Practices",
+   "topic": "Professional practice",
+   "level": 2,
+   "format": "statements",
+   "difficulty": "hard",
+   "question": "Consider the following statements:\nI. The Nepal Engineers' Association is a statutory body that can cancel an engineer's registration.\nII. The Nepal Engineering Council can take action against a registered engineer for professional misconduct.\nWhich of the statements given above is/are correct?",
+   "options": [
+    {
+     "id": "B10-T2-026_O1",
+     "text": "II only"
+    },
+    {
+     "id": "B10-T2-026_O2",
+     "text": "Neither I nor II"
+    },
+    {
+     "id": "B10-T2-026_O3",
+     "text": "Both I and II"
+    },
+    {
+     "id": "B10-T2-026_O4",
+     "text": "I only"
+    }
+   ],
+   "answer": 0,
+   "explanation": "NEA is a voluntary professional association; NEC is the statutory regulator with disciplinary powers.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B10-T2-027",
+   "unit": "B10",
+   "part": "B",
+   "subject": "Professional Practices",
+   "topic": "Building codes",
+   "level": 2,
+   "format": "statements",
+   "difficulty": "hard",
+   "question": "Consider the following statements:\nI. NBC 105:2020 is the code for seismic design of buildings in Nepal.\nII. NBC 104 deals with wind load.\nWhich of the statements given above is/are correct?",
+   "options": [
+    {
+     "id": "B10-T2-027_O1",
+     "text": "Both I and II"
+    },
+    {
+     "id": "B10-T2-027_O2",
+     "text": "I only"
+    },
+    {
+     "id": "B10-T2-027_O3",
+     "text": "Neither I nor II"
+    },
+    {
+     "id": "B10-T2-027_O4",
+     "text": "II only"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Both are correct: NBC 105 seismic design, NBC 104 wind load.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B8-T2-001",
+   "unit": "B8",
+   "part": "B",
+   "subject": "Engineering Drawing",
+   "topic": "Orthographic projection",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "To show the true shape of a surface that is inclined to the principal planes, the drawing uses a/an:",
+   "options": [
+    {
+     "id": "B8-T2-001_O1",
+     "text": "auxiliary view"
+    },
+    {
+     "id": "B8-T2-001_O2",
+     "text": "sectional plan"
+    },
+    {
+     "id": "B8-T2-001_O3",
+     "text": "isometric view"
+    },
+    {
+     "id": "B8-T2-001_O4",
+     "text": "perspective view"
+    }
+   ],
+   "answer": 0,
+   "explanation": "An auxiliary view is projected on a plane parallel to the inclined surface.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B8-T2-002",
+   "unit": "B8",
+   "part": "B",
+   "subject": "Engineering Drawing",
+   "topic": "Orthographic projection",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "In orthographic projection, the maximum number of principal views of an object is:",
+   "options": [
+    {
+     "id": "B8-T2-002_O1",
+     "text": "four"
+    },
+    {
+     "id": "B8-T2-002_O2",
+     "text": "three"
+    },
+    {
+     "id": "B8-T2-002_O3",
+     "text": "six"
+    },
+    {
+     "id": "B8-T2-002_O4",
+     "text": "two"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Front, top, bottom, left, right and rear; usually three are enough.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B8-T2-003",
+   "unit": "B8",
+   "part": "B",
+   "subject": "Engineering Drawing",
+   "topic": "Development of surfaces",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The radial line method of development of surfaces is used for:",
+   "options": [
+    {
+     "id": "B8-T2-003_O1",
+     "text": "spheres only"
+    },
+    {
+     "id": "B8-T2-003_O2",
+     "text": "cubes only"
+    },
+    {
+     "id": "B8-T2-003_O3",
+     "text": "cones and pyramids"
+    },
+    {
+     "id": "B8-T2-003_O4",
+     "text": "prisms and cylinders"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Parallel line method: prisms and cylinders. Radial line method: cones and pyramids. Triangulation: transition pieces.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B8-T2-004",
+   "unit": "B8",
+   "part": "B",
+   "subject": "Engineering Drawing",
+   "topic": "Scales",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A diagonal scale is used to read:",
+   "options": [
+    {
+     "id": "B8-T2-004_O1",
+     "text": "three successive units, e.g. metres, decimetres and centimetres"
+    },
+    {
+     "id": "B8-T2-004_O2",
+     "text": "only two units"
+    },
+    {
+     "id": "B8-T2-004_O3",
+     "text": "angles"
+    },
+    {
+     "id": "B8-T2-004_O4",
+     "text": "areas directly"
+    }
+   ],
+   "answer": 0,
+   "explanation": "A diagonal scale subdivides the smallest division of a plain scale using diagonals, giving a third unit.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B8-T2-005",
+   "unit": "B8",
+   "part": "B",
+   "subject": "Engineering Drawing",
+   "topic": "Scales",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The representative fraction (RF) of a scale on which 1 cm represents 5 m is:",
+   "options": [
+    {
+     "id": "B8-T2-005_O1",
+     "text": "1:5000"
+    },
+    {
+     "id": "B8-T2-005_O2",
+     "text": "1:5"
+    },
+    {
+     "id": "B8-T2-005_O3",
+     "text": "1:500"
+    },
+    {
+     "id": "B8-T2-005_O4",
+     "text": "1:50"
+    }
+   ],
+   "answer": 2,
+   "explanation": "5 m = 500 cm, so RF = 1/500.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B8-T2-006",
+   "unit": "B8",
+   "part": "B",
+   "subject": "Engineering Drawing",
+   "topic": "Drawing sheets",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The standard size of an A3 drawing sheet is:",
+   "options": [
+    {
+     "id": "B8-T2-006_O1",
+     "text": "210 mm × 297 mm"
+    },
+    {
+     "id": "B8-T2-006_O2",
+     "text": "297 mm × 420 mm"
+    },
+    {
+     "id": "B8-T2-006_O3",
+     "text": "420 mm × 594 mm"
+    },
+    {
+     "id": "B8-T2-006_O4",
+     "text": "594 mm × 841 mm"
+    }
+   ],
+   "answer": 1,
+   "explanation": "A3 = 297 × 420 mm; A4 = 210 × 297 mm; A2 = 420 × 594 mm.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B8-T2-007",
+   "unit": "B8",
+   "part": "B",
+   "subject": "Engineering Drawing",
+   "topic": "Building drawing",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A site plan of a building normally shows:",
+   "options": [
+    {
+     "id": "B8-T2-007_O1",
+     "text": "the furniture arrangement"
+    },
+    {
+     "id": "B8-T2-007_O2",
+     "text": "the reinforcement details of beams"
+    },
+    {
+     "id": "B8-T2-007_O3",
+     "text": "plot boundaries, the building footprint, setbacks, access road and north direction"
+    },
+    {
+     "id": "B8-T2-007_O4",
+     "text": "the electrical wiring of each room"
+    }
+   ],
+   "answer": 2,
+   "explanation": "The site plan relates the building to its plot and surroundings and is required for a building permit.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B8-T2-008",
+   "unit": "B8",
+   "part": "B",
+   "subject": "Engineering Drawing",
+   "topic": "Building drawing",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A sectional elevation of a building shows:",
+   "options": [
+    {
+     "id": "B8-T2-008_O1",
+     "text": "only the roof plan"
+    },
+    {
+     "id": "B8-T2-008_O2",
+     "text": "the internal vertical arrangement such as floor heights, slabs, stairs and foundations"
+    },
+    {
+     "id": "B8-T2-008_O3",
+     "text": "only the outer appearance of the facade"
+    },
+    {
+     "id": "B8-T2-008_O4",
+     "text": "the plot boundary"
+    }
+   ],
+   "answer": 1,
+   "explanation": "A section cuts vertically through the building, revealing internal heights and construction.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B8-T2-009",
+   "unit": "B8",
+   "part": "B",
+   "subject": "Engineering Drawing",
+   "topic": "Building planning",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "For a comfortable staircase, the rise R and tread T (in mm) usually satisfy approximately:",
+   "options": [
+    {
+     "id": "B8-T2-009_O1",
+     "text": "R + T = 300 mm"
+    },
+    {
+     "id": "B8-T2-009_O2",
+     "text": "2R + T = 550 to 700 mm"
+    },
+    {
+     "id": "B8-T2-009_O3",
+     "text": "R = T"
+    },
+    {
+     "id": "B8-T2-009_O4",
+     "text": "2T + R = 900 mm"
+    }
+   ],
+   "answer": 1,
+   "explanation": "The rule 2R + T ≈ 600 mm relates the step to the average human pace; typical R 150–175 mm, T 250–300 mm.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B8-T2-010",
+   "unit": "B8",
+   "part": "B",
+   "subject": "Engineering Drawing",
+   "topic": "Building planning",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "In Nepal (northern hemisphere), to gain winter sun the main living rooms of a house are preferably oriented towards the:",
+   "options": [
+    {
+     "id": "B8-T2-010_O1",
+     "text": "north-east"
+    },
+    {
+     "id": "B8-T2-010_O2",
+     "text": "north"
+    },
+    {
+     "id": "B8-T2-010_O3",
+     "text": "south"
+    },
+    {
+     "id": "B8-T2-010_O4",
+     "text": "west only"
+    }
+   ],
+   "answer": 2,
+   "explanation": "South-facing windows receive the most winter sunlight in the northern hemisphere.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B8-T2-011",
+   "unit": "B8",
+   "part": "B",
+   "subject": "Engineering Drawing",
+   "topic": "Building planning",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The commonly adopted clear height of a standard door opening in buildings is about:",
+   "options": [
+    {
+     "id": "B8-T2-011_O1",
+     "text": "3.0 m"
+    },
+    {
+     "id": "B8-T2-011_O2",
+     "text": "1.8 m only for main doors"
+    },
+    {
+     "id": "B8-T2-011_O3",
+     "text": "2.1 m"
+    },
+    {
+     "id": "B8-T2-011_O4",
+     "text": "1.5 m"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Door heights are typically 2.0–2.1 m to allow comfortable passage.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B8-T2-012",
+   "unit": "B8",
+   "part": "B",
+   "subject": "Engineering Drawing",
+   "topic": "CAD",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "In AutoCAD, the space used for creating plot layouts with title blocks and viewports is called:",
+   "options": [
+    {
+     "id": "B8-T2-012_O1",
+     "text": "UCS"
+    },
+    {
+     "id": "B8-T2-012_O2",
+     "text": "paper space (layout)"
+    },
+    {
+     "id": "B8-T2-012_O3",
+     "text": "block editor"
+    },
+    {
+     "id": "B8-T2-012_O4",
+     "text": "model space"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Objects are drawn at full size in model space; layouts in paper space are used for plotting at scale.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B8-T2-013",
+   "unit": "B8",
+   "part": "B",
+   "subject": "Engineering Drawing",
+   "topic": "CAD",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "An AutoCAD feature that links another drawing file into the current drawing so that changes in it are reflected automatically is:",
+   "options": [
+    {
+     "id": "B8-T2-013_O1",
+     "text": "block"
+    },
+    {
+     "id": "B8-T2-013_O2",
+     "text": "external reference (XREF)"
+    },
+    {
+     "id": "B8-T2-013_O3",
+     "text": "group"
+    },
+    {
+     "id": "B8-T2-013_O4",
+     "text": "hatch"
+    }
+   ],
+   "answer": 1,
+   "explanation": "XREFs remain linked to their source file; blocks are copied into the drawing.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B8-T2-014",
+   "unit": "B8",
+   "part": "B",
+   "subject": "Engineering Drawing",
+   "topic": "Topographic maps",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "On a topographic map, index contours are generally drawn thicker at every:",
+   "options": [
+    {
+     "id": "B8-T2-014_O1",
+     "text": "second contour"
+    },
+    {
+     "id": "B8-T2-014_O2",
+     "text": "fifth contour"
+    },
+    {
+     "id": "B8-T2-014_O3",
+     "text": "third contour"
+    },
+    {
+     "id": "B8-T2-014_O4",
+     "text": "tenth contour"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Every fifth contour is an index contour, labelled with its elevation.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B8-T2-015",
+   "unit": "B8",
+   "part": "B",
+   "subject": "Engineering Drawing",
+   "topic": "Structural drawing",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A bar bending schedule gives:",
+   "options": [
+    {
+     "id": "B8-T2-015_O1",
+     "text": "the concrete grade only"
+    },
+    {
+     "id": "B8-T2-015_O2",
+     "text": "the architectural finishes"
+    },
+    {
+     "id": "B8-T2-015_O3",
+     "text": "the bar mark, diameter, number, shape and cut length of reinforcement"
+    },
+    {
+     "id": "B8-T2-015_O4",
+     "text": "the soil test results"
+    }
+   ],
+   "answer": 2,
+   "explanation": "The BBS is used for cutting/bending steel and for quantity (weight) calculation.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B8-T2-016",
+   "unit": "B8",
+   "part": "B",
+   "subject": "Engineering Drawing",
+   "topic": "Projection",
+   "level": 2,
+   "format": "statements",
+   "difficulty": "hard",
+   "question": "Consider the following statements:\nI. First-angle projection is recommended in IS SP 46 and used in Nepal.\nII. In first-angle projection the right-side view is drawn to the right of the front view.\nWhich of the statements given above is/are correct?",
+   "options": [
+    {
+     "id": "B8-T2-016_O1",
+     "text": "Both I and II"
+    },
+    {
+     "id": "B8-T2-016_O2",
+     "text": "I only"
+    },
+    {
+     "id": "B8-T2-016_O3",
+     "text": "II only"
+    },
+    {
+     "id": "B8-T2-016_O4",
+     "text": "Neither I nor II"
+    }
+   ],
+   "answer": 1,
+   "explanation": "In first-angle projection the right-side view is placed on the left of the front view (and the plan below the elevation).",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B3-T2-001",
+   "unit": "B3",
+   "part": "B",
+   "subject": "Construction Materials",
+   "topic": "Bricks",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The depression provided on the face of a brick is called a:",
+   "options": [
+    {
+     "id": "B3-T2-001_O1",
+     "text": "closer"
+    },
+    {
+     "id": "B3-T2-001_O2",
+     "text": "frog"
+    },
+    {
+     "id": "B3-T2-001_O3",
+     "text": "quoin"
+    },
+    {
+     "id": "B3-T2-001_O4",
+     "text": "bat"
+    }
+   ],
+   "answer": 1,
+   "explanation": "The frog forms a mortar key and reduces weight. Bats and closers are cut pieces of brick.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B3-T2-002",
+   "unit": "B3",
+   "part": "B",
+   "subject": "Construction Materials",
+   "topic": "Bricks",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The red colour of burnt bricks is mainly due to the presence of:",
+   "options": [
+    {
+     "id": "B3-T2-002_O1",
+     "text": "iron oxide"
+    },
+    {
+     "id": "B3-T2-002_O2",
+     "text": "magnesia"
+    },
+    {
+     "id": "B3-T2-002_O3",
+     "text": "lime"
+    },
+    {
+     "id": "B3-T2-002_O4",
+     "text": "alumina"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Iron oxide gives the red colour; excess lime causes bricks to melt and lose shape.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B3-T2-003",
+   "unit": "B3",
+   "part": "B",
+   "subject": "Construction Materials",
+   "topic": "Bricks",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A good brick earth contains about:",
+   "options": [
+    {
+     "id": "B3-T2-003_O1",
+     "text": "50% iron oxide"
+    },
+    {
+     "id": "B3-T2-003_O2",
+     "text": "50–60% silica and 20–30% alumina"
+    },
+    {
+     "id": "B3-T2-003_O3",
+     "text": "80% lime"
+    },
+    {
+     "id": "B3-T2-003_O4",
+     "text": "60% alumina and 10% silica"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Silica gives shape and durability; alumina gives plasticity.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B3-T2-004",
+   "unit": "B3",
+   "part": "B",
+   "subject": "Construction Materials",
+   "topic": "Stone",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Which of the following is an igneous rock?",
+   "options": [
+    {
+     "id": "B3-T2-004_O1",
+     "text": "Limestone"
+    },
+    {
+     "id": "B3-T2-004_O2",
+     "text": "Granite"
+    },
+    {
+     "id": "B3-T2-004_O3",
+     "text": "Marble"
+    },
+    {
+     "id": "B3-T2-004_O4",
+     "text": "Sandstone"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Granite and basalt are igneous; sandstone and limestone are sedimentary; marble is metamorphic.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B3-T2-005",
+   "unit": "B3",
+   "part": "B",
+   "subject": "Construction Materials",
+   "topic": "Stone",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The resistance of stone to wear is measured by the:",
+   "options": [
+    {
+     "id": "B3-T2-005_O1",
+     "text": "water absorption test"
+    },
+    {
+     "id": "B3-T2-005_O2",
+     "text": "crushing test"
+    },
+    {
+     "id": "B3-T2-005_O3",
+     "text": "attrition (Deval) test"
+    },
+    {
+     "id": "B3-T2-005_O4",
+     "text": "acid test"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Attrition tests measure wear. The acid test checks weathering resistance of sandstones.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B3-T2-006",
+   "unit": "B3",
+   "part": "B",
+   "subject": "Construction Materials",
+   "topic": "Cement",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Cement bags in a store should generally be stacked not more than about:",
+   "options": [
+    {
+     "id": "B3-T2-006_O1",
+     "text": "3 bags high"
+    },
+    {
+     "id": "B3-T2-006_O2",
+     "text": "10 bags high"
+    },
+    {
+     "id": "B3-T2-006_O3",
+     "text": "25 bags high"
+    },
+    {
+     "id": "B3-T2-006_O4",
+     "text": "50 bags high"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Higher stacks compact the lower bags (warehouse pack). Stacks are kept off the floor and away from walls.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B3-T2-007",
+   "unit": "B3",
+   "part": "B",
+   "subject": "Construction Materials",
+   "topic": "Cement",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The strength of stored cement decreases with age; after about 3 months of storage it may lose roughly:",
+   "options": [
+    {
+     "id": "B3-T2-007_O1",
+     "text": "1% of its strength"
+    },
+    {
+     "id": "B3-T2-007_O2",
+     "text": "20% of its strength"
+    },
+    {
+     "id": "B3-T2-007_O3",
+     "text": "none of its strength"
+    },
+    {
+     "id": "B3-T2-007_O4",
+     "text": "60% of its strength"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Typical losses: about 20% at 3 months, 30% at 6 months and 40% at 12 months.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B3-T2-008",
+   "unit": "B3",
+   "part": "B",
+   "subject": "Construction Materials",
+   "topic": "Cement",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The specific gravity of ordinary Portland cement is about:",
+   "options": [
+    {
+     "id": "B3-T2-008_O1",
+     "text": "2.65"
+    },
+    {
+     "id": "B3-T2-008_O2",
+     "text": "3.15"
+    },
+    {
+     "id": "B3-T2-008_O3",
+     "text": "7.85"
+    },
+    {
+     "id": "B3-T2-008_O4",
+     "text": "1.44"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Cement ≈ 3.15; aggregates ≈ 2.65; steel 7.85. 1.44 t/m³ is the bulk density of cement.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B3-T2-009",
+   "unit": "B3",
+   "part": "B",
+   "subject": "Construction Materials",
+   "topic": "Cement",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Quick-setting cement is mainly used for:",
+   "options": [
+    {
+     "id": "B3-T2-009_O1",
+     "text": "decorative work"
+    },
+    {
+     "id": "B3-T2-009_O2",
+     "text": "mass concrete dams"
+    },
+    {
+     "id": "B3-T2-009_O3",
+     "text": "concreting in running water or under water"
+    },
+    {
+     "id": "B3-T2-009_O4",
+     "text": "sulphate-bearing soils"
+    }
+   ],
+   "answer": 2,
+   "explanation": "It sets in about 5 minutes, which suits underwater placement.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B3-T2-010",
+   "unit": "B3",
+   "part": "B",
+   "subject": "Construction Materials",
+   "topic": "Timber",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The most rapid and controlled method of seasoning timber is:",
+   "options": [
+    {
+     "id": "B3-T2-010_O1",
+     "text": "boiling in oil"
+    },
+    {
+     "id": "B3-T2-010_O2",
+     "text": "water seasoning"
+    },
+    {
+     "id": "B3-T2-010_O3",
+     "text": "kiln (artificial) seasoning"
+    },
+    {
+     "id": "B3-T2-010_O4",
+     "text": "air seasoning"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Kiln seasoning controls temperature and humidity, reducing moisture quickly with less defects.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B3-T2-011",
+   "unit": "B3",
+   "part": "B",
+   "subject": "Construction Materials",
+   "topic": "Timber",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Plywood is always made with an odd number of veneers so that:",
+   "options": [
+    {
+     "id": "B3-T2-011_O1",
+     "text": "the grain of the outer plies runs in the same direction, keeping the board balanced"
+    },
+    {
+     "id": "B3-T2-011_O2",
+     "text": "it is lighter"
+    },
+    {
+     "id": "B3-T2-011_O3",
+     "text": "it can be nailed easily"
+    },
+    {
+     "id": "B3-T2-011_O4",
+     "text": "it absorbs less paint"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Alternate plies cross at right angles; an odd number balances shrinkage stresses and prevents warping.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B3-T2-012",
+   "unit": "B3",
+   "part": "B",
+   "subject": "Construction Materials",
+   "topic": "Timber",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Compared with sapwood, heartwood of a tree is:",
+   "options": [
+    {
+     "id": "B3-T2-012_O1",
+     "text": "darker, more durable and dead"
+    },
+    {
+     "id": "B3-T2-012_O2",
+     "text": "more prone to insect attack"
+    },
+    {
+     "id": "B3-T2-012_O3",
+     "text": "lighter and living"
+    },
+    {
+     "id": "B3-T2-012_O4",
+     "text": "softer and weaker"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Heartwood no longer conducts sap, is denser and more durable.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B3-T2-013",
+   "unit": "B3",
+   "part": "B",
+   "subject": "Construction Materials",
+   "topic": "Timber",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Bamboo used in construction in Nepal is commonly treated against insects with:",
+   "options": [
+    {
+     "id": "B3-T2-013_O1",
+     "text": "sugar solution"
+    },
+    {
+     "id": "B3-T2-013_O2",
+     "text": "cement slurry"
+    },
+    {
+     "id": "B3-T2-013_O3",
+     "text": "a boric acid–borax solution"
+    },
+    {
+     "id": "B3-T2-013_O4",
+     "text": "lime water"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Borax–boric acid treatment protects bamboo from borers and fungi.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B3-T2-014",
+   "unit": "B3",
+   "part": "B",
+   "subject": "Construction Materials",
+   "topic": "Steel",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The ultimate tensile strength of structural mild steel is about:",
+   "options": [
+    {
+     "id": "B3-T2-014_O1",
+     "text": "410–420 N/mm²"
+    },
+    {
+     "id": "B3-T2-014_O2",
+     "text": "160 N/mm²"
+    },
+    {
+     "id": "B3-T2-014_O3",
+     "text": "2400 N/mm²"
+    },
+    {
+     "id": "B3-T2-014_O4",
+     "text": "1000 N/mm²"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Mild steel (Fe 250): yield ≈ 250 N/mm², ultimate ≈ 410–420 N/mm².",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B3-T2-015",
+   "unit": "B3",
+   "part": "B",
+   "subject": "Construction Materials",
+   "topic": "Steel",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "TMT (thermo-mechanically treated) bars have:",
+   "options": [
+    {
+     "id": "B3-T2-015_O1",
+     "text": "no ribs"
+    },
+    {
+     "id": "B3-T2-015_O2",
+     "text": "a cast-iron core"
+    },
+    {
+     "id": "B3-T2-015_O3",
+     "text": "a uniform soft structure"
+    },
+    {
+     "id": "B3-T2-015_O4",
+     "text": "a hard tempered-martensite outer layer and a softer ductile core"
+    }
+   ],
+   "answer": 3,
+   "explanation": "Quenching and self-tempering give TMT bars high strength with good ductility and weldability.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B3-T2-016",
+   "unit": "B3",
+   "part": "B",
+   "subject": "Construction Materials",
+   "topic": "Aggregates",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "An aggregate particle is classified as flaky when its least dimension is less than:",
+   "options": [
+    {
+     "id": "B3-T2-016_O1",
+     "text": "its mean dimension"
+    },
+    {
+     "id": "B3-T2-016_O2",
+     "text": "1.8 times its mean dimension"
+    },
+    {
+     "id": "B3-T2-016_O3",
+     "text": "0.6 times its mean dimension"
+    },
+    {
+     "id": "B3-T2-016_O4",
+     "text": "0.3 times its mean dimension"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Flaky: thickness < 0.6 × mean size. Elongated: length > 1.8 × mean size.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B3-T2-017",
+   "unit": "B3",
+   "part": "B",
+   "subject": "Construction Materials",
+   "topic": "Aggregates",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Compared with rounded aggregate, angular crushed aggregate in concrete gives:",
+   "options": [
+    {
+     "id": "B3-T2-017_O1",
+     "text": "lower bond and higher workability"
+    },
+    {
+     "id": "B3-T2-017_O2",
+     "text": "better bond and strength but lower workability"
+    },
+    {
+     "id": "B3-T2-017_O3",
+     "text": "no difference"
+    },
+    {
+     "id": "B3-T2-017_O4",
+     "text": "higher workability and lower strength"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Angular particles interlock and bond well but need more paste for the same workability.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B3-T2-018",
+   "unit": "B3",
+   "part": "B",
+   "subject": "Construction Materials",
+   "topic": "Bitumen",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Bitumen of penetration grade 80/100 means:",
+   "options": [
+    {
+     "id": "B3-T2-018_O1",
+     "text": "the standard needle penetrates 80 to 100 tenths of a millimetre"
+    },
+    {
+     "id": "B3-T2-018_O2",
+     "text": "it softens at 80–100 °C"
+    },
+    {
+     "id": "B3-T2-018_O3",
+     "text": "its ductility is 80–100 cm"
+    },
+    {
+     "id": "B3-T2-018_O4",
+     "text": "it has 80–100% purity"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Penetration is measured in units of 0.1 mm under 100 g for 5 s at 25 °C.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B3-T2-019",
+   "unit": "B3",
+   "part": "B",
+   "subject": "Construction Materials",
+   "topic": "Bitumen",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Cutback bitumen is:",
+   "options": [
+    {
+     "id": "B3-T2-019_O1",
+     "text": "bitumen blended with a volatile solvent"
+    },
+    {
+     "id": "B3-T2-019_O2",
+     "text": "coal tar mixed with sand"
+    },
+    {
+     "id": "B3-T2-019_O3",
+     "text": "bitumen mixed with rubber"
+    },
+    {
+     "id": "B3-T2-019_O4",
+     "text": "bitumen dispersed in water with an emulsifier"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Cutbacks are rapid-, medium- or slow-curing depending on the solvent. Emulsions use water and an emulsifier.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B3-T2-020",
+   "unit": "B3",
+   "part": "B",
+   "subject": "Construction Materials",
+   "topic": "Bitumen",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Tar is obtained as a by-product of:",
+   "options": [
+    {
+     "id": "B3-T2-020_O1",
+     "text": "limestone burning"
+    },
+    {
+     "id": "B3-T2-020_O2",
+     "text": "petroleum refining"
+    },
+    {
+     "id": "B3-T2-020_O3",
+     "text": "kerosene production"
+    },
+    {
+     "id": "B3-T2-020_O4",
+     "text": "destructive distillation of coal or wood"
+    }
+   ],
+   "answer": 3,
+   "explanation": "Bitumen comes from petroleum; tar from coal (or wood).",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B3-T2-021",
+   "unit": "B3",
+   "part": "B",
+   "subject": "Construction Materials",
+   "topic": "Construction materials",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Gabion boxes, widely used in Nepal for retaining walls and river training, are made of:",
+   "options": [
+    {
+     "id": "B3-T2-021_O1",
+     "text": "precast concrete blocks"
+    },
+    {
+     "id": "B3-T2-021_O2",
+     "text": "bamboo mats"
+    },
+    {
+     "id": "B3-T2-021_O3",
+     "text": "galvanised steel wire mesh filled with stones"
+    },
+    {
+     "id": "B3-T2-021_O4",
+     "text": "timber cribs filled with soil"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Gabions are flexible, permeable and use local stone.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B3-T2-022",
+   "unit": "B3",
+   "part": "B",
+   "subject": "Construction Materials",
+   "topic": "Paint",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The white chalky powder formed on the surface of a paint film exposed to weather is called:",
+   "options": [
+    {
+     "id": "B3-T2-022_O1",
+     "text": "blistering"
+    },
+    {
+     "id": "B3-T2-022_O2",
+     "text": "chalking"
+    },
+    {
+     "id": "B3-T2-022_O3",
+     "text": "wrinkling"
+    },
+    {
+     "id": "B3-T2-022_O4",
+     "text": "flaking"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Chalking is caused by weathering of the binder. Blistering is due to trapped moisture or vapour.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B3-T2-023",
+   "unit": "B3",
+   "part": "B",
+   "subject": "Construction Materials",
+   "topic": "Cement",
+   "level": 2,
+   "format": "statements",
+   "difficulty": "hard",
+   "question": "Consider the following statements:\nI. OPC is available in grades 33, 43 and 53, where the number is the 28-day compressive strength in N/mm².\nII. Higher C₃A content improves resistance to sulphate attack.\nWhich of the statements given above is/are correct?",
+   "options": [
+    {
+     "id": "B3-T2-023_O1",
+     "text": "I only"
+    },
+    {
+     "id": "B3-T2-023_O2",
+     "text": "Both I and II"
+    },
+    {
+     "id": "B3-T2-023_O3",
+     "text": "Neither I nor II"
+    },
+    {
+     "id": "B3-T2-023_O4",
+     "text": "II only"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Grades refer to minimum 28-day mortar cube strength. Low C₃A improves sulphate resistance.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B4-T2-001",
+   "unit": "B4",
+   "part": "B",
+   "subject": "Concrete Technology",
+   "topic": "IS 456 provisions",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "As per IS 456:2000, nominal mix concrete may be used for grades up to:",
+   "options": [
+    {
+     "id": "B4-T2-001_O1",
+     "text": "M30"
+    },
+    {
+     "id": "B4-T2-001_O2",
+     "text": "M20"
+    },
+    {
+     "id": "B4-T2-001_O3",
+     "text": "M15"
+    },
+    {
+     "id": "B4-T2-001_O4",
+     "text": "M25"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Clause 9.3: nominal mixes may be used for concrete of M20 or lower; design mixes are preferred.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B4-T2-002",
+   "unit": "B4",
+   "part": "B",
+   "subject": "Concrete Technology",
+   "topic": "IS 456 provisions",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "As per IS 456:2000, the unit weight of reinforced concrete may be taken as:",
+   "options": [
+    {
+     "id": "B4-T2-002_O1",
+     "text": "25 kN/m³"
+    },
+    {
+     "id": "B4-T2-002_O2",
+     "text": "24 kN/m³"
+    },
+    {
+     "id": "B4-T2-002_O3",
+     "text": "22 kN/m³"
+    },
+    {
+     "id": "B4-T2-002_O4",
+     "text": "28 kN/m³"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Plain concrete 24 kN/m³, reinforced concrete 25 kN/m³ (IS 875 Part 1).",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B4-T2-003",
+   "unit": "B4",
+   "part": "B",
+   "subject": "Concrete Technology",
+   "topic": "Columns",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "As per IS 456:2000, the longitudinal reinforcement in a column should be:",
+   "options": [
+    {
+     "id": "B4-T2-003_O1",
+     "text": "not less than 2% nor more than 8%"
+    },
+    {
+     "id": "B4-T2-003_O2",
+     "text": "not less than 1% nor more than 5%"
+    },
+    {
+     "id": "B4-T2-003_O3",
+     "text": "not less than 0.12% nor more than 4%"
+    },
+    {
+     "id": "B4-T2-003_O4",
+     "text": "not less than 0.8% nor more than 6% of the gross area"
+    }
+   ],
+   "answer": 3,
+   "explanation": "Clause 26.5.3.1. A practical maximum of 4% is recommended to ease placing of concrete.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B4-T2-004",
+   "unit": "B4",
+   "part": "B",
+   "subject": "Concrete Technology",
+   "topic": "Columns",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The minimum number of longitudinal bars in a rectangular and a circular column are respectively:",
+   "options": [
+    {
+     "id": "B4-T2-004_O1",
+     "text": "2 and 4"
+    },
+    {
+     "id": "B4-T2-004_O2",
+     "text": "6 and 8"
+    },
+    {
+     "id": "B4-T2-004_O3",
+     "text": "4 and 6"
+    },
+    {
+     "id": "B4-T2-004_O4",
+     "text": "4 and 4"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Clause 26.5.3.1; the minimum bar diameter is 12 mm.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B4-T2-005",
+   "unit": "B4",
+   "part": "B",
+   "subject": "Concrete Technology",
+   "topic": "Columns",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The diameter of lateral ties in a column should not be less than:",
+   "options": [
+    {
+     "id": "B4-T2-005_O1",
+     "text": "8 mm in all cases"
+    },
+    {
+     "id": "B4-T2-005_O2",
+     "text": "one-tenth of the column width"
+    },
+    {
+     "id": "B4-T2-005_O3",
+     "text": "one-fourth of the largest longitudinal bar diameter, and not less than 6 mm"
+    },
+    {
+     "id": "B4-T2-005_O4",
+     "text": "half the largest bar diameter"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Clause 26.5.3.2(c).",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B4-T2-006",
+   "unit": "B4",
+   "part": "B",
+   "subject": "Concrete Technology",
+   "topic": "Beams",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "As per IS 456:2000, the minimum tension reinforcement in a beam is given by:",
+   "options": [
+    {
+     "id": "B4-T2-006_O1",
+     "text": "As/bd = 0.8%"
+    },
+    {
+     "id": "B4-T2-006_O2",
+     "text": "As/bd = 4%"
+    },
+    {
+     "id": "B4-T2-006_O3",
+     "text": "As/bd = 0.12%"
+    },
+    {
+     "id": "B4-T2-006_O4",
+     "text": "As/bd = 0.85/fy"
+    }
+   ],
+   "answer": 3,
+   "explanation": "Clause 26.5.1.1; the maximum tension steel is 4% of bD.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B4-T2-007",
+   "unit": "B4",
+   "part": "B",
+   "subject": "Concrete Technology",
+   "topic": "Slabs",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "As per IS 456:2000, the minimum reinforcement in a slab with HYSD bars is:",
+   "options": [
+    {
+     "id": "B4-T2-007_O1",
+     "text": "0.8% of the gross area"
+    },
+    {
+     "id": "B4-T2-007_O2",
+     "text": "0.12% of the gross cross-sectional area"
+    },
+    {
+     "id": "B4-T2-007_O3",
+     "text": "0.15% of the gross area"
+    },
+    {
+     "id": "B4-T2-007_O4",
+     "text": "0.85/fy"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Clause 26.5.2.1: 0.15% for mild steel and 0.12% for HYSD bars.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B4-T2-008",
+   "unit": "B4",
+   "part": "B",
+   "subject": "Concrete Technology",
+   "topic": "Slabs",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The diameter of reinforcing bars in a slab should not exceed:",
+   "options": [
+    {
+     "id": "B4-T2-008_O1",
+     "text": "the clear cover"
+    },
+    {
+     "id": "B4-T2-008_O2",
+     "text": "one-eighth of the total slab thickness"
+    },
+    {
+     "id": "B4-T2-008_O3",
+     "text": "12 mm in all cases"
+    },
+    {
+     "id": "B4-T2-008_O4",
+     "text": "one-fourth of the slab thickness"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Clause 26.5.2.2.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B4-T2-009",
+   "unit": "B4",
+   "part": "B",
+   "subject": "Concrete Technology",
+   "topic": "Slabs",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The maximum spacing of main bars in a slab is limited to the lesser of:",
+   "options": [
+    {
+     "id": "B4-T2-009_O1",
+     "text": "2 times the effective depth and 200 mm"
+    },
+    {
+     "id": "B4-T2-009_O2",
+     "text": "4 times the effective depth and 400 mm"
+    },
+    {
+     "id": "B4-T2-009_O3",
+     "text": "3 times the effective depth and 300 mm"
+    },
+    {
+     "id": "B4-T2-009_O4",
+     "text": "5 times the effective depth and 450 mm"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Main bars: 3d or 300 mm; distribution bars: 5d or 450 mm (clause 26.3.3).",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B4-T2-010",
+   "unit": "B4",
+   "part": "B",
+   "subject": "Concrete Technology",
+   "topic": "Deflection control",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "As per IS 456:2000, the basic span-to-effective-depth ratio for a simply supported beam of span up to 10 m is:",
+   "options": [
+    {
+     "id": "B4-T2-010_O1",
+     "text": "35"
+    },
+    {
+     "id": "B4-T2-010_O2",
+     "text": "20"
+    },
+    {
+     "id": "B4-T2-010_O3",
+     "text": "26"
+    },
+    {
+     "id": "B4-T2-010_O4",
+     "text": "7"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Cantilever 7, simply supported 20, continuous 26 (clause 23.2.1).",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B4-T2-011",
+   "unit": "B4",
+   "part": "B",
+   "subject": "Concrete Technology",
+   "topic": "Limit state",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "In limit state design, the maximum compressive strain in concrete in bending is taken as:",
+   "options": [
+    {
+     "id": "B4-T2-011_O1",
+     "text": "0.0020 + 0.87fy/Es"
+    },
+    {
+     "id": "B4-T2-011_O2",
+     "text": "0.0035"
+    },
+    {
+     "id": "B4-T2-011_O3",
+     "text": "0.002"
+    },
+    {
+     "id": "B4-T2-011_O4",
+     "text": "0.035"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Clause 38.1. A strain of 0.002 is used for axial compression.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B4-T2-012",
+   "unit": "B4",
+   "part": "B",
+   "subject": "Concrete Technology",
+   "topic": "Limit state",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The limiting depth of neutral axis xu,max/d for Fe 415 steel is:",
+   "options": [
+    {
+     "id": "B4-T2-012_O1",
+     "text": "0.53"
+    },
+    {
+     "id": "B4-T2-012_O2",
+     "text": "0.48"
+    },
+    {
+     "id": "B4-T2-012_O3",
+     "text": "0.36"
+    },
+    {
+     "id": "B4-T2-012_O4",
+     "text": "0.46"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Fe 250: 0.53, Fe 415: 0.48, Fe 500: 0.46.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B4-T2-013",
+   "unit": "B4",
+   "part": "B",
+   "subject": "Concrete Technology",
+   "topic": "Limit state",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "For the limit state of collapse with dead and live loads only, the partial safety factor for loads is:",
+   "options": [
+    {
+     "id": "B4-T2-013_O1",
+     "text": "1.0"
+    },
+    {
+     "id": "B4-T2-013_O2",
+     "text": "1.2"
+    },
+    {
+     "id": "B4-T2-013_O3",
+     "text": "0.9"
+    },
+    {
+     "id": "B4-T2-013_O4",
+     "text": "1.5"
+    }
+   ],
+   "answer": 3,
+   "explanation": "1.5(DL + LL); with earthquake: 1.2(DL + LL + EL), 1.5(DL + EL), 0.9DL + 1.5EL.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B4-T2-014",
+   "unit": "B4",
+   "part": "B",
+   "subject": "Concrete Technology",
+   "topic": "Serviceability",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "For moderate exposure, IS 456 limits the surface crack width in RCC generally to:",
+   "options": [
+    {
+     "id": "B4-T2-014_O1",
+     "text": "0.1 mm"
+    },
+    {
+     "id": "B4-T2-014_O2",
+     "text": "0.3 mm"
+    },
+    {
+     "id": "B4-T2-014_O3",
+     "text": "3 mm"
+    },
+    {
+     "id": "B4-T2-014_O4",
+     "text": "1.0 mm"
+    }
+   ],
+   "answer": 1,
+   "explanation": "0.3 mm for most members; 0.2 mm or 0.004 × cover for aggressive environments.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B4-T2-015",
+   "unit": "B4",
+   "part": "B",
+   "subject": "Concrete Technology",
+   "topic": "Detailing",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "As per IS 456:2000, the lap length of bars in direct compression should be at least:",
+   "options": [
+    {
+     "id": "B4-T2-015_O1",
+     "text": "50 times the bar diameter"
+    },
+    {
+     "id": "B4-T2-015_O2",
+     "text": "24 times the bar diameter or the development length, whichever is greater"
+    },
+    {
+     "id": "B4-T2-015_O3",
+     "text": "equal to the effective depth"
+    },
+    {
+     "id": "B4-T2-015_O4",
+     "text": "10 times the bar diameter"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Flexural tension: Ld or 30φ (whichever greater); compression: Ld or 24φ.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B4-T2-016",
+   "unit": "B4",
+   "part": "B",
+   "subject": "Concrete Technology",
+   "topic": "Joints",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "As per IS 456:2000, structures longer than about ___ are normally designed with expansion joints.",
+   "options": [
+    {
+     "id": "B4-T2-016_O1",
+     "text": "100 m"
+    },
+    {
+     "id": "B4-T2-016_O2",
+     "text": "45 m"
+    },
+    {
+     "id": "B4-T2-016_O3",
+     "text": "15 m"
+    },
+    {
+     "id": "B4-T2-016_O4",
+     "text": "200 m"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Clause 27: a structure longer than 45 m is generally provided with one or more expansion joints.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B4-T2-017",
+   "unit": "B4",
+   "part": "B",
+   "subject": "Concrete Technology",
+   "topic": "Construction joints",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Construction joints in beams and slabs should be located:",
+   "options": [
+    {
+     "id": "B4-T2-017_O1",
+     "text": "at the supports where shear is maximum"
+    },
+    {
+     "id": "B4-T2-017_O2",
+     "text": "at the point of maximum bending moment only"
+    },
+    {
+     "id": "B4-T2-017_O3",
+     "text": "where shear force is minimum, generally near the middle third of the span"
+    },
+    {
+     "id": "B4-T2-017_O4",
+     "text": "anywhere convenient"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Joints are placed where shear is small and should be perpendicular to the main reinforcement.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B4-T2-018",
+   "unit": "B4",
+   "part": "B",
+   "subject": "Concrete Technology",
+   "topic": "Placing",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "To prevent segregation, the free fall of concrete during placing is generally limited to about:",
+   "options": [
+    {
+     "id": "B4-T2-018_O1",
+     "text": "1.5 m"
+    },
+    {
+     "id": "B4-T2-018_O2",
+     "text": "10 m"
+    },
+    {
+     "id": "B4-T2-018_O3",
+     "text": "5 m"
+    },
+    {
+     "id": "B4-T2-018_O4",
+     "text": "0.1 m"
+    }
+   ],
+   "answer": 0,
+   "explanation": "For greater heights chutes, tremies or pipes are used.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B4-T2-019",
+   "unit": "B4",
+   "part": "B",
+   "subject": "Concrete Technology",
+   "topic": "Durability",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Carbonation of concrete leads to corrosion of reinforcement because it:",
+   "options": [
+    {
+     "id": "B4-T2-019_O1",
+     "text": "reduces the alkalinity (pH) of concrete around the steel"
+    },
+    {
+     "id": "B4-T2-019_O2",
+     "text": "forms ettringite"
+    },
+    {
+     "id": "B4-T2-019_O3",
+     "text": "increases the cover"
+    },
+    {
+     "id": "B4-T2-019_O4",
+     "text": "increases the strength of concrete"
+    }
+   ],
+   "answer": 0,
+   "explanation": "CO₂ converts Ca(OH)₂ to CaCO₃, lowering pH below about 9 and destroying the passive layer. Phenolphthalein shows the carbonated depth.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B4-T2-020",
+   "unit": "B4",
+   "part": "B",
+   "subject": "Concrete Technology",
+   "topic": "Special concrete",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Sprayed concrete used for tunnel lining and slope protection is called:",
+   "options": [
+    {
+     "id": "B4-T2-020_O1",
+     "text": "ferrocement"
+    },
+    {
+     "id": "B4-T2-020_O2",
+     "text": "prepacked concrete"
+    },
+    {
+     "id": "B4-T2-020_O3",
+     "text": "roller compacted concrete"
+    },
+    {
+     "id": "B4-T2-020_O4",
+     "text": "shotcrete"
+    }
+   ],
+   "answer": 3,
+   "explanation": "Shotcrete (wet or dry process) is a key support element in NATM tunnelling in Nepal.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B4-T2-021",
+   "unit": "B4",
+   "part": "B",
+   "subject": "Concrete Technology",
+   "topic": "Special concrete",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Ferrocement consists of:",
+   "options": [
+    {
+     "id": "B4-T2-021_O1",
+     "text": "concrete with iron ore aggregate"
+    },
+    {
+     "id": "B4-T2-021_O2",
+     "text": "lightweight concrete with pumice"
+    },
+    {
+     "id": "B4-T2-021_O3",
+     "text": "cement mortar reinforced with closely spaced layers of fine wire mesh"
+    },
+    {
+     "id": "B4-T2-021_O4",
+     "text": "concrete with steel fibres only"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Thin ferrocement elements are used for water tanks, roofing and boats.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B4-T2-022",
+   "unit": "B4",
+   "part": "B",
+   "subject": "Concrete Technology",
+   "topic": "Admixtures",
+   "level": 2,
+   "format": "statements",
+   "difficulty": "hard",
+   "question": "Consider the following statements:\nI. Retarders are useful in hot-weather concreting.\nII. Accelerators are useful in cold-weather concreting.\nWhich of the statements given above is/are correct?",
+   "options": [
+    {
+     "id": "B4-T2-022_O1",
+     "text": "Both I and II"
+    },
+    {
+     "id": "B4-T2-022_O2",
+     "text": "II only"
+    },
+    {
+     "id": "B4-T2-022_O3",
+     "text": "Neither I nor II"
+    },
+    {
+     "id": "B4-T2-022_O4",
+     "text": "I only"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Retarders delay setting in hot weather; accelerators speed early strength gain in cold weather.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B6-T2-001",
+   "unit": "B6",
+   "part": "B",
+   "subject": "Construction Management",
+   "topic": "Network",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "In precedence (activity-on-node) networks, the most commonly used relationship is:",
+   "options": [
+    {
+     "id": "B6-T2-001_O1",
+     "text": "finish-to-start"
+    },
+    {
+     "id": "B6-T2-001_O2",
+     "text": "start-to-finish"
+    },
+    {
+     "id": "B6-T2-001_O3",
+     "text": "start-to-start"
+    },
+    {
+     "id": "B6-T2-001_O4",
+     "text": "finish-to-finish"
+    }
+   ],
+   "answer": 0,
+   "explanation": "FS: a successor starts after its predecessor finishes. SS, FF and SF with lags/leads are also possible.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B6-T2-002",
+   "unit": "B6",
+   "part": "B",
+   "subject": "Construction Management",
+   "topic": "Network",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A milestone in a project schedule is:",
+   "options": [
+    {
+     "id": "B6-T2-002_O1",
+     "text": "a dummy activity in AON"
+    },
+    {
+     "id": "B6-T2-002_O2",
+     "text": "a resource-heavy activity"
+    },
+    {
+     "id": "B6-T2-002_O3",
+     "text": "a significant event of zero duration"
+    },
+    {
+     "id": "B6-T2-002_O4",
+     "text": "an activity with maximum duration"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Milestones mark key points, e.g. 'foundation completed'.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B6-T2-003",
+   "unit": "B6",
+   "part": "B",
+   "subject": "Construction Management",
+   "topic": "Monitoring",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "An S-curve in project control typically plots:",
+   "options": [
+    {
+     "id": "B6-T2-003_O1",
+     "text": "activity durations"
+    },
+    {
+     "id": "B6-T2-003_O2",
+     "text": "cumulative cost or progress against time"
+    },
+    {
+     "id": "B6-T2-003_O3",
+     "text": "daily labour against cost"
+    },
+    {
+     "id": "B6-T2-003_O4",
+     "text": "the critical path"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Comparing planned and actual S-curves shows whether the project is ahead or behind.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B6-T2-004",
+   "unit": "B6",
+   "part": "B",
+   "subject": "Construction Management",
+   "topic": "Monitoring",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A resource histogram shows:",
+   "options": [
+    {
+     "id": "B6-T2-004_O1",
+     "text": "the critical path"
+    },
+    {
+     "id": "B6-T2-004_O2",
+     "text": "the cash inflow of the client"
+    },
+    {
+     "id": "B6-T2-004_O3",
+     "text": "the bar bending schedule"
+    },
+    {
+     "id": "B6-T2-004_O4",
+     "text": "the quantity of a resource required in each time period"
+    }
+   ],
+   "answer": 3,
+   "explanation": "It is used for resource levelling and smoothing.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B6-T2-005",
+   "unit": "B6",
+   "part": "B",
+   "subject": "Construction Management",
+   "topic": "Equipment",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The most suitable roller for compacting cohesive (clayey) soil is the:",
+   "options": [
+    {
+     "id": "B6-T2-005_O1",
+     "text": "pneumatic-tyred roller for bitumen only"
+    },
+    {
+     "id": "B6-T2-005_O2",
+     "text": "vibratory plate"
+    },
+    {
+     "id": "B6-T2-005_O3",
+     "text": "sheepsfoot roller"
+    },
+    {
+     "id": "B6-T2-005_O4",
+     "text": "smooth-wheeled roller"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Sheepsfoot feet knead clay. Smooth-wheel rollers suit granular bases and bituminous layers; vibratory rollers suit sand and gravel.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B6-T2-006",
+   "unit": "B6",
+   "part": "B",
+   "subject": "Construction Management",
+   "topic": "Equipment",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The equipment best suited to excavate below its own track level, such as trenches, is the:",
+   "options": [
+    {
+     "id": "B6-T2-006_O1",
+     "text": "power shovel"
+    },
+    {
+     "id": "B6-T2-006_O2",
+     "text": "grader"
+    },
+    {
+     "id": "B6-T2-006_O3",
+     "text": "backhoe"
+    },
+    {
+     "id": "B6-T2-006_O4",
+     "text": "bulldozer"
+    }
+   ],
+   "answer": 2,
+   "explanation": "A backhoe digs towards itself below ground level. A power shovel digs above its track level.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B6-T2-007",
+   "unit": "B6",
+   "part": "B",
+   "subject": "Construction Management",
+   "topic": "Equipment",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A motor grader is mainly used for:",
+   "options": [
+    {
+     "id": "B6-T2-007_O1",
+     "text": "excavating hard rock"
+    },
+    {
+     "id": "B6-T2-007_O2",
+     "text": "lifting materials vertically"
+    },
+    {
+     "id": "B6-T2-007_O3",
+     "text": "pile driving"
+    },
+    {
+     "id": "B6-T2-007_O4",
+     "text": "shaping and levelling (finishing) the surface of earthwork and roads"
+    }
+   ],
+   "answer": 3,
+   "explanation": "Graders spread and trim material to camber and grade.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B6-T2-008",
+   "unit": "B6",
+   "part": "B",
+   "subject": "Construction Management",
+   "topic": "Equipment",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A dragline excavator is especially suitable for:",
+   "options": [
+    {
+     "id": "B6-T2-008_O1",
+     "text": "erecting steel"
+    },
+    {
+     "id": "B6-T2-008_O2",
+     "text": "excavating soft material below water or at a distance, e.g. river beds"
+    },
+    {
+     "id": "B6-T2-008_O3",
+     "text": "precise trench excavation in rock"
+    },
+    {
+     "id": "B6-T2-008_O4",
+     "text": "compacting embankments"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Its long boom and bucket on wire ropes reach far and below water.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B6-T2-009",
+   "unit": "B6",
+   "part": "B",
+   "subject": "Construction Management",
+   "topic": "Contract administration",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Retention money deducted from a contractor's running bills is generally released:",
+   "options": [
+    {
+     "id": "B6-T2-009_O1",
+     "text": "never"
+    },
+    {
+     "id": "B6-T2-009_O2",
+     "text": "after the defects liability period is satisfactorily completed"
+    },
+    {
+     "id": "B6-T2-009_O3",
+     "text": "before signing the contract"
+    },
+    {
+     "id": "B6-T2-009_O4",
+     "text": "at the first running bill"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Retention protects the employer against defects. Part may be released at completion and the rest after the defects liability period.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B6-T2-010",
+   "unit": "B6",
+   "part": "B",
+   "subject": "Construction Management",
+   "topic": "Contract administration",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Mobilisation advance given to a contractor is:",
+   "options": [
+    {
+     "id": "B6-T2-010_O1",
+     "text": "a gift to the contractor"
+    },
+    {
+     "id": "B6-T2-010_O2",
+     "text": "the same as retention money"
+    },
+    {
+     "id": "B6-T2-010_O3",
+     "text": "recovered in instalments from subsequent running bills"
+    },
+    {
+     "id": "B6-T2-010_O4",
+     "text": "paid only after completion"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Advance payment is secured by a bank guarantee and recovered from interim payments.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B6-T2-011",
+   "unit": "B6",
+   "part": "B",
+   "subject": "Construction Management",
+   "topic": "Contract administration",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A change in quantity, quality or scope of work ordered by the employer after contract signing is called a:",
+   "options": [
+    {
+     "id": "B6-T2-011_O1",
+     "text": "defects liability"
+    },
+    {
+     "id": "B6-T2-011_O2",
+     "text": "variation"
+    },
+    {
+     "id": "B6-T2-011_O3",
+     "text": "force majeure"
+    },
+    {
+     "id": "B6-T2-011_O4",
+     "text": "liquidated damage"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Variations are valued using contract rates or newly agreed rates.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B6-T2-012",
+   "unit": "B6",
+   "part": "B",
+   "subject": "Construction Management",
+   "topic": "Disputes",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Disputes in construction contracts in Nepal may be settled through arbitration under the:",
+   "options": [
+    {
+     "id": "B6-T2-012_O1",
+     "text": "Building Act, 2055"
+    },
+    {
+     "id": "B6-T2-012_O2",
+     "text": "Contract Act, 2056 only"
+    },
+    {
+     "id": "B6-T2-012_O3",
+     "text": "Labour Act, 2074"
+    },
+    {
+     "id": "B6-T2-012_O4",
+     "text": "Arbitration Act, 2055"
+    }
+   ],
+   "answer": 3,
+   "explanation": "The Arbitration Act 2055 governs arbitration proceedings in Nepal.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B6-T2-013",
+   "unit": "B6",
+   "part": "B",
+   "subject": "Construction Management",
+   "topic": "Organisation",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "An organisation structure in which project staff report to both a project manager and a functional head is a:",
+   "options": [
+    {
+     "id": "B6-T2-013_O1",
+     "text": "functional organisation"
+    },
+    {
+     "id": "B6-T2-013_O2",
+     "text": "line and staff organisation"
+    },
+    {
+     "id": "B6-T2-013_O3",
+     "text": "matrix organisation"
+    },
+    {
+     "id": "B6-T2-013_O4",
+     "text": "line organisation"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Matrix structures share resources across projects but create dual reporting.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B6-T2-014",
+   "unit": "B6",
+   "part": "B",
+   "subject": "Construction Management",
+   "topic": "Risk",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Buying contractor's all-risk insurance is an example of risk:",
+   "options": [
+    {
+     "id": "B6-T2-014_O1",
+     "text": "avoidance"
+    },
+    {
+     "id": "B6-T2-014_O2",
+     "text": "acceptance"
+    },
+    {
+     "id": "B6-T2-014_O3",
+     "text": "transfer"
+    },
+    {
+     "id": "B6-T2-014_O4",
+     "text": "mitigation by redesign"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Insurance transfers financial consequences to another party.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B6-T2-015",
+   "unit": "B6",
+   "part": "B",
+   "subject": "Construction Management",
+   "topic": "Value engineering",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Value engineering in construction aims to:",
+   "options": [
+    {
+     "id": "B6-T2-015_O1",
+     "text": "reduce quality to save money"
+    },
+    {
+     "id": "B6-T2-015_O2",
+     "text": "increase the contract price"
+    },
+    {
+     "id": "B6-T2-015_O3",
+     "text": "shorten the project by crashing"
+    },
+    {
+     "id": "B6-T2-015_O4",
+     "text": "achieve the required function at the lowest overall cost without reducing quality"
+    }
+   ],
+   "answer": 3,
+   "explanation": "It analyses functions and alternatives for best value.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B6-T2-016",
+   "unit": "B6",
+   "part": "B",
+   "subject": "Construction Management",
+   "topic": "Safety",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A toe board on a scaffold platform is provided to:",
+   "options": [
+    {
+     "id": "B6-T2-016_O1",
+     "text": "act as a step"
+    },
+    {
+     "id": "B6-T2-016_O2",
+     "text": "drain rainwater"
+    },
+    {
+     "id": "B6-T2-016_O3",
+     "text": "support the ladder"
+    },
+    {
+     "id": "B6-T2-016_O4",
+     "text": "prevent tools and materials from falling off the edge"
+    }
+   ],
+   "answer": 3,
+   "explanation": "Guardrails and toe boards protect workers and people below.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B6-T2-017",
+   "unit": "B6",
+   "part": "B",
+   "subject": "Construction Management",
+   "topic": "Planning",
+   "level": 2,
+   "format": "statements",
+   "difficulty": "hard",
+   "question": "Consider the following statements:\nI. Resource smoothing does not change the project duration.\nII. Resource levelling may extend the project duration.\nWhich of the statements given above is/are correct?",
+   "options": [
+    {
+     "id": "B6-T2-017_O1",
+     "text": "Neither I nor II"
+    },
+    {
+     "id": "B6-T2-017_O2",
+     "text": "II only"
+    },
+    {
+     "id": "B6-T2-017_O3",
+     "text": "I only"
+    },
+    {
+     "id": "B6-T2-017_O4",
+     "text": "Both I and II"
+    }
+   ],
+   "answer": 3,
+   "explanation": "Smoothing works within float; levelling respects resource limits even if the end date moves.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B1-T2-001",
+   "unit": "B1",
+   "part": "B",
+   "subject": "Structural Engineering",
+   "topic": "Moment distribution",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "In the moment distribution method, the carry-over factor to a far end that is fixed is:",
+   "options": [
+    {
+     "id": "B1-T2-001_O1",
+     "text": "1/2"
+    },
+    {
+     "id": "B1-T2-001_O2",
+     "text": "1"
+    },
+    {
+     "id": "B1-T2-001_O3",
+     "text": "0"
+    },
+    {
+     "id": "B1-T2-001_O4",
+     "text": "3/4"
+    }
+   ],
+   "answer": 0,
+   "explanation": "A moment applied at one end induces half that moment at a fixed far end. For a hinged far end the carry-over is zero.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B1-T2-002",
+   "unit": "B1",
+   "part": "B",
+   "subject": "Structural Engineering",
+   "topic": "Moment distribution",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The stiffness of a prismatic member with its far end fixed is:",
+   "options": [
+    {
+     "id": "B1-T2-002_O1",
+     "text": "4EI/L"
+    },
+    {
+     "id": "B1-T2-002_O2",
+     "text": "6EI/L²"
+    },
+    {
+     "id": "B1-T2-002_O3",
+     "text": "2EI/L"
+    },
+    {
+     "id": "B1-T2-002_O4",
+     "text": "3EI/L"
+    }
+   ],
+   "answer": 0,
+   "explanation": "With the far end hinged, stiffness is 3EI/L.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B1-T2-003",
+   "unit": "B1",
+   "part": "B",
+   "subject": "Structural Engineering",
+   "topic": "Fixed beams",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The fixed-end moment of a fixed beam with UDL w over span L is:",
+   "options": [
+    {
+     "id": "B1-T2-003_O1",
+     "text": "wL²/24"
+    },
+    {
+     "id": "B1-T2-003_O2",
+     "text": "wL²/12"
+    },
+    {
+     "id": "B1-T2-003_O3",
+     "text": "wL²/16"
+    },
+    {
+     "id": "B1-T2-003_O4",
+     "text": "wL²/8"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Support moments wL²/12 (hogging); midspan moment wL²/24 (sagging).",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B1-T2-004",
+   "unit": "B1",
+   "part": "B",
+   "subject": "Structural Engineering",
+   "topic": "Fixed beams",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The fixed-end moment of a fixed beam with a central point load P is:",
+   "options": [
+    {
+     "id": "B1-T2-004_O1",
+     "text": "PL/16"
+    },
+    {
+     "id": "B1-T2-004_O2",
+     "text": "PL/4"
+    },
+    {
+     "id": "B1-T2-004_O3",
+     "text": "PL/12"
+    },
+    {
+     "id": "B1-T2-004_O4",
+     "text": "PL/8"
+    }
+   ],
+   "answer": 3,
+   "explanation": "Both support and midspan moments are PL/8.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B1-T2-005",
+   "unit": "B1",
+   "part": "B",
+   "subject": "Structural Engineering",
+   "topic": "Conjugate beam",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "In the conjugate beam method, the bending moment at a section of the conjugate beam gives the:",
+   "options": [
+    {
+     "id": "B1-T2-005_O1",
+     "text": "shear force of the real beam"
+    },
+    {
+     "id": "B1-T2-005_O2",
+     "text": "slope of the real beam"
+    },
+    {
+     "id": "B1-T2-005_O3",
+     "text": "deflection at that section of the real beam"
+    },
+    {
+     "id": "B1-T2-005_O4",
+     "text": "curvature of the real beam"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Shear in the conjugate beam gives slope; moment gives deflection.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B1-T2-006",
+   "unit": "B1",
+   "part": "B",
+   "subject": "Structural Engineering",
+   "topic": "Cables",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The bending moment at any point in a flexible cable is:",
+   "options": [
+    {
+     "id": "B1-T2-006_O1",
+     "text": "zero"
+    },
+    {
+     "id": "B1-T2-006_O2",
+     "text": "equal to the tension"
+    },
+    {
+     "id": "B1-T2-006_O3",
+     "text": "maximum at the supports"
+    },
+    {
+     "id": "B1-T2-006_O4",
+     "text": "maximum at the lowest point"
+    }
+   ],
+   "answer": 0,
+   "explanation": "A perfectly flexible cable carries only axial tension.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B1-T2-007",
+   "unit": "B1",
+   "part": "B",
+   "subject": "Structural Engineering",
+   "topic": "Members",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A member that carries axial compression in a truss is called a:",
+   "options": [
+    {
+     "id": "B1-T2-007_O1",
+     "text": "purlin"
+    },
+    {
+     "id": "B1-T2-007_O2",
+     "text": "cable"
+    },
+    {
+     "id": "B1-T2-007_O3",
+     "text": "strut"
+    },
+    {
+     "id": "B1-T2-007_O4",
+     "text": "tie"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Strut: compression. Tie: tension.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B1-T2-008",
+   "unit": "B1",
+   "part": "B",
+   "subject": "Structural Engineering",
+   "topic": "Torsion",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "In a solid circular shaft under torsion, the shear stress at the centre is:",
+   "options": [
+    {
+     "id": "B1-T2-008_O1",
+     "text": "infinite"
+    },
+    {
+     "id": "B1-T2-008_O2",
+     "text": "zero"
+    },
+    {
+     "id": "B1-T2-008_O3",
+     "text": "maximum"
+    },
+    {
+     "id": "B1-T2-008_O4",
+     "text": "equal to the average stress"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Shear stress varies linearly from zero at the centre to maximum at the surface.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B1-T2-009",
+   "unit": "B1",
+   "part": "B",
+   "subject": "Structural Engineering",
+   "topic": "Stress",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Principal planes are planes on which:",
+   "options": [
+    {
+     "id": "B1-T2-009_O1",
+     "text": "the strain is zero"
+    },
+    {
+     "id": "B1-T2-009_O2",
+     "text": "the shear stress is zero"
+    },
+    {
+     "id": "B1-T2-009_O3",
+     "text": "the shear stress is maximum"
+    },
+    {
+     "id": "B1-T2-009_O4",
+     "text": "the normal stress is zero"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Principal planes are 90° apart and carry only normal (principal) stresses.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B1-T2-010",
+   "unit": "B1",
+   "part": "B",
+   "subject": "Structural Engineering",
+   "topic": "Steel design",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The effective throat thickness of a fillet weld with equal legs of size s is:",
+   "options": [
+    {
+     "id": "B1-T2-010_O1",
+     "text": "0.5 s"
+    },
+    {
+     "id": "B1-T2-010_O2",
+     "text": "s"
+    },
+    {
+     "id": "B1-T2-010_O3",
+     "text": "1.4 s"
+    },
+    {
+     "id": "B1-T2-010_O4",
+     "text": "0.7 s"
+    }
+   ],
+   "answer": 3,
+   "explanation": "For a 90° fillet weld, throat = s cos 45° ≈ 0.707 s.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B1-T2-011",
+   "unit": "B1",
+   "part": "B",
+   "subject": "Structural Engineering",
+   "topic": "Steel design",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The angle of inclination of lacing bars in a built-up compression member is generally kept between:",
+   "options": [
+    {
+     "id": "B1-T2-011_O1",
+     "text": "0° and 20°"
+    },
+    {
+     "id": "B1-T2-011_O2",
+     "text": "75° and 90°"
+    },
+    {
+     "id": "B1-T2-011_O3",
+     "text": "10° and 30°"
+    },
+    {
+     "id": "B1-T2-011_O4",
+     "text": "40° and 70°"
+    }
+   ],
+   "answer": 3,
+   "explanation": "IS 800 recommends 40°–70° to the member axis.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B1-T2-012",
+   "unit": "B1",
+   "part": "B",
+   "subject": "Structural Engineering",
+   "topic": "Steel design",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The shape factor of a standard rolled I-section is generally between:",
+   "options": [
+    {
+     "id": "B1-T2-012_O1",
+     "text": "1.40 and 1.50"
+    },
+    {
+     "id": "B1-T2-012_O2",
+     "text": "1.6 and 1.7"
+    },
+    {
+     "id": "B1-T2-012_O3",
+     "text": "1.10 and 1.20"
+    },
+    {
+     "id": "B1-T2-012_O4",
+     "text": "1.9 and 2.0"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Because most material is in the flanges, I-sections have a low shape factor (≈ 1.12–1.15).",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B1-T2-013",
+   "unit": "B1",
+   "part": "B",
+   "subject": "Structural Engineering",
+   "topic": "Columns",
+   "level": 2,
+   "format": "statements",
+   "difficulty": "hard",
+   "question": "Consider the following statements:\nI. Euler's critical load is directly proportional to the flexural rigidity EI.\nII. Euler's critical load is directly proportional to the square of the effective length.\nWhich of the statements given above is/are correct?",
+   "options": [
+    {
+     "id": "B1-T2-013_O1",
+     "text": "I only"
+    },
+    {
+     "id": "B1-T2-013_O2",
+     "text": "Both I and II"
+    },
+    {
+     "id": "B1-T2-013_O3",
+     "text": "Neither I nor II"
+    },
+    {
+     "id": "B1-T2-013_O4",
+     "text": "II only"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Pcr = π²EI/Le²: directly proportional to EI and inversely proportional to Le².",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B2-T2-001",
+   "unit": "B2",
+   "part": "B",
+   "subject": "Engineering Survey",
+   "topic": "Map projection",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The map projection used for national topographic mapping in Nepal is:",
+   "options": [
+    {
+     "id": "B2-T2-001_O1",
+     "text": "Modified Universal Transverse Mercator (MUTM) with 3° zones"
+    },
+    {
+     "id": "B2-T2-001_O2",
+     "text": "Polyconic projection"
+    },
+    {
+     "id": "B2-T2-001_O3",
+     "text": "Standard UTM with 6° zones only"
+    },
+    {
+     "id": "B2-T2-001_O4",
+     "text": "Lambert conformal conic"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Nepal's MUTM uses central meridians 81°, 84° and 87° E with a scale factor of 0.9999 on the Everest 1830 spheroid.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B2-T2-002",
+   "unit": "B2",
+   "part": "B",
+   "subject": "Engineering Survey",
+   "topic": "Map projection",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The reference spheroid used for Nepal's national geodetic network is the:",
+   "options": [
+    {
+     "id": "B2-T2-002_O1",
+     "text": "Clarke 1880"
+    },
+    {
+     "id": "B2-T2-002_O2",
+     "text": "WGS 84 only"
+    },
+    {
+     "id": "B2-T2-002_O3",
+     "text": "Everest 1830 spheroid"
+    },
+    {
+     "id": "B2-T2-002_O4",
+     "text": "International 1924"
+    }
+   ],
+   "answer": 2,
+   "explanation": "The Survey Department's national datum is based on the Everest spheroid; GNSS results in WGS 84 are transformed to it.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B2-T2-003",
+   "unit": "B2",
+   "part": "B",
+   "subject": "Engineering Survey",
+   "topic": "Institutions",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The national mapping agency of Nepal is the:",
+   "options": [
+    {
+     "id": "B2-T2-003_O1",
+     "text": "Department of Hydrology and Meteorology"
+    },
+    {
+     "id": "B2-T2-003_O2",
+     "text": "Survey Department"
+    },
+    {
+     "id": "B2-T2-003_O3",
+     "text": "Department of Mines and Geology"
+    },
+    {
+     "id": "B2-T2-003_O4",
+     "text": "Department of Roads"
+    }
+   ],
+   "answer": 1,
+   "explanation": "The Survey Department (under the Ministry of Land Management) maintains the geodetic network and topographic maps.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B2-T2-004",
+   "unit": "B2",
+   "part": "B",
+   "subject": "Engineering Survey",
+   "topic": "Photogrammetry",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "In aerial photogrammetry for mapping, the usual forward overlap between successive photographs is about:",
+   "options": [
+    {
+     "id": "B2-T2-004_O1",
+     "text": "90%"
+    },
+    {
+     "id": "B2-T2-004_O2",
+     "text": "10%"
+    },
+    {
+     "id": "B2-T2-004_O3",
+     "text": "60%"
+    },
+    {
+     "id": "B2-T2-004_O4",
+     "text": "30% sideways only"
+    }
+   ],
+   "answer": 2,
+   "explanation": "About 60% forward (end) overlap and 25–30% side overlap allow stereoscopic coverage.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B2-T2-005",
+   "unit": "B2",
+   "part": "B",
+   "subject": "Engineering Survey",
+   "topic": "GIS",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "In GIS, data stored as a grid of cells (pixels) is called:",
+   "options": [
+    {
+     "id": "B2-T2-005_O1",
+     "text": "raster data"
+    },
+    {
+     "id": "B2-T2-005_O2",
+     "text": "topology"
+    },
+    {
+     "id": "B2-T2-005_O3",
+     "text": "attribute data"
+    },
+    {
+     "id": "B2-T2-005_O4",
+     "text": "vector data"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Vector data uses points, lines and polygons; raster uses cells (e.g. DEMs, satellite images).",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B2-T2-006",
+   "unit": "B2",
+   "part": "B",
+   "subject": "Engineering Survey",
+   "topic": "Hydrographic survey",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Measuring the depth of water bodies to map the bed is called:",
+   "options": [
+    {
+     "id": "B2-T2-006_O1",
+     "text": "sounding"
+    },
+    {
+     "id": "B2-T2-006_O2",
+     "text": "traversing"
+    },
+    {
+     "id": "B2-T2-006_O3",
+     "text": "contouring"
+    },
+    {
+     "id": "B2-T2-006_O4",
+     "text": "ranging"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Soundings are made with sounding rods, lead lines or echo sounders.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B2-T2-007",
+   "unit": "B2",
+   "part": "B",
+   "subject": "Engineering Survey",
+   "topic": "Setting out",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Batter boards (profiles) in setting out a building are used to:",
+   "options": [
+    {
+     "id": "B2-T2-007_O1",
+     "text": "draw the plan"
+    },
+    {
+     "id": "B2-T2-007_O2",
+     "text": "level the plinth"
+    },
+    {
+     "id": "B2-T2-007_O3",
+     "text": "measure the slope of land"
+    },
+    {
+     "id": "B2-T2-007_O4",
+     "text": "fix and preserve the centre lines and foundation trench lines during excavation"
+    }
+   ],
+   "answer": 3,
+   "explanation": "Lines stretched between profiles re-establish building lines after excavation.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B2-T2-008",
+   "unit": "B2",
+   "part": "B",
+   "subject": "Engineering Survey",
+   "topic": "Theodolite",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The least count of a vernier transit theodolite commonly used in Nepal is:",
+   "options": [
+    {
+     "id": "B2-T2-008_O1",
+     "text": "1 minute"
+    },
+    {
+     "id": "B2-T2-008_O2",
+     "text": "20 seconds"
+    },
+    {
+     "id": "B2-T2-008_O3",
+     "text": "5 minutes"
+    },
+    {
+     "id": "B2-T2-008_O4",
+     "text": "1 second"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Vernier theodolites typically read to 20″; digital theodolites/total stations read to 1″–5″.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B2-T2-009",
+   "unit": "B2",
+   "part": "B",
+   "subject": "Engineering Survey",
+   "topic": "Contours",
+   "level": 2,
+   "format": "statements",
+   "difficulty": "hard",
+   "question": "Consider the following statements:\nI. Contour lines of different elevations never meet except at an overhanging cliff or vertical cliff.\nII. A closed contour with higher values inside represents a depression.\nWhich of the statements given above is/are correct?",
+   "options": [
+    {
+     "id": "B2-T2-009_O1",
+     "text": "Both I and II"
+    },
+    {
+     "id": "B2-T2-009_O2",
+     "text": "II only"
+    },
+    {
+     "id": "B2-T2-009_O3",
+     "text": "I only"
+    },
+    {
+     "id": "B2-T2-009_O4",
+     "text": "Neither I nor II"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Higher values inside a closed contour represent a hill; a depression has lower values inside.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B5-T2-001",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Retaining structures",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "In hill road construction in Nepal, a wall built to support a cut slope on the hill side of the road is called a:",
+   "options": [
+    {
+     "id": "B5-T2-001_O1",
+     "text": "toe wall only"
+    },
+    {
+     "id": "B5-T2-001_O2",
+     "text": "parapet wall"
+    },
+    {
+     "id": "B5-T2-001_O3",
+     "text": "retaining wall on the valley side"
+    },
+    {
+     "id": "B5-T2-001_O4",
+     "text": "breast wall"
+    }
+   ],
+   "answer": 3,
+   "explanation": "Breast walls protect cut slopes; retaining walls on the valley side support the road fill.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B5-T2-002",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Slope stabilisation",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Use of live vegetation such as grasses, shrubs and bamboo to stabilise slopes, widely practised on Nepal's roads, is called:",
+   "options": [
+    {
+     "id": "B5-T2-002_O1",
+     "text": "grouting"
+    },
+    {
+     "id": "B5-T2-002_O2",
+     "text": "bioengineering"
+    },
+    {
+     "id": "B5-T2-002_O3",
+     "text": "geotextile reinforcement"
+    },
+    {
+     "id": "B5-T2-002_O4",
+     "text": "soil nailing"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Bioengineering combines vegetation with small civil structures to control erosion and shallow slides.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B5-T2-003",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Hazards",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A sudden flood caused by the breach of a moraine-dammed glacial lake is called a:",
+   "options": [
+    {
+     "id": "B5-T2-003_O1",
+     "text": "GLOF (glacial lake outburst flood)"
+    },
+    {
+     "id": "B5-T2-003_O2",
+     "text": "flash flood from cloudburst"
+    },
+    {
+     "id": "B5-T2-003_O3",
+     "text": "landslide dam breach only"
+    },
+    {
+     "id": "B5-T2-003_O4",
+     "text": "monsoon flood"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Tsho Rolpa (Dolakha) and Imja lakes have had GLOF risk-reduction measures.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B5-T2-004",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Foundations",
+   "level": 2,
+   "format": "odd",
+   "difficulty": "hard",
+   "question": "Which of the following is NOT a deep foundation?",
+   "options": [
+    {
+     "id": "B5-T2-004_O1",
+     "text": "End-bearing pile"
+    },
+    {
+     "id": "B5-T2-004_O2",
+     "text": "Caisson"
+    },
+    {
+     "id": "B5-T2-004_O3",
+     "text": "Mat (raft) foundation"
+    },
+    {
+     "id": "B5-T2-004_O4",
+     "text": "Friction pile"
+    }
+   ],
+   "answer": 2,
+   "explanation": "A raft is a shallow foundation spread over the whole plan area.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B5-T2-005",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Foundations",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A major advantage of a raft foundation is that it:",
+   "options": [
+    {
+     "id": "B5-T2-005_O1",
+     "text": "reduces differential settlement"
+    },
+    {
+     "id": "B5-T2-005_O2",
+     "text": "is always cheaper than piles"
+    },
+    {
+     "id": "B5-T2-005_O3",
+     "text": "needs no soil investigation"
+    },
+    {
+     "id": "B5-T2-005_O4",
+     "text": "can be built without reinforcement"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Spreading load over the whole area reduces bearing pressure and differential settlement.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B5-T2-006",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Foundations",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Negative skin friction on a pile occurs when:",
+   "options": [
+    {
+     "id": "B5-T2-006_O1",
+     "text": "the surrounding soil settles more than the pile"
+    },
+    {
+     "id": "B5-T2-006_O2",
+     "text": "the pile is driven into rock"
+    },
+    {
+     "id": "B5-T2-006_O3",
+     "text": "the water table is deep"
+    },
+    {
+     "id": "B5-T2-006_O4",
+     "text": "the pile is in dense sand"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Downward drag from consolidating fill or soft clay adds load to the pile.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B5-T2-007",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Consolidation",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A soil that has in the past been subjected to a greater effective stress than at present is:",
+   "options": [
+    {
+     "id": "B5-T2-007_O1",
+     "text": "unconsolidated"
+    },
+    {
+     "id": "B5-T2-007_O2",
+     "text": "over-consolidated"
+    },
+    {
+     "id": "B5-T2-007_O3",
+     "text": "normally consolidated"
+    },
+    {
+     "id": "B5-T2-007_O4",
+     "text": "under-consolidated"
+    }
+   ],
+   "answer": 1,
+   "explanation": "OCR > 1 for over-consolidated soils.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B5-T2-008",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Consolidation",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The ratio of consolidation settlement at time t to the final consolidation settlement is called the:",
+   "options": [
+    {
+     "id": "B5-T2-008_O1",
+     "text": "degree of saturation"
+    },
+    {
+     "id": "B5-T2-008_O2",
+     "text": "compression index"
+    },
+    {
+     "id": "B5-T2-008_O3",
+     "text": "degree of consolidation"
+    },
+    {
+     "id": "B5-T2-008_O4",
+     "text": "coefficient of consolidation"
+    }
+   ],
+   "answer": 2,
+   "explanation": "U = St / S∞.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B5-T2-009",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Index properties",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The water content below which a reduction in water content causes no further decrease in the volume of a soil is the:",
+   "options": [
+    {
+     "id": "B5-T2-009_O1",
+     "text": "plastic limit"
+    },
+    {
+     "id": "B5-T2-009_O2",
+     "text": "shrinkage limit"
+    },
+    {
+     "id": "B5-T2-009_O3",
+     "text": "liquid limit"
+    },
+    {
+     "id": "B5-T2-009_O4",
+     "text": "optimum moisture content"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Below the shrinkage limit the soil is in the solid state.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B5-T2-010",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Index properties",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "For a soil to be well graded, its coefficient of curvature Cc must lie between:",
+   "options": [
+    {
+     "id": "B5-T2-010_O1",
+     "text": "3 and 6"
+    },
+    {
+     "id": "B5-T2-010_O2",
+     "text": "6 and 10"
+    },
+    {
+     "id": "B5-T2-010_O3",
+     "text": "1 and 3"
+    },
+    {
+     "id": "B5-T2-010_O4",
+     "text": "0.5 and 1"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Also Cu > 4 for gravels and Cu > 6 for sands.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B5-T2-011",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Seepage",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The seepage force per unit volume of soil is equal to:",
+   "options": [
+    {
+     "id": "B5-T2-011_O1",
+     "text": "i / γw"
+    },
+    {
+     "id": "B5-T2-011_O2",
+     "text": "γw / i"
+    },
+    {
+     "id": "B5-T2-011_O3",
+     "text": "γsat × i"
+    },
+    {
+     "id": "B5-T2-011_O4",
+     "text": "i × γw"
+    }
+   ],
+   "answer": 3,
+   "explanation": "Seepage force = hydraulic gradient × unit weight of water, acting in the direction of flow.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B5-T2-012",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Bearing capacity",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The test commonly used at site to determine the bearing capacity and settlement characteristics of soil for a shallow foundation is the:",
+   "options": [
+    {
+     "id": "B5-T2-012_O1",
+     "text": "liquid limit test"
+    },
+    {
+     "id": "B5-T2-012_O2",
+     "text": "Proctor test"
+    },
+    {
+     "id": "B5-T2-012_O3",
+     "text": "plate load test"
+    },
+    {
+     "id": "B5-T2-012_O4",
+     "text": "permeability test"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Results must be interpreted considering the small plate size compared with the actual footing.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B5-T2-013",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Tunnelling",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A common problem in tunnels through weak rocks under high overburden in the Nepal Himalaya, where the rock deforms inward over time, is:",
+   "options": [
+    {
+     "id": "B5-T2-013_O1",
+     "text": "frost heave"
+    },
+    {
+     "id": "B5-T2-013_O2",
+     "text": "rock burst in weak rock"
+    },
+    {
+     "id": "B5-T2-013_O3",
+     "text": "squeezing"
+    },
+    {
+     "id": "B5-T2-013_O4",
+     "text": "liquefaction"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Squeezing occurs in weak, deformable rock (e.g. phyllite, schist). Rock burst occurs in hard brittle rock under high stress.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B5-T2-014",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Shear strength",
+   "level": 2,
+   "format": "statements",
+   "difficulty": "hard",
+   "question": "Consider the following statements:\nI. The shear strength of clean dry sand is due to internal friction only.\nII. In an unconfined compression test the minor principal stress is zero.\nWhich of the statements given above is/are correct?",
+   "options": [
+    {
+     "id": "B5-T2-014_O1",
+     "text": "Neither I nor II"
+    },
+    {
+     "id": "B5-T2-014_O2",
+     "text": "II only"
+    },
+    {
+     "id": "B5-T2-014_O3",
+     "text": "I only"
+    },
+    {
+     "id": "B5-T2-014_O4",
+     "text": "Both I and II"
+    }
+   ],
+   "answer": 3,
+   "explanation": "Clean sand has c = 0. In the UCS test σ3 = 0.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B7-T2-001",
+   "unit": "B7",
+   "part": "B",
+   "subject": "Estimating, Costing, Specification and Valuation",
+   "topic": "Rate analysis",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "In Nepal, rates of labour, materials and equipment used in government estimates for a district are fixed annually by the:",
+   "options": [
+    {
+     "id": "B7-T2-001_O1",
+     "text": "Office of the Auditor General"
+    },
+    {
+     "id": "B7-T2-001_O2",
+     "text": "Public Procurement Monitoring Office"
+    },
+    {
+     "id": "B7-T2-001_O3",
+     "text": "Nepal Engineering Council"
+    },
+    {
+     "id": "B7-T2-001_O4",
+     "text": "District Rate Committee"
+    }
+   ],
+   "answer": 3,
+   "explanation": "District rates are approved each fiscal year and used with the approved norms for rate analysis.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B7-T2-002",
+   "unit": "B7",
+   "part": "B",
+   "subject": "Estimating, Costing, Specification and Valuation",
+   "topic": "Rate analysis",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Value Added Tax (VAT) in Nepal, added to the cost estimate of works where applicable, is:",
+   "options": [
+    {
+     "id": "B7-T2-002_O1",
+     "text": "18%"
+    },
+    {
+     "id": "B7-T2-002_O2",
+     "text": "10%"
+    },
+    {
+     "id": "B7-T2-002_O3",
+     "text": "13%"
+    },
+    {
+     "id": "B7-T2-002_O4",
+     "text": "15%"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Nepal's VAT rate is 13%.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B7-T2-003",
+   "unit": "B7",
+   "part": "B",
+   "subject": "Estimating, Costing, Specification and Valuation",
+   "topic": "Mode of measurement",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "As per IS 1200, the dimensions of an item are measured to the nearest:",
+   "options": [
+    {
+     "id": "B7-T2-003_O1",
+     "text": "0.01 m"
+    },
+    {
+     "id": "B7-T2-003_O2",
+     "text": "0.1 m"
+    },
+    {
+     "id": "B7-T2-003_O3",
+     "text": "0.001 m"
+    },
+    {
+     "id": "B7-T2-003_O4",
+     "text": "1 m"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Areas to the nearest 0.01 m² and volumes to the nearest 0.01 m³.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B7-T2-004",
+   "unit": "B7",
+   "part": "B",
+   "subject": "Estimating, Costing, Specification and Valuation",
+   "topic": "Units",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Formwork (centering and shuttering) for RCC is measured in:",
+   "options": [
+    {
+     "id": "B7-T2-004_O1",
+     "text": "square metres of the area in contact with concrete"
+    },
+    {
+     "id": "B7-T2-004_O2",
+     "text": "kilograms"
+    },
+    {
+     "id": "B7-T2-004_O3",
+     "text": "cubic metres of concrete"
+    },
+    {
+     "id": "B7-T2-004_O4",
+     "text": "running metres"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Formwork is paid per m² of contact area.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B7-T2-005",
+   "unit": "B7",
+   "part": "B",
+   "subject": "Estimating, Costing, Specification and Valuation",
+   "topic": "Earthwork",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Soil that occupies a larger volume after excavation than in its natural state shows:",
+   "options": [
+    {
+     "id": "B7-T2-005_O1",
+     "text": "bulking (swell)"
+    },
+    {
+     "id": "B7-T2-005_O2",
+     "text": "compaction"
+    },
+    {
+     "id": "B7-T2-005_O3",
+     "text": "consolidation"
+    },
+    {
+     "id": "B7-T2-005_O4",
+     "text": "shrinkage"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Swell factor converts bank volume to loose volume for haulage. Compacted fill occupies less than bank volume.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B7-T2-006",
+   "unit": "B7",
+   "part": "B",
+   "subject": "Estimating, Costing, Specification and Valuation",
+   "topic": "Estimates",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "An estimate prepared when the sanctioned estimate is exceeded, or likely to be exceeded, beyond the permitted limit is a:",
+   "options": [
+    {
+     "id": "B7-T2-006_O1",
+     "text": "preliminary estimate"
+    },
+    {
+     "id": "B7-T2-006_O2",
+     "text": "supplementary estimate"
+    },
+    {
+     "id": "B7-T2-006_O3",
+     "text": "annual maintenance estimate"
+    },
+    {
+     "id": "B7-T2-006_O4",
+     "text": "revised estimate"
+    }
+   ],
+   "answer": 3,
+   "explanation": "A revised estimate covers the whole work again with updated quantities and rates.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B7-T2-007",
+   "unit": "B7",
+   "part": "B",
+   "subject": "Estimating, Costing, Specification and Valuation",
+   "topic": "Valuation",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The valuation method most suitable for a running commercial property such as a shopping mall is the:",
+   "options": [
+    {
+     "id": "B7-T2-007_O1",
+     "text": "rental (capitalised income) method"
+    },
+    {
+     "id": "B7-T2-007_O2",
+     "text": "depreciation method only"
+    },
+    {
+     "id": "B7-T2-007_O3",
+     "text": "development method"
+    },
+    {
+     "id": "B7-T2-007_O4",
+     "text": "plinth area method"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Value = net annual income × years' purchase, reflecting income-earning capacity.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B7-T2-008",
+   "unit": "B7",
+   "part": "B",
+   "subject": "Estimating, Costing, Specification and Valuation",
+   "topic": "Valuation",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The value of dismantled materials of a building at the end of its life, sold as material only, is its:",
+   "options": [
+    {
+     "id": "B7-T2-008_O1",
+     "text": "market value"
+    },
+    {
+     "id": "B7-T2-008_O2",
+     "text": "salvage value"
+    },
+    {
+     "id": "B7-T2-008_O3",
+     "text": "book value"
+    },
+    {
+     "id": "B7-T2-008_O4",
+     "text": "scrap value"
+    }
+   ],
+   "answer": 3,
+   "explanation": "Scrap value: materials only. Salvage value: usable as a whole for another purpose.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B7-T2-009",
+   "unit": "B7",
+   "part": "B",
+   "subject": "Estimating, Costing, Specification and Valuation",
+   "topic": "Measurement",
+   "level": 2,
+   "format": "statements",
+   "difficulty": "hard",
+   "question": "Consider the following statements:\nI. Earthwork in excavation is measured in cubic metres.\nII. Painting is measured in cubic metres.\nWhich of the statements given above is/are correct?",
+   "options": [
+    {
+     "id": "B7-T2-009_O1",
+     "text": "II only"
+    },
+    {
+     "id": "B7-T2-009_O2",
+     "text": "Both I and II"
+    },
+    {
+     "id": "B7-T2-009_O3",
+     "text": "I only"
+    },
+    {
+     "id": "B7-T2-009_O4",
+     "text": "Neither I nor II"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Painting, plastering and flooring are measured in m².",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B9-T2-001",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Depreciation",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The method of depreciation in which the annual depreciation charge increases with the age of the asset is the:",
+   "options": [
+    {
+     "id": "B9-T2-001_O1",
+     "text": "straight-line method"
+    },
+    {
+     "id": "B9-T2-001_O2",
+     "text": "diminishing balance method"
+    },
+    {
+     "id": "B9-T2-001_O3",
+     "text": "sum-of-years'-digits method"
+    },
+    {
+     "id": "B9-T2-001_O4",
+     "text": "sinking fund method"
+    }
+   ],
+   "answer": 3,
+   "explanation": "In the sinking fund method, depreciation = instalment + interest on the accumulated fund, so it grows each year. Declining-balance and SYD charge more in early years.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B9-T2-002",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Interest factors",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The factor (1 + i)⁻ⁿ is called the:",
+   "options": [
+    {
+     "id": "B9-T2-002_O1",
+     "text": "single payment compound amount factor"
+    },
+    {
+     "id": "B9-T2-002_O2",
+     "text": "capital recovery factor"
+    },
+    {
+     "id": "B9-T2-002_O3",
+     "text": "single payment present worth factor"
+    },
+    {
+     "id": "B9-T2-002_O4",
+     "text": "sinking fund factor"
+    }
+   ],
+   "answer": 2,
+   "explanation": "P = F(1 + i)⁻ⁿ. (1 + i)ⁿ is the compound amount factor.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B9-T2-003",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Inflation",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "If the nominal interest rate is 10% and inflation is 6%, the approximate real interest rate is:",
+   "options": [
+    {
+     "id": "B9-T2-003_O1",
+     "text": "6%"
+    },
+    {
+     "id": "B9-T2-003_O2",
+     "text": "4%"
+    },
+    {
+     "id": "B9-T2-003_O3",
+     "text": "1.67%"
+    },
+    {
+     "id": "B9-T2-003_O4",
+     "text": "16%"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Fisher's approximation: real ≈ nominal − inflation (exactly (1.10/1.06) − 1 ≈ 3.8%).",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B9-T2-004",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Financing",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Raising the funds required for a project from sources such as equity, bonds, debentures and loans is called:",
+   "options": [
+    {
+     "id": "B9-T2-004_O1",
+     "text": "valuation"
+    },
+    {
+     "id": "B9-T2-004_O2",
+     "text": "project financing / capital structure planning"
+    },
+    {
+     "id": "B9-T2-004_O3",
+     "text": "capital budgeting"
+    },
+    {
+     "id": "B9-T2-004_O4",
+     "text": "depreciation"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Capital budgeting decides which investments to make; financing decides how to fund them.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B9-T2-005",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Accounting",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Depreciation is treated in financial analysis as a:",
+   "options": [
+    {
+     "id": "B9-T2-005_O1",
+     "text": "cash outflow every year"
+    },
+    {
+     "id": "B9-T2-005_O2",
+     "text": "sunk cost to be added to benefits"
+    },
+    {
+     "id": "B9-T2-005_O3",
+     "text": "source of revenue"
+    },
+    {
+     "id": "B9-T2-005_O4",
+     "text": "non-cash expense that reduces taxable income"
+    }
+   ],
+   "answer": 3,
+   "explanation": "Depreciation is not a cash flow, but it lowers tax (tax shield).",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B9-T2-006",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Project appraisal",
+   "level": 2,
+   "format": "statements",
+   "difficulty": "hard",
+   "question": "Consider the following statements:\nI. Financial analysis uses market prices from the viewpoint of the project entity.\nII. Economic analysis uses shadow prices from the viewpoint of the whole economy.\nWhich of the statements given above is/are correct?",
+   "options": [
+    {
+     "id": "B9-T2-006_O1",
+     "text": "Neither I nor II"
+    },
+    {
+     "id": "B9-T2-006_O2",
+     "text": "II only"
+    },
+    {
+     "id": "B9-T2-006_O3",
+     "text": "Both I and II"
+    },
+    {
+     "id": "B9-T2-006_O4",
+     "text": "I only"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Economic analysis removes transfers (taxes, subsidies) and uses shadow prices.",
+   "source": "Authored in exam style calibrated on the NEC model question; references: IS 456:2000, IS 1200, NBC, NEC Act 2055, PPA 2063, EPA 2076, Labour Act 2074, standard texts",
+   "status": "generated"
+  }
+ ]
+}

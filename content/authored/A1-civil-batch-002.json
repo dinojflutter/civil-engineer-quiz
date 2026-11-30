@@ -1,0 +1,2183 @@
+{
+ "source": "authoring/parta_civil_batch2.py",
+ "questions": [
+  {
+   "id": "A1-CIV2-001",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Constitution (Parts 1–5)",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "According to Article 2 of the Constitution of Nepal, sovereignty and state authority of Nepal are vested in:",
+   "options": [
+    {
+     "id": "A1-CIV2-001_O1",
+     "text": "the Nepali people"
+    },
+    {
+     "id": "A1-CIV2-001_O2",
+     "text": "the Federal Parliament"
+    },
+    {
+     "id": "A1-CIV2-001_O3",
+     "text": "the President"
+    },
+    {
+     "id": "A1-CIV2-001_O4",
+     "text": "the Constitution itself"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Art. 2: sovereignty and state authority are vested in the Nepali people, exercised as provided in the Constitution.",
+   "source": "Authored from the Constitution of Nepal 2072, LGOA 2074, IGFA Act 2074, Census 2078, NPC/MoF documents, Survey Department",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV2-002",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Constitution (Parts 1–5)",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Residuary powers (matters not listed in any Schedule) under the Constitution of Nepal lie with the:",
+   "options": [
+    {
+     "id": "A1-CIV2-002_O1",
+     "text": "District Coordination Committees"
+    },
+    {
+     "id": "A1-CIV2-002_O2",
+     "text": "Local levels"
+    },
+    {
+     "id": "A1-CIV2-002_O3",
+     "text": "Provinces"
+    },
+    {
+     "id": "A1-CIV2-002_O4",
+     "text": "Federation"
+    }
+   ],
+   "answer": 3,
+   "explanation": "Art. 58: powers not mentioned in any list belong to the Federation.",
+   "source": "Authored from the Constitution of Nepal 2072, LGOA 2074, IGFA Act 2074, Census 2078, NPC/MoF documents, Survey Department",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV2-003",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Constitution (Parts 1–5)",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Under Article 16 of the Constitution of Nepal:",
+   "options": [
+    {
+     "id": "A1-CIV2-003_O1",
+     "text": "the death penalty is decided by provinces"
+    },
+    {
+     "id": "A1-CIV2-003_O2",
+     "text": "no law can provide for the death penalty"
+    },
+    {
+     "id": "A1-CIV2-003_O3",
+     "text": "the death penalty is allowed for murder"
+    },
+    {
+     "id": "A1-CIV2-003_O4",
+     "text": "the death penalty is allowed for treason"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Art. 16(2): no law shall be made providing for the death penalty.",
+   "source": "Authored from the Constitution of Nepal 2072, LGOA 2074, IGFA Act 2074, Census 2078, NPC/MoF documents, Survey Department",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV2-004",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Constitution (Parts 1–5)",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Article 31 of the Constitution guarantees every citizen the right to:",
+   "options": [
+    {
+     "id": "A1-CIV2-004_O1",
+     "text": "free university education"
+    },
+    {
+     "id": "A1-CIV2-004_O2",
+     "text": "free education only up to grade 5"
+    },
+    {
+     "id": "A1-CIV2-004_O3",
+     "text": "compulsory and free education up to the basic level and free education up to the secondary level"
+    },
+    {
+     "id": "A1-CIV2-004_O4",
+     "text": "free technical education only"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Art. 31 (right to education).",
+   "source": "Authored from the Constitution of Nepal 2072, LGOA 2074, IGFA Act 2074, Census 2078, NPC/MoF documents, Survey Department",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV2-005",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Constitution (Parts 1–5)",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Which Article of the Constitution of Nepal provides the right to constitutional remedies?",
+   "options": [
+    {
+     "id": "A1-CIV2-005_O1",
+     "text": "Article 133"
+    },
+    {
+     "id": "A1-CIV2-005_O2",
+     "text": "Article 46"
+    },
+    {
+     "id": "A1-CIV2-005_O3",
+     "text": "Article 30"
+    },
+    {
+     "id": "A1-CIV2-005_O4",
+     "text": "Article 48"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Art. 46: the right to constitutional remedy (through Art. 133 and 144 courts). Art. 48 lists duties.",
+   "source": "Authored from the Constitution of Nepal 2072, LGOA 2074, IGFA Act 2074, Census 2078, NPC/MoF documents, Survey Department",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV2-006",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Constitution (Parts 1–5)",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The right against untouchability and discrimination is provided in:",
+   "options": [
+    {
+     "id": "A1-CIV2-006_O1",
+     "text": "Article 24"
+    },
+    {
+     "id": "A1-CIV2-006_O2",
+     "text": "Article 18"
+    },
+    {
+     "id": "A1-CIV2-006_O3",
+     "text": "Article 40"
+    },
+    {
+     "id": "A1-CIV2-006_O4",
+     "text": "Article 29"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Art. 24. Art. 18 is the right to equality; Art. 40 rights of Dalits; Art. 29 right against exploitation.",
+   "source": "Authored from the Constitution of Nepal 2072, LGOA 2074, IGFA Act 2074, Census 2078, NPC/MoF documents, Survey Department",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV2-007",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Constitution (Parts 1–5)",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Non-resident Nepali (NRN) citizenship is provided under:",
+   "options": [
+    {
+     "id": "A1-CIV2-007_O1",
+     "text": "Article 11"
+    },
+    {
+     "id": "A1-CIV2-007_O2",
+     "text": "Article 10"
+    },
+    {
+     "id": "A1-CIV2-007_O3",
+     "text": "Article 12"
+    },
+    {
+     "id": "A1-CIV2-007_O4",
+     "text": "Article 14"
+    }
+   ],
+   "answer": 3,
+   "explanation": "Art. 14 allows NRN citizenship with economic, social and cultural rights.",
+   "source": "Authored from the Constitution of Nepal 2072, LGOA 2074, IGFA Act 2074, Census 2078, NPC/MoF documents, Survey Department",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV2-008",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Constitution (Parts 1–5)",
+   "level": 2,
+   "format": "match",
+   "difficulty": "hard",
+   "question": "Match the Articles with the rights: (P) Article 35 (Q) Article 36 (R) Article 37. 1. Right to housing 2. Right to health 3. Right to food",
+   "options": [
+    {
+     "id": "A1-CIV2-008_O1",
+     "text": "P-2, Q-1, R-3"
+    },
+    {
+     "id": "A1-CIV2-008_O2",
+     "text": "P-2, Q-3, R-1"
+    },
+    {
+     "id": "A1-CIV2-008_O3",
+     "text": "P-1, Q-2, R-3"
+    },
+    {
+     "id": "A1-CIV2-008_O4",
+     "text": "P-3, Q-1, R-2"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Art. 35 health, Art. 36 food, Art. 37 housing.",
+   "source": "Authored from the Constitution of Nepal 2072, LGOA 2074, IGFA Act 2074, Census 2078, NPC/MoF documents, Survey Department",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV2-009",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Constitution (Parts 1–5)",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The national colour of Nepal as per Article 9 is:",
+   "options": [
+    {
+     "id": "A1-CIV2-009_O1",
+     "text": "crimson"
+    },
+    {
+     "id": "A1-CIV2-009_O2",
+     "text": "white"
+    },
+    {
+     "id": "A1-CIV2-009_O3",
+     "text": "green"
+    },
+    {
+     "id": "A1-CIV2-009_O4",
+     "text": "blue"
+    }
+   ],
+   "answer": 0,
+   "explanation": "National symbols: crimson colour, rhododendron flower, Danfe bird, cow animal.",
+   "source": "Authored from the Constitution of Nepal 2072, LGOA 2074, IGFA Act 2074, Census 2078, NPC/MoF documents, Survey Department",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV2-010",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Constitution (Parts 1–5)",
+   "level": 2,
+   "format": "statements",
+   "difficulty": "hard",
+   "question": "Consider the following statements:\nI. Part 4 of the Constitution deals with Directive Principles, Policies and Obligations of the State.\nII. Matters in Part 4 can be enforced through the courts.\nWhich of the statements given above is/are correct?",
+   "options": [
+    {
+     "id": "A1-CIV2-010_O1",
+     "text": "Both I and II"
+    },
+    {
+     "id": "A1-CIV2-010_O2",
+     "text": "II only"
+    },
+    {
+     "id": "A1-CIV2-010_O3",
+     "text": "Neither I nor II"
+    },
+    {
+     "id": "A1-CIV2-010_O4",
+     "text": "I only"
+    }
+   ],
+   "answer": 3,
+   "explanation": "Art. 55: Part 4 matters are not justiciable in any court.",
+   "source": "Authored from the Constitution of Nepal 2072, LGOA 2074, IGFA Act 2074, Census 2078, NPC/MoF documents, Survey Department",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV2-011",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Federal governance",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The provincial capital of Lumbini Province is:",
+   "options": [
+    {
+     "id": "A1-CIV2-011_O1",
+     "text": "Butwal"
+    },
+    {
+     "id": "A1-CIV2-011_O2",
+     "text": "Deukhuri (Dang)"
+    },
+    {
+     "id": "A1-CIV2-011_O3",
+     "text": "Bhairahawa"
+    },
+    {
+     "id": "A1-CIV2-011_O4",
+     "text": "Nepalgunj"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Capitals: Koshi—Biratnagar, Madhesh—Janakpur, Bagmati—Hetauda, Gandaki—Pokhara, Lumbini—Deukhuri, Karnali—Birendranagar, Sudurpashchim—Godawari (Kailali).",
+   "source": "Authored from the Constitution of Nepal 2072, LGOA 2074, IGFA Act 2074, Census 2078, NPC/MoF documents, Survey Department",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV2-012",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Federal governance",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The capital of Sudurpashchim Province is:",
+   "options": [
+    {
+     "id": "A1-CIV2-012_O1",
+     "text": "Mahendranagar"
+    },
+    {
+     "id": "A1-CIV2-012_O2",
+     "text": "Dhangadhi"
+    },
+    {
+     "id": "A1-CIV2-012_O3",
+     "text": "Godawari, Kailali"
+    },
+    {
+     "id": "A1-CIV2-012_O4",
+     "text": "Dipayal"
+    }
+   ],
+   "answer": 2,
+   "explanation": "The provincial assembly chose Godawari Municipality in Kailali.",
+   "source": "Authored from the Constitution of Nepal 2072, LGOA 2074, IGFA Act 2074, Census 2078, NPC/MoF documents, Survey Department",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV2-013",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Federal governance",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The province with the largest number of districts is:",
+   "options": [
+    {
+     "id": "A1-CIV2-013_O1",
+     "text": "Bagmati Province (13)"
+    },
+    {
+     "id": "A1-CIV2-013_O2",
+     "text": "Koshi Province (14)"
+    },
+    {
+     "id": "A1-CIV2-013_O3",
+     "text": "Gandaki Province (11)"
+    },
+    {
+     "id": "A1-CIV2-013_O4",
+     "text": "Lumbini Province (12)"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Koshi 14, Bagmati 13, Lumbini 12, Gandaki 11, Karnali 10, Sudurpashchim 9, Madhesh 8 = 77.",
+   "source": "Authored from the Constitution of Nepal 2072, LGOA 2074, IGFA Act 2074, Census 2078, NPC/MoF documents, Survey Department",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV2-014",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Federal governance",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The province with the fewest districts is:",
+   "options": [
+    {
+     "id": "A1-CIV2-014_O1",
+     "text": "Karnali Province"
+    },
+    {
+     "id": "A1-CIV2-014_O2",
+     "text": "Gandaki Province"
+    },
+    {
+     "id": "A1-CIV2-014_O3",
+     "text": "Sudurpashchim Province"
+    },
+    {
+     "id": "A1-CIV2-014_O4",
+     "text": "Madhesh Province"
+    }
+   ],
+   "answer": 3,
+   "explanation": "Madhesh Province has 8 districts.",
+   "source": "Authored from the Constitution of Nepal 2072, LGOA 2074, IGFA Act 2074, Census 2078, NPC/MoF documents, Survey Department",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV2-015",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Federal governance",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The total number of wards in the local levels of Nepal is:",
+   "options": [
+    {
+     "id": "A1-CIV2-015_O1",
+     "text": "6,553"
+    },
+    {
+     "id": "A1-CIV2-015_O2",
+     "text": "3,915"
+    },
+    {
+     "id": "A1-CIV2-015_O3",
+     "text": "6,743"
+    },
+    {
+     "id": "A1-CIV2-015_O4",
+     "text": "7,753"
+    }
+   ],
+   "answer": 2,
+   "explanation": "The 753 local levels are divided into 6,743 wards.",
+   "source": "Authored from the Constitution of Nepal 2072, LGOA 2074, IGFA Act 2074, Census 2078, NPC/MoF documents, Survey Department",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV2-016",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Federal governance",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The powers and functions of local levels are detailed mainly in the:",
+   "options": [
+    {
+     "id": "A1-CIV2-016_O1",
+     "text": "Good Governance Act, 2064"
+    },
+    {
+     "id": "A1-CIV2-016_O2",
+     "text": "Local Government Operation Act, 2074"
+    },
+    {
+     "id": "A1-CIV2-016_O3",
+     "text": "Civil Service Act, 2049"
+    },
+    {
+     "id": "A1-CIV2-016_O4",
+     "text": "Public Procurement Act, 2063"
+    }
+   ],
+   "answer": 1,
+   "explanation": "LGOA 2074 elaborates Schedule 8 powers and local government procedures.",
+   "source": "Authored from the Constitution of Nepal 2072, LGOA 2074, IGFA Act 2074, Census 2078, NPC/MoF documents, Survey Department",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV2-017",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Fiscal federalism",
+   "level": 2,
+   "format": "odd",
+   "difficulty": "hard",
+   "question": "Which of the following is NOT a type of fiscal transfer from the Federation to Provinces and Local levels?",
+   "options": [
+    {
+     "id": "A1-CIV2-017_O1",
+     "text": "Special grant"
+    },
+    {
+     "id": "A1-CIV2-017_O2",
+     "text": "Revenue surplus grant"
+    },
+    {
+     "id": "A1-CIV2-017_O3",
+     "text": "Fiscal equalisation grant"
+    },
+    {
+     "id": "A1-CIV2-017_O4",
+     "text": "Conditional grant"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Transfers are equalisation, conditional, complementary (matching) and special grants.",
+   "source": "Authored from the Constitution of Nepal 2072, LGOA 2074, IGFA Act 2074, Census 2078, NPC/MoF documents, Survey Department",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV2-018",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Fiscal federalism",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Fiscal transfers between the three levels of government are regulated by the:",
+   "options": [
+    {
+     "id": "A1-CIV2-018_O1",
+     "text": "Financial Procedures Act, 2055"
+    },
+    {
+     "id": "A1-CIV2-018_O2",
+     "text": "Intergovernmental Fiscal Arrangement Act, 2074"
+    },
+    {
+     "id": "A1-CIV2-018_O3",
+     "text": "Income Tax Act, 2058"
+    },
+    {
+     "id": "A1-CIV2-018_O4",
+     "text": "Local Government Operation Act only"
+    }
+   ],
+   "answer": 1,
+   "explanation": "The IGFA Act 2074 covers revenue sharing, grants and borrowing.",
+   "source": "Authored from the Constitution of Nepal 2072, LGOA 2074, IGFA Act 2074, Census 2078, NPC/MoF documents, Survey Department",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV2-019",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Civil service",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Civil Service Day (Nijamati Sewa Diwas) in Nepal is observed on:",
+   "options": [
+    {
+     "id": "A1-CIV2-019_O1",
+     "text": "1 Asar"
+    },
+    {
+     "id": "A1-CIV2-019_O2",
+     "text": "1 Shrawan"
+    },
+    {
+     "id": "A1-CIV2-019_O3",
+     "text": "22 Bhadra"
+    },
+    {
+     "id": "A1-CIV2-019_O4",
+     "text": "15 Jestha"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Civil Service Day is marked every year on 22 Bhadra, commemorating the start of the civil service law of 2013 BS.",
+   "source": "Authored from the Constitution of Nepal 2072, LGOA 2074, IGFA Act 2074, Census 2078, NPC/MoF documents, Survey Department",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV2-020",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Civil service",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The Public Service Commission of Nepal was established in:",
+   "options": [
+    {
+     "id": "A1-CIV2-020_O1",
+     "text": "2047 BS"
+    },
+    {
+     "id": "A1-CIV2-020_O2",
+     "text": "2008 BS"
+    },
+    {
+     "id": "A1-CIV2-020_O3",
+     "text": "2072 BS"
+    },
+    {
+     "id": "A1-CIV2-020_O4",
+     "text": "2015 BS"
+    }
+   ],
+   "answer": 1,
+   "explanation": "PSC was established on 1 Asar 2008 BS (1951).",
+   "source": "Authored from the Constitution of Nepal 2072, LGOA 2074, IGFA Act 2074, Census 2078, NPC/MoF documents, Survey Department",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV2-021",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Civil service",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "An Engineer in the Nepal Engineering Service at officer (7th) level is a:",
+   "options": [
+    {
+     "id": "A1-CIV2-021_O1",
+     "text": "non-gazetted first class employee"
+    },
+    {
+     "id": "A1-CIV2-021_O2",
+     "text": "gazetted second class officer"
+    },
+    {
+     "id": "A1-CIV2-021_O3",
+     "text": "gazetted third class officer"
+    },
+    {
+     "id": "A1-CIV2-021_O4",
+     "text": "classless employee"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Officer level (7th) corresponds to gazetted third class.",
+   "source": "Authored from the Constitution of Nepal 2072, LGOA 2074, IGFA Act 2074, Census 2078, NPC/MoF documents, Survey Department",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV2-022",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Public administration",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Transfer of authority and resources from the central government to elected local governments is called:",
+   "options": [
+    {
+     "id": "A1-CIV2-022_O1",
+     "text": "deconcentration"
+    },
+    {
+     "id": "A1-CIV2-022_O2",
+     "text": "delegation"
+    },
+    {
+     "id": "A1-CIV2-022_O3",
+     "text": "devolution"
+    },
+    {
+     "id": "A1-CIV2-022_O4",
+     "text": "privatisation"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Deconcentration moves work to field offices of the same government; delegation transfers authority to semi-autonomous bodies.",
+   "source": "Authored from the Constitution of Nepal 2072, LGOA 2074, IGFA Act 2074, Census 2078, NPC/MoF documents, Survey Department",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV2-023",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Public administration",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Shifting work from a ministry to its own district-level field offices, without transferring decision powers to elected bodies, is:",
+   "options": [
+    {
+     "id": "A1-CIV2-023_O1",
+     "text": "privatisation"
+    },
+    {
+     "id": "A1-CIV2-023_O2",
+     "text": "deregulation"
+    },
+    {
+     "id": "A1-CIV2-023_O3",
+     "text": "devolution"
+    },
+    {
+     "id": "A1-CIV2-023_O4",
+     "text": "deconcentration"
+    }
+   ],
+   "answer": 3,
+   "explanation": "Deconcentration is administrative decentralisation within the same government.",
+   "source": "Authored from the Constitution of Nepal 2072, LGOA 2074, IGFA Act 2074, Census 2078, NPC/MoF documents, Survey Department",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV2-024",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Good governance",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A public hearing (sarbajanik sunuwai) organised by a government office is mainly a tool for:",
+   "options": [
+    {
+     "id": "A1-CIV2-024_O1",
+     "text": "revenue collection"
+    },
+    {
+     "id": "A1-CIV2-024_O2",
+     "text": "budget approval by parliament"
+    },
+    {
+     "id": "A1-CIV2-024_O3",
+     "text": "staff promotion"
+    },
+    {
+     "id": "A1-CIV2-024_O4",
+     "text": "social accountability and transparency"
+    }
+   ],
+   "answer": 3,
+   "explanation": "Citizens can question officials about services and project spending.",
+   "source": "Authored from the Constitution of Nepal 2072, LGOA 2074, IGFA Act 2074, Census 2078, NPC/MoF documents, Survey Department",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV2-025",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Good governance",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The national e-governance and ICT roadmap launched by the Government of Nepal in 2019 is called:",
+   "options": [
+    {
+     "id": "A1-CIV2-025_O1",
+     "text": "e-Nepal Vision 2015"
+    },
+    {
+     "id": "A1-CIV2-025_O2",
+     "text": "Nepal IT Policy 2057"
+    },
+    {
+     "id": "A1-CIV2-025_O3",
+     "text": "Smart Nepal 2030"
+    },
+    {
+     "id": "A1-CIV2-025_O4",
+     "text": "Digital Nepal Framework"
+    }
+   ],
+   "answer": 3,
+   "explanation": "The Digital Nepal Framework identifies sectors and initiatives for digital transformation.",
+   "source": "Authored from the Constitution of Nepal 2072, LGOA 2074, IGFA Act 2074, Census 2078, NPC/MoF documents, Survey Department",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV2-026",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Good governance",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Citizens can register complaints against government services through the online/central grievance system known as:",
+   "options": [
+    {
+     "id": "A1-CIV2-026_O1",
+     "text": "Hello Sarkar"
+    },
+    {
+     "id": "A1-CIV2-026_O2",
+     "text": "Nagarik App only"
+    },
+    {
+     "id": "A1-CIV2-026_O3",
+     "text": "Lok Sewa Portal"
+    },
+    {
+     "id": "A1-CIV2-026_O4",
+     "text": "e-Bidding"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Hello Sarkar, under the Office of the Prime Minister and Council of Ministers, receives and forwards public grievances.",
+   "source": "Authored from the Constitution of Nepal 2072, LGOA 2074, IGFA Act 2074, Census 2078, NPC/MoF documents, Survey Department",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV2-027",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Management",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Delegation of authority in management means:",
+   "options": [
+    {
+     "id": "A1-CIV2-027_O1",
+     "text": "responsibility can be delegated, but authority cannot"
+    },
+    {
+     "id": "A1-CIV2-027_O2",
+     "text": "both authority and responsibility are completely transferred"
+    },
+    {
+     "id": "A1-CIV2-027_O3",
+     "text": "authority can be delegated, but ultimate responsibility cannot"
+    },
+    {
+     "id": "A1-CIV2-027_O4",
+     "text": "neither authority nor responsibility can be transferred"
+    }
+   ],
+   "answer": 2,
+   "explanation": "The superior remains accountable even after delegating authority.",
+   "source": "Authored from the Constitution of Nepal 2072, LGOA 2074, IGFA Act 2074, Census 2078, NPC/MoF documents, Survey Department",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV2-028",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Management",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "SWOT analysis examines an organisation's:",
+   "options": [
+    {
+     "id": "A1-CIV2-028_O1",
+     "text": "Strengths, Weaknesses, Opportunities and Threats"
+    },
+    {
+     "id": "A1-CIV2-028_O2",
+     "text": "Strategy, Work, Output and Time"
+    },
+    {
+     "id": "A1-CIV2-028_O3",
+     "text": "Systems, Workforce, Objectives and Targets"
+    },
+    {
+     "id": "A1-CIV2-028_O4",
+     "text": "Staff, Wages, Overheads and Taxes"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Strengths and weaknesses are internal; opportunities and threats are external.",
+   "source": "Authored from the Constitution of Nepal 2072, LGOA 2074, IGFA Act 2074, Census 2078, NPC/MoF documents, Survey Department",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV2-029",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Management",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A leadership style in which the leader takes decisions alone and expects obedience is:",
+   "options": [
+    {
+     "id": "A1-CIV2-029_O1",
+     "text": "participative"
+    },
+    {
+     "id": "A1-CIV2-029_O2",
+     "text": "democratic"
+    },
+    {
+     "id": "A1-CIV2-029_O3",
+     "text": "autocratic"
+    },
+    {
+     "id": "A1-CIV2-029_O4",
+     "text": "laissez-faire"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Democratic leaders consult; laissez-faire leaders leave decisions to the group.",
+   "source": "Authored from the Constitution of Nepal 2072, LGOA 2074, IGFA Act 2074, Census 2078, NPC/MoF documents, Survey Department",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV2-030",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Management",
+   "level": 2,
+   "format": "order",
+   "difficulty": "hard",
+   "question": "Kurt Lewin's three-step model of organisational change is:",
+   "options": [
+    {
+     "id": "A1-CIV2-030_O1",
+     "text": "unfreeze → change → refreeze"
+    },
+    {
+     "id": "A1-CIV2-030_O2",
+     "text": "input → process → output"
+    },
+    {
+     "id": "A1-CIV2-030_O3",
+     "text": "forming → storming → norming → performing"
+    },
+    {
+     "id": "A1-CIV2-030_O4",
+     "text": "plan → do → check → act"
+    }
+   ],
+   "answer": 0,
+   "explanation": "PDCA is Deming's cycle; forming–storming–norming–performing is Tuckman's model of team development.",
+   "source": "Authored from the Constitution of Nepal 2072, LGOA 2074, IGFA Act 2074, Census 2078, NPC/MoF documents, Survey Department",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV2-031",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Management",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Vroom's theory of motivation is known as:",
+   "options": [
+    {
+     "id": "A1-CIV2-031_O1",
+     "text": "Theory X and Theory Y"
+    },
+    {
+     "id": "A1-CIV2-031_O2",
+     "text": "need hierarchy theory"
+    },
+    {
+     "id": "A1-CIV2-031_O3",
+     "text": "expectancy theory"
+    },
+    {
+     "id": "A1-CIV2-031_O4",
+     "text": "two-factor theory"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Motivation = expectancy × instrumentality × valence.",
+   "source": "Authored from the Constitution of Nepal 2072, LGOA 2074, IGFA Act 2074, Census 2078, NPC/MoF documents, Survey Department",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV2-032",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Management",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Informal communication that spreads through personal relationships in an organisation is called:",
+   "options": [
+    {
+     "id": "A1-CIV2-032_O1",
+     "text": "scalar chain"
+    },
+    {
+     "id": "A1-CIV2-032_O2",
+     "text": "grapevine"
+    },
+    {
+     "id": "A1-CIV2-032_O3",
+     "text": "formal reporting"
+    },
+    {
+     "id": "A1-CIV2-032_O4",
+     "text": "chain of command"
+    }
+   ],
+   "answer": 1,
+   "explanation": "The grapevine is fast but can spread rumours.",
+   "source": "Authored from the Constitution of Nepal 2072, LGOA 2074, IGFA Act 2074, Census 2078, NPC/MoF documents, Survey Department",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV2-033",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Management",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Kaizen, a Japanese management concept, refers to:",
+   "options": [
+    {
+     "id": "A1-CIV2-033_O1",
+     "text": "just-in-time inventory"
+    },
+    {
+     "id": "A1-CIV2-033_O2",
+     "text": "continuous small improvements"
+    },
+    {
+     "id": "A1-CIV2-033_O3",
+     "text": "lifetime employment"
+    },
+    {
+     "id": "A1-CIV2-033_O4",
+     "text": "quality circles only"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Kaizen involves everyone in steady incremental improvement.",
+   "source": "Authored from the Constitution of Nepal 2072, LGOA 2074, IGFA Act 2074, Census 2078, NPC/MoF documents, Survey Department",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV2-034",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Management",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Routine, repetitive decisions handled by established rules and procedures are called:",
+   "options": [
+    {
+     "id": "A1-CIV2-034_O1",
+     "text": "non-programmed decisions"
+    },
+    {
+     "id": "A1-CIV2-034_O2",
+     "text": "strategic decisions"
+    },
+    {
+     "id": "A1-CIV2-034_O3",
+     "text": "crisis decisions"
+    },
+    {
+     "id": "A1-CIV2-034_O4",
+     "text": "programmed decisions"
+    }
+   ],
+   "answer": 3,
+   "explanation": "Non-programmed decisions deal with new, unstructured problems.",
+   "source": "Authored from the Constitution of Nepal 2072, LGOA 2074, IGFA Act 2074, Census 2078, NPC/MoF documents, Survey Department",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV2-035",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Budgeting",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The document published with the federal budget that details allocations by ministry and programme is popularly called the:",
+   "options": [
+    {
+     "id": "A1-CIV2-035_O1",
+     "text": "White Paper"
+    },
+    {
+     "id": "A1-CIV2-035_O2",
+     "text": "Blue Book"
+    },
+    {
+     "id": "A1-CIV2-035_O3",
+     "text": "Red Book"
+    },
+    {
+     "id": "A1-CIV2-035_O4",
+     "text": "Economic Survey"
+    }
+   ],
+   "answer": 2,
+   "explanation": "The Red Book (Rato Kitab) contains budget allocations. The Economic Survey reviews the economy before the budget.",
+   "source": "Authored from the Constitution of Nepal 2072, LGOA 2074, IGFA Act 2074, Census 2078, NPC/MoF documents, Survey Department",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV2-036",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Budgeting",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Government expenditure in Nepal's budget is classified mainly into:",
+   "options": [
+    {
+     "id": "A1-CIV2-036_O1",
+     "text": "fixed and variable expenditure"
+    },
+    {
+     "id": "A1-CIV2-036_O2",
+     "text": "recurrent, capital and financing expenditure"
+    },
+    {
+     "id": "A1-CIV2-036_O3",
+     "text": "operating and sinking fund expenditure"
+    },
+    {
+     "id": "A1-CIV2-036_O4",
+     "text": "direct and indirect expenditure"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Financing covers loan repayment and investments.",
+   "source": "Authored from the Constitution of Nepal 2072, LGOA 2074, IGFA Act 2074, Census 2078, NPC/MoF documents, Survey Department",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV2-037",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Accounting and audit",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "In Nepali government accounting, 'beruju' refers to:",
+   "options": [
+    {
+     "id": "A1-CIV2-037_O1",
+     "text": "audit irregularities or objections that remain to be settled"
+    },
+    {
+     "id": "A1-CIV2-037_O2",
+     "text": "advance payment to contractors"
+    },
+    {
+     "id": "A1-CIV2-037_O3",
+     "text": "unspent budget returned to treasury"
+    },
+    {
+     "id": "A1-CIV2-037_O4",
+     "text": "salary arrears"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Beruju is the amount or irregularity flagged by audit, to be regularised, recovered or settled.",
+   "source": "Authored from the Constitution of Nepal 2072, LGOA 2074, IGFA Act 2074, Census 2078, NPC/MoF documents, Survey Department",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV2-038",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Accounting and audit",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Internal audit of government offices in Nepal is conducted by offices under the:",
+   "options": [
+    {
+     "id": "A1-CIV2-038_O1",
+     "text": "Commission for the Investigation of Abuse of Authority"
+    },
+    {
+     "id": "A1-CIV2-038_O2",
+     "text": "Office of the Auditor General"
+    },
+    {
+     "id": "A1-CIV2-038_O3",
+     "text": "Financial Comptroller General Office"
+    },
+    {
+     "id": "A1-CIV2-038_O4",
+     "text": "National Vigilance Centre"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Internal audit is a treasury function under FCGO; final audit is by the Auditor General.",
+   "source": "Authored from the Constitution of Nepal 2072, LGOA 2074, IGFA Act 2074, Census 2078, NPC/MoF documents, Survey Department",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV2-039",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Economy",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The central bank of Nepal, responsible for monetary policy, was established in:",
+   "options": [
+    {
+     "id": "A1-CIV2-039_O1",
+     "text": "2022 BS"
+    },
+    {
+     "id": "A1-CIV2-039_O2",
+     "text": "2046 BS"
+    },
+    {
+     "id": "A1-CIV2-039_O3",
+     "text": "2013 BS"
+    },
+    {
+     "id": "A1-CIV2-039_O4",
+     "text": "2007 BS"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Nepal Rastra Bank was established on 14 Baisakh 2013 BS (1956).",
+   "source": "Authored from the Constitution of Nepal 2072, LGOA 2074, IGFA Act 2074, Census 2078, NPC/MoF documents, Survey Department",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV2-040",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Economy",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Value Added Tax (VAT) is an example of:",
+   "options": [
+    {
+     "id": "A1-CIV2-040_O1",
+     "text": "a non-tax revenue"
+    },
+    {
+     "id": "A1-CIV2-040_O2",
+     "text": "a direct tax"
+    },
+    {
+     "id": "A1-CIV2-040_O3",
+     "text": "an indirect tax"
+    },
+    {
+     "id": "A1-CIV2-040_O4",
+     "text": "a foreign grant"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Income tax is direct; VAT, customs and excise are indirect taxes.",
+   "source": "Authored from the Constitution of Nepal 2072, LGOA 2074, IGFA Act 2074, Census 2078, NPC/MoF documents, Survey Department",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV2-041",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Development",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The Sustainable Development Goals (SDGs) consist of:",
+   "options": [
+    {
+     "id": "A1-CIV2-041_O1",
+     "text": "10 goals and 100 targets"
+    },
+    {
+     "id": "A1-CIV2-041_O2",
+     "text": "8 goals to be achieved by 2015"
+    },
+    {
+     "id": "A1-CIV2-041_O3",
+     "text": "17 goals and 169 targets to be achieved by 2030"
+    },
+    {
+     "id": "A1-CIV2-041_O4",
+     "text": "17 goals to be achieved by 2045"
+    }
+   ],
+   "answer": 2,
+   "explanation": "The 2030 Agenda adopted in 2015 has 17 goals and 169 targets. The 8 MDGs ended in 2015.",
+   "source": "Authored from the Constitution of Nepal 2072, LGOA 2074, IGFA Act 2074, Census 2078, NPC/MoF documents, Survey Department",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV2-042",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Development",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Nepal's graduation from the Least Developed Country (LDC) category was scheduled by the UN for:",
+   "options": [
+    {
+     "id": "A1-CIV2-042_O1",
+     "text": "2030"
+    },
+    {
+     "id": "A1-CIV2-042_O2",
+     "text": "2026"
+    },
+    {
+     "id": "A1-CIV2-042_O3",
+     "text": "2035"
+    },
+    {
+     "id": "A1-CIV2-042_O4",
+     "text": "2022"
+    }
+   ],
+   "answer": 1,
+   "explanation": "The UN General Assembly approved Nepal's graduation with a five-year preparatory period ending in 2026.",
+   "source": "Authored from the Constitution of Nepal 2072, LGOA 2074, IGFA Act 2074, Census 2078, NPC/MoF documents, Survey Department",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV2-043",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Environment",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Under its long-term strategy, Nepal has committed to achieving net-zero carbon emissions by:",
+   "options": [
+    {
+     "id": "A1-CIV2-043_O1",
+     "text": "2045"
+    },
+    {
+     "id": "A1-CIV2-043_O2",
+     "text": "2030"
+    },
+    {
+     "id": "A1-CIV2-043_O3",
+     "text": "2070"
+    },
+    {
+     "id": "A1-CIV2-043_O4",
+     "text": "2050"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Nepal's Long-Term Strategy for Net-Zero Emissions (2021) targets 2045.",
+   "source": "Authored from the Constitution of Nepal 2072, LGOA 2074, IGFA Act 2074, Census 2078, NPC/MoF documents, Survey Department",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV2-044",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Environment",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The Paris Agreement (2015) aims to limit global temperature rise to:",
+   "options": [
+    {
+     "id": "A1-CIV2-044_O1",
+     "text": "below 0.5 °C"
+    },
+    {
+     "id": "A1-CIV2-044_O2",
+     "text": "below 4 °C"
+    },
+    {
+     "id": "A1-CIV2-044_O3",
+     "text": "well below 2 °C above pre-industrial levels, pursuing 1.5 °C"
+    },
+    {
+     "id": "A1-CIV2-044_O4",
+     "text": "below 3 °C"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Parties submit Nationally Determined Contributions (NDCs) to meet this goal.",
+   "source": "Authored from the Constitution of Nepal 2072, LGOA 2074, IGFA Act 2074, Census 2078, NPC/MoF documents, Survey Department",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV2-045",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Environment",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The first national park of Nepal is:",
+   "options": [
+    {
+     "id": "A1-CIV2-045_O1",
+     "text": "Rara National Park"
+    },
+    {
+     "id": "A1-CIV2-045_O2",
+     "text": "Chitwan National Park"
+    },
+    {
+     "id": "A1-CIV2-045_O3",
+     "text": "Langtang National Park"
+    },
+    {
+     "id": "A1-CIV2-045_O4",
+     "text": "Sagarmatha National Park"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Chitwan National Park was established in 2030 BS (1973).",
+   "source": "Authored from the Constitution of Nepal 2072, LGOA 2074, IGFA Act 2074, Census 2078, NPC/MoF documents, Survey Department",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV2-046",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Environment",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The first Ramsar (wetland) site of Nepal is:",
+   "options": [
+    {
+     "id": "A1-CIV2-046_O1",
+     "text": "Phewa Lake"
+    },
+    {
+     "id": "A1-CIV2-046_O2",
+     "text": "Ghodaghodi Lake"
+    },
+    {
+     "id": "A1-CIV2-046_O3",
+     "text": "Rara Lake"
+    },
+    {
+     "id": "A1-CIV2-046_O4",
+     "text": "Koshi Tappu"
+    }
+   ],
+   "answer": 3,
+   "explanation": "Koshi Tappu was listed in 1987; Nepal now has 10 Ramsar sites.",
+   "source": "Authored from the Constitution of Nepal 2072, LGOA 2074, IGFA Act 2074, Census 2078, NPC/MoF documents, Survey Department",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV2-047",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "International affairs",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The SAARC Secretariat is located in:",
+   "options": [
+    {
+     "id": "A1-CIV2-047_O1",
+     "text": "Kathmandu"
+    },
+    {
+     "id": "A1-CIV2-047_O2",
+     "text": "Colombo"
+    },
+    {
+     "id": "A1-CIV2-047_O3",
+     "text": "Dhaka"
+    },
+    {
+     "id": "A1-CIV2-047_O4",
+     "text": "New Delhi"
+    }
+   ],
+   "answer": 0,
+   "explanation": "SAARC was founded in Dhaka in 1985; its Secretariat was set up in Kathmandu in 1987.",
+   "source": "Authored from the Constitution of Nepal 2072, LGOA 2074, IGFA Act 2074, Census 2078, NPC/MoF documents, Survey Department",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV2-048",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "International affairs",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The BIMSTEC Secretariat is located in:",
+   "options": [
+    {
+     "id": "A1-CIV2-048_O1",
+     "text": "Dhaka"
+    },
+    {
+     "id": "A1-CIV2-048_O2",
+     "text": "Colombo"
+    },
+    {
+     "id": "A1-CIV2-048_O3",
+     "text": "Kathmandu"
+    },
+    {
+     "id": "A1-CIV2-048_O4",
+     "text": "Bangkok"
+    }
+   ],
+   "answer": 0,
+   "explanation": "BIMSTEC (1997, Bangkok Declaration) has 7 members; Nepal joined in 2004; its Secretariat is in Dhaka.",
+   "source": "Authored from the Constitution of Nepal 2072, LGOA 2074, IGFA Act 2074, Census 2078, NPC/MoF documents, Survey Department",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV2-049",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "International affairs",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The number of member states of SAARC is:",
+   "options": [
+    {
+     "id": "A1-CIV2-049_O1",
+     "text": "8"
+    },
+    {
+     "id": "A1-CIV2-049_O2",
+     "text": "9"
+    },
+    {
+     "id": "A1-CIV2-049_O3",
+     "text": "6"
+    },
+    {
+     "id": "A1-CIV2-049_O4",
+     "text": "7"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Afghanistan joined in 2007 as the eighth member.",
+   "source": "Authored from the Constitution of Nepal 2072, LGOA 2074, IGFA Act 2074, Census 2078, NPC/MoF documents, Survey Department",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV2-050",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "International affairs",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Nepal became a member of the United Nations in:",
+   "options": [
+    {
+     "id": "A1-CIV2-050_O1",
+     "text": "1955"
+    },
+    {
+     "id": "A1-CIV2-050_O2",
+     "text": "1971"
+    },
+    {
+     "id": "A1-CIV2-050_O3",
+     "text": "1961"
+    },
+    {
+     "id": "A1-CIV2-050_O4",
+     "text": "1945"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Nepal joined the UN on 14 December 1955.",
+   "source": "Authored from the Constitution of Nepal 2072, LGOA 2074, IGFA Act 2074, Census 2078, NPC/MoF documents, Survey Department",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV2-051",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "International affairs",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Nepal has served as a non-permanent member of the UN Security Council in:",
+   "options": [
+    {
+     "id": "A1-CIV2-051_O1",
+     "text": "1955–56 only"
+    },
+    {
+     "id": "A1-CIV2-051_O2",
+     "text": "1975–76 and 2015–16"
+    },
+    {
+     "id": "A1-CIV2-051_O3",
+     "text": "2005–06"
+    },
+    {
+     "id": "A1-CIV2-051_O4",
+     "text": "1969–70 and 1988–89"
+    }
+   ],
+   "answer": 3,
+   "explanation": "Nepal was elected twice to the Security Council.",
+   "source": "Authored from the Constitution of Nepal 2072, LGOA 2074, IGFA Act 2074, Census 2078, NPC/MoF documents, Survey Department",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV2-052",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "International affairs",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Nepal's participation in UN peacekeeping missions began in:",
+   "options": [
+    {
+     "id": "A1-CIV2-052_O1",
+     "text": "1958"
+    },
+    {
+     "id": "A1-CIV2-052_O2",
+     "text": "2005"
+    },
+    {
+     "id": "A1-CIV2-052_O3",
+     "text": "1990"
+    },
+    {
+     "id": "A1-CIV2-052_O4",
+     "text": "1974"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Nepal first contributed to the UN Observation Group in Lebanon (UNOGIL) in 1958.",
+   "source": "Authored from the Constitution of Nepal 2072, LGOA 2074, IGFA Act 2074, Census 2078, NPC/MoF documents, Survey Department",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV2-053",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Modern history",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The first hydropower plant of Nepal, Pharping, was commissioned in:",
+   "options": [
+    {
+     "id": "A1-CIV2-053_O1",
+     "text": "1968 BS (1911 AD)"
+    },
+    {
+     "id": "A1-CIV2-053_O2",
+     "text": "2013 BS"
+    },
+    {
+     "id": "A1-CIV2-053_O3",
+     "text": "1990 BS"
+    },
+    {
+     "id": "A1-CIV2-053_O4",
+     "text": "2023 BS"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Pharping Hydropower Station (500 kW) was among the first in South Asia.",
+   "source": "Authored from the Constitution of Nepal 2072, LGOA 2074, IGFA Act 2074, Census 2078, NPC/MoF documents, Survey Department",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV2-054",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Modern history",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Nepal's first elected Prime Minister after the general election of 2015 BS was:",
+   "options": [
+    {
+     "id": "A1-CIV2-054_O1",
+     "text": "Matrika Prasad Koirala"
+    },
+    {
+     "id": "A1-CIV2-054_O2",
+     "text": "Mohan Shumsher"
+    },
+    {
+     "id": "A1-CIV2-054_O3",
+     "text": "Tanka Prasad Acharya"
+    },
+    {
+     "id": "A1-CIV2-054_O4",
+     "text": "B. P. Koirala"
+    }
+   ],
+   "answer": 3,
+   "explanation": "B. P. Koirala's Nepali Congress won the 2015 BS election; he became PM in 2016 BS.",
+   "source": "Authored from the Constitution of Nepal 2072, LGOA 2074, IGFA Act 2074, Census 2078, NPC/MoF documents, Survey Department",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV2-055",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Modern history",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The Institute of Engineering under Tribhuvan University was established in:",
+   "options": [
+    {
+     "id": "A1-CIV2-055_O1",
+     "text": "2029 BS"
+    },
+    {
+     "id": "A1-CIV2-055_O2",
+     "text": "2055 BS"
+    },
+    {
+     "id": "A1-CIV2-055_O3",
+     "text": "2016 BS"
+    },
+    {
+     "id": "A1-CIV2-055_O4",
+     "text": "2045 BS"
+    }
+   ],
+   "answer": 0,
+   "explanation": "IOE was established in 2029 BS (1972); TU itself in 2016 BS (1959).",
+   "source": "Authored from the Constitution of Nepal 2072, LGOA 2074, IGFA Act 2074, Census 2078, NPC/MoF documents, Survey Department",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV2-056",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Infrastructure",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The largest hydropower project of Nepal in operation, with an installed capacity of 456 MW, is:",
+   "options": [
+    {
+     "id": "A1-CIV2-056_O1",
+     "text": "Kulekhani I"
+    },
+    {
+     "id": "A1-CIV2-056_O2",
+     "text": "Kaligandaki A"
+    },
+    {
+     "id": "A1-CIV2-056_O3",
+     "text": "Upper Tamakoshi"
+    },
+    {
+     "id": "A1-CIV2-056_O4",
+     "text": "Middle Marsyangdi"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Upper Tamakoshi (Dolakha) was commissioned in 2021. Kaligandaki A is 144 MW.",
+   "source": "Authored from the Constitution of Nepal 2072, LGOA 2074, IGFA Act 2074, Census 2078, NPC/MoF documents, Survey Department",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV2-057",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Infrastructure",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The first storage (reservoir)-type hydropower project of Nepal is:",
+   "options": [
+    {
+     "id": "A1-CIV2-057_O1",
+     "text": "Kulekhani I"
+    },
+    {
+     "id": "A1-CIV2-057_O2",
+     "text": "Kaligandaki A"
+    },
+    {
+     "id": "A1-CIV2-057_O3",
+     "text": "Marsyangdi"
+    },
+    {
+     "id": "A1-CIV2-057_O4",
+     "text": "Upper Tamakoshi"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Kulekhani I (60 MW, Makwanpur) uses the Indra Sarobar reservoir.",
+   "source": "Authored from the Constitution of Nepal 2072, LGOA 2074, IGFA Act 2074, Census 2078, NPC/MoF documents, Survey Department",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV2-058",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Infrastructure",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The first highway linking Kathmandu with the Terai, built in the 1950s, is the:",
+   "options": [
+    {
+     "id": "A1-CIV2-058_O1",
+     "text": "Araniko Highway"
+    },
+    {
+     "id": "A1-CIV2-058_O2",
+     "text": "Tribhuvan Rajpath"
+    },
+    {
+     "id": "A1-CIV2-058_O3",
+     "text": "Mahendra Highway"
+    },
+    {
+     "id": "A1-CIV2-058_O4",
+     "text": "Prithvi Highway"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Tribhuvan Rajpath (Kathmandu–Hetauda–Birgunj route) opened in 2013 BS.",
+   "source": "Authored from the Constitution of Nepal 2072, LGOA 2074, IGFA Act 2074, Census 2078, NPC/MoF documents, Survey Department",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV2-059",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Geography of Nepal",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The total area of Nepal according to the revised official map of 2077 BS is:",
+   "options": [
+    {
+     "id": "A1-CIV2-059_O1",
+     "text": "140,800 sq km"
+    },
+    {
+     "id": "A1-CIV2-059_O2",
+     "text": "154,000 sq km"
+    },
+    {
+     "id": "A1-CIV2-059_O3",
+     "text": "147,181 sq km"
+    },
+    {
+     "id": "A1-CIV2-059_O4",
+     "text": "147,516 sq km"
+    }
+   ],
+   "answer": 3,
+   "explanation": "The 2020 map including Limpiyadhura, Lipulekh and Kalapani added 335 sq km to the earlier 147,181 sq km.",
+   "source": "Authored from the Constitution of Nepal 2072, LGOA 2074, IGFA Act 2074, Census 2078, NPC/MoF documents, Survey Department",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV2-060",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Geography of Nepal",
+   "level": 2,
+   "format": "order",
+   "difficulty": "hard",
+   "question": "Arrange the physiographic regions of Nepal from south to north: 1. Siwalik (Churia) 2. Terai 3. High Himal 4. Middle Mountains (Mahabharat and midlands)",
+   "options": [
+    {
+     "id": "A1-CIV2-060_O1",
+     "text": "2 → 4 → 1 → 3"
+    },
+    {
+     "id": "A1-CIV2-060_O2",
+     "text": "1 → 2 → 4 → 3"
+    },
+    {
+     "id": "A1-CIV2-060_O3",
+     "text": "4 → 1 → 2 → 3"
+    },
+    {
+     "id": "A1-CIV2-060_O4",
+     "text": "2 → 1 → 4 → 3"
+    }
+   ],
+   "answer": 3,
+   "explanation": "Terai → Siwalik → Middle Mountains → High Mountains → High Himal.",
+   "source": "Authored from the Constitution of Nepal 2072, LGOA 2074, IGFA Act 2074, Census 2078, NPC/MoF documents, Survey Department",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV2-061",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Geography of Nepal",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The longest river of Nepal is the:",
+   "options": [
+    {
+     "id": "A1-CIV2-061_O1",
+     "text": "Gandaki"
+    },
+    {
+     "id": "A1-CIV2-061_O2",
+     "text": "Karnali"
+    },
+    {
+     "id": "A1-CIV2-061_O3",
+     "text": "Koshi"
+    },
+    {
+     "id": "A1-CIV2-061_O4",
+     "text": "Bagmati"
+    }
+   ],
+   "answer": 1,
+   "explanation": "The Karnali flows about 507 km within Nepal.",
+   "source": "Authored from the Constitution of Nepal 2072, LGOA 2074, IGFA Act 2074, Census 2078, NPC/MoF documents, Survey Department",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV2-062",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Geography of Nepal",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The deepest lake of Nepal is:",
+   "options": [
+    {
+     "id": "A1-CIV2-062_O1",
+     "text": "Phewa"
+    },
+    {
+     "id": "A1-CIV2-062_O2",
+     "text": "Tilicho"
+    },
+    {
+     "id": "A1-CIV2-062_O3",
+     "text": "Rara"
+    },
+    {
+     "id": "A1-CIV2-062_O4",
+     "text": "Shey Phoksundo"
+    }
+   ],
+   "answer": 3,
+   "explanation": "Phoksundo (Dolpa) is the deepest; Rara (Mugu) is the largest.",
+   "source": "Authored from the Constitution of Nepal 2072, LGOA 2074, IGFA Act 2074, Census 2078, NPC/MoF documents, Survey Department",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV2-063",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Demography",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "According to Census 2078, the share of Nepal's population living in the Terai is about:",
+   "options": [
+    {
+     "id": "A1-CIV2-063_O1",
+     "text": "53.6%"
+    },
+    {
+     "id": "A1-CIV2-063_O2",
+     "text": "6.1%"
+    },
+    {
+     "id": "A1-CIV2-063_O3",
+     "text": "70%"
+    },
+    {
+     "id": "A1-CIV2-063_O4",
+     "text": "40.3%"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Terai ≈ 53.6%, Hill ≈ 40.3%, Mountain ≈ 6.1%.",
+   "source": "Authored from the Constitution of Nepal 2072, LGOA 2074, IGFA Act 2074, Census 2078, NPC/MoF documents, Survey Department",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV2-064",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Demography",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "According to Census 2078, the literacy rate (5 years and above) of Nepal is about:",
+   "options": [
+    {
+     "id": "A1-CIV2-064_O1",
+     "text": "85.5%"
+    },
+    {
+     "id": "A1-CIV2-064_O2",
+     "text": "76.2%"
+    },
+    {
+     "id": "A1-CIV2-064_O3",
+     "text": "54.1%"
+    },
+    {
+     "id": "A1-CIV2-064_O4",
+     "text": "65.9%"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Census 2068: 65.9%; Census 2078: 76.2%.",
+   "source": "Authored from the Constitution of Nepal 2072, LGOA 2074, IGFA Act 2074, Census 2078, NPC/MoF documents, Survey Department",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV2-065",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Natural resources",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Which mineral is the main raw material for the cement industry, found in many districts of Nepal?",
+   "options": [
+    {
+     "id": "A1-CIV2-065_O1",
+     "text": "Mica"
+    },
+    {
+     "id": "A1-CIV2-065_O2",
+     "text": "Copper ore"
+    },
+    {
+     "id": "A1-CIV2-065_O3",
+     "text": "Magnesite only"
+    },
+    {
+     "id": "A1-CIV2-065_O4",
+     "text": "Limestone"
+    }
+   ],
+   "answer": 3,
+   "explanation": "Limestone is quarried for cement in Udayapur, Makwanpur, Dang, Palpa and other districts.",
+   "source": "Authored from the Constitution of Nepal 2072, LGOA 2074, IGFA Act 2074, Census 2078, NPC/MoF documents, Survey Department",
+   "status": "generated"
+  },
+  {
+   "id": "A1-CIV2-066",
+   "unit": "A1",
+   "part": "A",
+   "subject": "General Awareness and Contemporary Issues",
+   "topic": "Geography of Nepal",
+   "level": 2,
+   "format": "statements",
+   "difficulty": "hard",
+   "question": "Consider the following statements:\nI. The Hill (mid-mountain) belt covers the largest share of Nepal's area.\nII. The Terai belt has the largest share of Nepal's population.\nWhich of the statements given above is/are correct?",
+   "options": [
+    {
+     "id": "A1-CIV2-066_O1",
+     "text": "I only"
+    },
+    {
+     "id": "A1-CIV2-066_O2",
+     "text": "Neither I nor II"
+    },
+    {
+     "id": "A1-CIV2-066_O3",
+     "text": "II only"
+    },
+    {
+     "id": "A1-CIV2-066_O4",
+     "text": "Both I and II"
+    }
+   ],
+   "answer": 3,
+   "explanation": "By area: Mountain about 35%, Hill about 42%, Terai about 23%. By population, the Terai is the largest (about 53.6%).",
+   "source": "Authored from the Constitution of Nepal 2072, LGOA 2074, IGFA Act 2074, Census 2078, NPC/MoF documents, Survey Department",
+   "status": "generated"
+  }
+ ]
+}

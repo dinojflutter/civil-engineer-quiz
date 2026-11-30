@@ -21,7 +21,9 @@ from qlib import DATA, SYLLABUS, UNITS, dump_json, iter_content, load_stimuli
 
 PUBLISH = {"verified", "reviewed", "generated", "legacy"}
 SEED = 2081
-TOPIC_CAP = 2  # max questions from one topic per unit in a paper
+TOPIC_CAP = 2
+CIV_PREFIX = "A1-CIV"   # civil-syllabus GA items (Civil Service Act, management, budget, plan, governance)
+CIV_PER_PAPER = 10      # of the 25 A1 questions in each mock  # max questions from one topic per unit in a paper
 # Questions are published in English + Nepali; answer options and explanations in English only.
 ANSWERS_ENGLISH_ONLY = True
 # Site shows questions in English only (Nepali text stays in content/ for possible later use).
@@ -67,6 +69,9 @@ def build_mocks(by_unit, n_mocks, rng):
     for code, qs in by_unit.items():
         if code == "C3.1":
             continue
+        if code == "A1":  # civil-service / management / budget / plan items written for this syllabus
+            pools[("A1", "civ")] = Pool([q for q in qs if q["id"].startswith(CIV_PREFIX)], rng)
+            qs = [q for q in qs if not q["id"].startswith(CIV_PREFIX)]
         if UNITS[code]["part"] == "A":
             pools[(code, 1)] = Pool([q for q in qs if q["level"] == 1], rng)
             pools[(code, 2)] = Pool([q for q in qs if q["level"] == 2], rng)
@@ -88,16 +93,18 @@ def build_mocks(by_unit, n_mocks, rng):
                 used.update(q["id"] for q in got)
             elif u["part"] == "A":
                 topics = collections.Counter()
+                got = pools[("A1", "civ")].take(CIV_PER_PAPER, used, topics) if code == "A1" else []
+                need -= len(got)
                 l2 = round(need * 0.4)
-                got = pools[(code, 2)].take(l2, used, topics)
-                got += pools[(code, 1)].take(need - len(got), used, topics)
-                if len(got) < need:
-                    got += pools[(code, 0)].take(need - len(got), used, topics)
+                got += pools[(code, 2)].take(l2, used, topics)
+                got += pools[(code, 1)].take(u["perPaper"] - len(got), used, topics)
+                if len(got) < u["perPaper"]:
+                    got += pools[(code, 0)].take(u["perPaper"] - len(got), used, topics)
             else:
                 got = pools[(code, 0)].take(need, used, collections.Counter())
             paper += got
-            if len(got) < need:
-                short.append((u["part"], need - len(got)))
+            if len(got) < u["perPaper"]:
+                short.append((u["part"], u["perPaper"] - len(got)))
         # fill shortfalls from the same part so each part keeps its official size
         for part, missing in short:
             extra = [q for c, qs in by_unit.items() if UNITS[c]["part"] == part for q in qs if q["id"] not in used]
