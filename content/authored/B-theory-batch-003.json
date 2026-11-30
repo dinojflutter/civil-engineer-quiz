@@ -1,0 +1,4691 @@
+{
+ "source": "authoring/technical_batch3.py",
+ "questions": [
+  {
+   "id": "B10-T3-001",
+   "unit": "B10",
+   "part": "B",
+   "subject": "Professional Practices",
+   "topic": "Contract law",
+   "level": 2,
+   "format": "odd",
+   "difficulty": "hard",
+   "question": "Which of the following is NOT an essential element of a valid contract?",
+   "options": [
+    {
+     "id": "B10-T3-001_O1",
+     "text": "Offer and acceptance"
+    },
+    {
+     "id": "B10-T3-001_O2",
+     "text": "Registration of the contract with the Nepal Engineering Council"
+    },
+    {
+     "id": "B10-T3-001_O3",
+     "text": "Free consent of competent parties"
+    },
+    {
+     "id": "B10-T3-001_O4",
+     "text": "Lawful consideration and object"
+    }
+   ],
+   "answer": 1,
+   "explanation": "A valid contract needs offer and acceptance, consideration, competent parties, free consent and a lawful object. NEC registration is irrelevant.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B10-T3-002",
+   "unit": "B10",
+   "part": "B",
+   "subject": "Professional Practices",
+   "topic": "Contract law",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "In Nepal, general law on contracts is now contained in the:",
+   "options": [
+    {
+     "id": "B10-T3-002_O1",
+     "text": "Contract Act, 2056 only"
+    },
+    {
+     "id": "B10-T3-002_O2",
+     "text": "Public Procurement Act, 2063 only"
+    },
+    {
+     "id": "B10-T3-002_O3",
+     "text": "National Civil (Code) Act, 2074"
+    },
+    {
+     "id": "B10-T3-002_O4",
+     "text": "Company Act, 2063"
+    }
+   ],
+   "answer": 2,
+   "explanation": "The Muluki Civil Code 2074 incorporated and replaced the Contract Act 2056. Public procurement has its own Act.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B10-T3-003",
+   "unit": "B10",
+   "part": "B",
+   "subject": "Professional Practices",
+   "topic": "Contract law",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A contract entered into under coercion or undue influence is:",
+   "options": [
+    {
+     "id": "B10-T3-003_O1",
+     "text": "voidable at the option of the affected party"
+    },
+    {
+     "id": "B10-T3-003_O2",
+     "text": "void from the beginning in all cases"
+    },
+    {
+     "id": "B10-T3-003_O3",
+     "text": "automatically converted into a lump-sum contract"
+    },
+    {
+     "id": "B10-T3-003_O4",
+     "text": "valid and enforceable by both parties"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Lack of free consent makes a contract voidable. A contract with an unlawful object is void.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B10-T3-004",
+   "unit": "B10",
+   "part": "B",
+   "subject": "Professional Practices",
+   "topic": "Consultancy procurement",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The most commonly used method for selecting engineering consultants, which considers both technical quality and price, is:",
+   "options": [
+    {
+     "id": "B10-T3-004_O1",
+     "text": "Quality and Cost Based Selection (QCBS)"
+    },
+    {
+     "id": "B10-T3-004_O2",
+     "text": "Least Cost Selection only"
+    },
+    {
+     "id": "B10-T3-004_O3",
+     "text": "Direct purchase"
+    },
+    {
+     "id": "B10-T3-004_O4",
+     "text": "Sealed quotation"
+    }
+   ],
+   "answer": 0,
+   "explanation": "QCBS uses a weighted combination of technical and financial scores. QBS uses quality alone.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B10-T3-005",
+   "unit": "B10",
+   "part": "B",
+   "subject": "Professional Practices",
+   "topic": "Consultancy procurement",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "For consultancy services, a public entity usually first invites an Expression of Interest (EOI) in order to:",
+   "options": [
+    {
+     "id": "B10-T3-005_O1",
+     "text": "prepare a shortlist of qualified consultants who will receive the Request for Proposal"
+    },
+    {
+     "id": "B10-T3-005_O2",
+     "text": "award the contract directly"
+    },
+    {
+     "id": "B10-T3-005_O3",
+     "text": "evaluate financial proposals"
+    },
+    {
+     "id": "B10-T3-005_O4",
+     "text": "fix the consultant's fee"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Shortlisted firms receive the RFP and submit technical and financial proposals.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B10-T3-006",
+   "unit": "B10",
+   "part": "B",
+   "subject": "Professional Practices",
+   "topic": "Procurement",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Bid security submitted by a bidder may be forfeited if the bidder:",
+   "options": [
+    {
+     "id": "B10-T3-006_O1",
+     "text": "withdraws the bid during its validity period"
+    },
+    {
+     "id": "B10-T3-006_O2",
+     "text": "submits a bid lower than the cost estimate"
+    },
+    {
+     "id": "B10-T3-006_O3",
+     "text": "loses in evaluation"
+    },
+    {
+     "id": "B10-T3-006_O4",
+     "text": "asks for clarification before the deadline"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Bid security protects the employer against withdrawal or failure to sign the contract or furnish performance security.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B10-T3-007",
+   "unit": "B10",
+   "part": "B",
+   "subject": "Professional Practices",
+   "topic": "Procurement",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A firm found guilty of fraud or corruption in public procurement in Nepal may be blacklisted, debarring it from public procurement. The blacklist is maintained by the:",
+   "options": [
+    {
+     "id": "B10-T3-007_O1",
+     "text": "Public Procurement Monitoring Office"
+    },
+    {
+     "id": "B10-T3-007_O2",
+     "text": "Federation of Contractors' Associations"
+    },
+    {
+     "id": "B10-T3-007_O3",
+     "text": "Department of Industry"
+    },
+    {
+     "id": "B10-T3-007_O4",
+     "text": "Nepal Engineering Council"
+    }
+   ],
+   "answer": 0,
+   "explanation": "PPMO publishes the list of debarred firms and individuals.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B10-T3-008",
+   "unit": "B10",
+   "part": "B",
+   "subject": "Professional Practices",
+   "topic": "Procurement",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "In a two-envelope bidding system, the financial envelope is opened:",
+   "options": [
+    {
+     "id": "B10-T3-008_O1",
+     "text": "for all bidders at the same time as the technical envelope"
+    },
+    {
+     "id": "B10-T3-008_O2",
+     "text": "only after contract signing"
+    },
+    {
+     "id": "B10-T3-008_O3",
+     "text": "only for bidders whose technical proposals are found responsive"
+    },
+    {
+     "id": "B10-T3-008_O4",
+     "text": "before the technical envelope"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Technical evaluation is completed first; financial proposals of qualified bidders are then opened.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B10-T3-009",
+   "unit": "B10",
+   "part": "B",
+   "subject": "Professional Practices",
+   "topic": "PPP",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "In a Build–Own–Operate–Transfer (BOOT) project, the private party:",
+   "options": [
+    {
+     "id": "B10-T3-009_O1",
+     "text": "only operates a government-built facility"
+    },
+    {
+     "id": "B10-T3-009_O2",
+     "text": "only builds and immediately transfers the facility"
+    },
+    {
+     "id": "B10-T3-009_O3",
+     "text": "builds, owns and operates the facility for a concession period and then transfers it to the government"
+    },
+    {
+     "id": "B10-T3-009_O4",
+     "text": "owns the facility permanently"
+    }
+   ],
+   "answer": 2,
+   "explanation": "BOOT is common for hydropower and infrastructure PPPs, governed in Nepal by the Public–Private Partnership and Investment Act 2075.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B10-T3-010",
+   "unit": "B10",
+   "part": "B",
+   "subject": "Professional Practices",
+   "topic": "Insurance",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Insurance that protects a design engineer against claims arising from errors or negligence in professional services is:",
+   "options": [
+    {
+     "id": "B10-T3-010_O1",
+     "text": "workers' compensation insurance"
+    },
+    {
+     "id": "B10-T3-010_O2",
+     "text": "professional indemnity insurance"
+    },
+    {
+     "id": "B10-T3-010_O3",
+     "text": "contractor's all-risk insurance"
+    },
+    {
+     "id": "B10-T3-010_O4",
+     "text": "third-party motor insurance"
+    }
+   ],
+   "answer": 1,
+   "explanation": "PI insurance covers professional negligence claims. CAR insurance covers the works during construction.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B10-T3-011",
+   "unit": "B10",
+   "part": "B",
+   "subject": "Professional Practices",
+   "topic": "Law and liability",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Negligence, in professional liability, requires that the engineer:",
+   "options": [
+    {
+     "id": "B10-T3-011_O1",
+     "text": "was not registered with NEC"
+    },
+    {
+     "id": "B10-T3-011_O2",
+     "text": "owed a duty of care, breached it, and the breach caused damage"
+    },
+    {
+     "id": "B10-T3-011_O3",
+     "text": "worked beyond office hours"
+    },
+    {
+     "id": "B10-T3-011_O4",
+     "text": "made any mistake, even without damage"
+    }
+   ],
+   "answer": 1,
+   "explanation": "All three elements (duty, breach, resulting damage) must be shown.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B10-T3-012",
+   "unit": "B10",
+   "part": "B",
+   "subject": "Professional Practices",
+   "topic": "Land",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Private land required for a public road in Nepal is acquired, with compensation, under the:",
+   "options": [
+    {
+     "id": "B10-T3-012_O1",
+     "text": "Forest Act, 2076"
+    },
+    {
+     "id": "B10-T3-012_O2",
+     "text": "Land Revenue Act, 2034 only"
+    },
+    {
+     "id": "B10-T3-012_O3",
+     "text": "Building Act, 2055"
+    },
+    {
+     "id": "B10-T3-012_O4",
+     "text": "Land Acquisition Act, 2034"
+    }
+   ],
+   "answer": 3,
+   "explanation": "The Land Acquisition Act 2034 governs acquisition for public purposes and compensation.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B10-T3-013",
+   "unit": "B10",
+   "part": "B",
+   "subject": "Professional Practices",
+   "topic": "Disaster",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The Act establishing the National Disaster Risk Reduction and Management Authority in Nepal is the:",
+   "options": [
+    {
+     "id": "B10-T3-013_O1",
+     "text": "Building Act, 2055"
+    },
+    {
+     "id": "B10-T3-013_O2",
+     "text": "Natural Calamity Relief Act, 2039 only"
+    },
+    {
+     "id": "B10-T3-013_O3",
+     "text": "Environment Protection Act, 2076"
+    },
+    {
+     "id": "B10-T3-013_O4",
+     "text": "Disaster Risk Reduction and Management Act, 2074"
+    }
+   ],
+   "answer": 3,
+   "explanation": "The DRRM Act 2074 replaced the Natural Calamity (Relief) Act 2039.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B10-T3-014",
+   "unit": "B10",
+   "part": "B",
+   "subject": "Professional Practices",
+   "topic": "Workplace",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The Act that deals with preventing sexual harassment at the workplace in Nepal is the:",
+   "options": [
+    {
+     "id": "B10-T3-014_O1",
+     "text": "Domestic Violence Act, 2066"
+    },
+    {
+     "id": "B10-T3-014_O2",
+     "text": "Labour Act, 2074 only"
+    },
+    {
+     "id": "B10-T3-014_O3",
+     "text": "Civil Service Act, 2049 only"
+    },
+    {
+     "id": "B10-T3-014_O4",
+     "text": "Sexual Harassment at Workplace (Prevention) Act, 2071"
+    }
+   ],
+   "answer": 3,
+   "explanation": "Employers must take measures to prevent workplace harassment and provide complaint handling.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B10-T3-015",
+   "unit": "B10",
+   "part": "B",
+   "subject": "Professional Practices",
+   "topic": "Labour",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Under Nepal's child labour law, employing a child below the age of ___ as a worker is prohibited.",
+   "options": [
+    {
+     "id": "B10-T3-015_O1",
+     "text": "10 years"
+    },
+    {
+     "id": "B10-T3-015_O2",
+     "text": "18 years in all work"
+    },
+    {
+     "id": "B10-T3-015_O3",
+     "text": "12 years"
+    },
+    {
+     "id": "B10-T3-015_O4",
+     "text": "14 years"
+    }
+   ],
+   "answer": 3,
+   "explanation": "The Child Labour (Prohibition and Regulation) Act 2056 prohibits employing children below 14; children below 16 cannot be engaged in hazardous work.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B10-T3-016",
+   "unit": "B10",
+   "part": "B",
+   "subject": "Professional Practices",
+   "topic": "Intellectual property",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "In Nepal, patents, industrial designs and trademarks are registered under the:",
+   "options": [
+    {
+     "id": "B10-T3-016_O1",
+     "text": "Copyright Act, 2059"
+    },
+    {
+     "id": "B10-T3-016_O2",
+     "text": "Industrial Enterprises Act, 2076"
+    },
+    {
+     "id": "B10-T3-016_O3",
+     "text": "Company Act, 2063"
+    },
+    {
+     "id": "B10-T3-016_O4",
+     "text": "Patent, Design and Trademark Act, 2022"
+    }
+   ],
+   "answer": 3,
+   "explanation": "Copyright (e.g. for drawings and reports) is governed separately by the Copyright Act 2059.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B10-T3-017",
+   "unit": "B10",
+   "part": "B",
+   "subject": "Professional Practices",
+   "topic": "Ethics",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "An engineer should sign and seal only those drawings and documents that:",
+   "options": [
+    {
+     "id": "B10-T3-017_O1",
+     "text": "are requested by the client"
+    },
+    {
+     "id": "B10-T3-017_O2",
+     "text": "were prepared by the engineer or under the engineer's direct supervision"
+    },
+    {
+     "id": "B10-T3-017_O3",
+     "text": "will not be inspected"
+    },
+    {
+     "id": "B10-T3-017_O4",
+     "text": "are prepared by any registered engineer"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Signing someone else's unchecked work (plan stamping) is unethical and transfers liability without control.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B10-T3-018",
+   "unit": "B10",
+   "part": "B",
+   "subject": "Professional Practices",
+   "topic": "Ethics",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Accepting expensive gifts from a contractor whose work an engineer is supervising is:",
+   "options": [
+    {
+     "id": "B10-T3-018_O1",
+     "text": "required by courtesy"
+    },
+    {
+     "id": "B10-T3-018_O2",
+     "text": "unethical, as it creates a conflict of interest"
+    },
+    {
+     "id": "B10-T3-018_O3",
+     "text": "acceptable during festivals"
+    },
+    {
+     "id": "B10-T3-018_O4",
+     "text": "acceptable if the work is finished"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Gifts can compromise objectivity in measurement, quality checks and payment approval.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B10-T3-019",
+   "unit": "B10",
+   "part": "B",
+   "subject": "Professional Practices",
+   "topic": "Ethics",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The main purpose of Continuing Professional Development (CPD) for engineers is to:",
+   "options": [
+    {
+     "id": "B10-T3-019_O1",
+     "text": "obtain a trade licence"
+    },
+    {
+     "id": "B10-T3-019_O2",
+     "text": "increase salary automatically"
+    },
+    {
+     "id": "B10-T3-019_O3",
+     "text": "maintain and improve professional competence throughout the career"
+    },
+    {
+     "id": "B10-T3-019_O4",
+     "text": "replace academic degrees"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Codes of ethics require engineers to keep their knowledge up to date.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B10-T3-020",
+   "unit": "B10",
+   "part": "B",
+   "subject": "Professional Practices",
+   "topic": "Environment",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "In the EIA process in Nepal, a public hearing in the project-affected area is held to:",
+   "options": [
+    {
+     "id": "B10-T3-020_O1",
+     "text": "approve the project budget"
+    },
+    {
+     "id": "B10-T3-020_O2",
+     "text": "fix compensation for land"
+    },
+    {
+     "id": "B10-T3-020_O3",
+     "text": "select the contractor"
+    },
+    {
+     "id": "B10-T3-020_O4",
+     "text": "collect the views and concerns of affected people on the project's impacts"
+    }
+   ],
+   "answer": 3,
+   "explanation": "Public consultation and hearing are part of the EIA procedure under the EPA 2076 and Rules 2077.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B10-T3-021",
+   "unit": "B10",
+   "part": "B",
+   "subject": "Professional Practices",
+   "topic": "Professional practice",
+   "level": 2,
+   "format": "statements",
+   "difficulty": "hard",
+   "question": "Consider the following statements:\nI. Professional ethics are moral principles that govern the conduct of members of a profession.\nII. A code of ethics has no relevance once the engineer is registered with NEC.\nWhich of the statements given above is/are correct?",
+   "options": [
+    {
+     "id": "B10-T3-021_O1",
+     "text": "Both I and II"
+    },
+    {
+     "id": "B10-T3-021_O2",
+     "text": "II only"
+    },
+    {
+     "id": "B10-T3-021_O3",
+     "text": "I only"
+    },
+    {
+     "id": "B10-T3-021_O4",
+     "text": "Neither I nor II"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Registration requires adherence to the code of conduct throughout professional life.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B10-T3-022",
+   "unit": "B10",
+   "part": "B",
+   "subject": "Professional Practices",
+   "topic": "Procurement",
+   "level": 2,
+   "format": "statements",
+   "difficulty": "hard",
+   "question": "Consider the following statements:\nI. A Request for Proposal (RFP) is issued to shortlisted consultants.\nII. Works contracts in Nepal are normally procured through QCBS.\nWhich of the statements given above is/are correct?",
+   "options": [
+    {
+     "id": "B10-T3-022_O1",
+     "text": "II only"
+    },
+    {
+     "id": "B10-T3-022_O2",
+     "text": "I only"
+    },
+    {
+     "id": "B10-T3-022_O3",
+     "text": "Both I and II"
+    },
+    {
+     "id": "B10-T3-022_O4",
+     "text": "Neither I nor II"
+    }
+   ],
+   "answer": 1,
+   "explanation": "QCBS is a consultant selection method; works are procured through bidding (open bidding, sealed quotation, etc.).",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B8-T3-001",
+   "unit": "B8",
+   "part": "B",
+   "subject": "Engineering Drawing",
+   "topic": "Lines",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Dimension lines and leader lines on engineering drawings are drawn as:",
+   "options": [
+    {
+     "id": "B8-T3-001_O1",
+     "text": "thick continuous lines"
+    },
+    {
+     "id": "B8-T3-001_O2",
+     "text": "thin continuous lines"
+    },
+    {
+     "id": "B8-T3-001_O3",
+     "text": "chain lines"
+    },
+    {
+     "id": "B8-T3-001_O4",
+     "text": "dashed lines"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Visible outlines are thick; dimension, extension, leader and hatching lines are thin continuous.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B8-T3-002",
+   "unit": "B8",
+   "part": "B",
+   "subject": "Engineering Drawing",
+   "topic": "Lines",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Alternate positions of moving parts and adjacent parts are shown by:",
+   "options": [
+    {
+     "id": "B8-T3-002_O1",
+     "text": "thin long-dash double-dot (phantom) lines"
+    },
+    {
+     "id": "B8-T3-002_O2",
+     "text": "thick dashed lines"
+    },
+    {
+     "id": "B8-T3-002_O3",
+     "text": "thick chain lines"
+    },
+    {
+     "id": "B8-T3-002_O4",
+     "text": "thin continuous wavy lines"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Phantom lines indicate alternative positions or adjacent parts.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B8-T3-003",
+   "unit": "B8",
+   "part": "B",
+   "subject": "Engineering Drawing",
+   "topic": "Lettering",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Inclined single-stroke letters on engineering drawings are generally sloped at:",
+   "options": [
+    {
+     "id": "B8-T3-003_O1",
+     "text": "30° to the horizontal"
+    },
+    {
+     "id": "B8-T3-003_O2",
+     "text": "60° to the horizontal"
+    },
+    {
+     "id": "B8-T3-003_O3",
+     "text": "75° to the horizontal"
+    },
+    {
+     "id": "B8-T3-003_O4",
+     "text": "45° to the horizontal"
+    }
+   ],
+   "answer": 2,
+   "explanation": "IS SP 46 recommends vertical or 75° inclined single-stroke letters.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B8-T3-004",
+   "unit": "B8",
+   "part": "B",
+   "subject": "Engineering Drawing",
+   "topic": "Projection",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "In first-angle projection the object is placed:",
+   "options": [
+    {
+     "id": "B8-T3-004_O1",
+     "text": "on the plane of projection"
+    },
+    {
+     "id": "B8-T3-004_O2",
+     "text": "behind the plane of projection"
+    },
+    {
+     "id": "B8-T3-004_O3",
+     "text": "between the observer and the plane of projection"
+    },
+    {
+     "id": "B8-T3-004_O4",
+     "text": "in the second quadrant"
+    }
+   ],
+   "answer": 2,
+   "explanation": "First angle: observer → object → plane. Third angle: observer → plane → object.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B8-T3-005",
+   "unit": "B8",
+   "part": "B",
+   "subject": "Engineering Drawing",
+   "topic": "Isometric",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "In an isometric drawing, a circle on any face appears as:",
+   "options": [
+    {
+     "id": "B8-T3-005_O1",
+     "text": "an ellipse"
+    },
+    {
+     "id": "B8-T3-005_O2",
+     "text": "a straight line"
+    },
+    {
+     "id": "B8-T3-005_O3",
+     "text": "a circle"
+    },
+    {
+     "id": "B8-T3-005_O4",
+     "text": "a parabola"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Isometric circles are drawn as ellipses, often by the four-centre method.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B8-T3-006",
+   "unit": "B8",
+   "part": "B",
+   "subject": "Engineering Drawing",
+   "topic": "Sections",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "For a symmetrical object, a view showing one half in section and the other half as an external view is a:",
+   "options": [
+    {
+     "id": "B8-T3-006_O1",
+     "text": "offset section"
+    },
+    {
+     "id": "B8-T3-006_O2",
+     "text": "revolved section"
+    },
+    {
+     "id": "B8-T3-006_O3",
+     "text": "full section"
+    },
+    {
+     "id": "B8-T3-006_O4",
+     "text": "half section"
+    }
+   ],
+   "answer": 3,
+   "explanation": "A half section shows interior and exterior in one view.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B8-T3-007",
+   "unit": "B8",
+   "part": "B",
+   "subject": "Engineering Drawing",
+   "topic": "Sections",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "In a longitudinal section, which of the following is conventionally NOT hatched even when cut by the cutting plane?",
+   "options": [
+    {
+     "id": "B8-T3-007_O1",
+     "text": "A slab"
+    },
+    {
+     "id": "B8-T3-007_O2",
+     "text": "Shafts, bolts, ribs and webs"
+    },
+    {
+     "id": "B8-T3-007_O3",
+     "text": "Walls of a building"
+    },
+    {
+     "id": "B8-T3-007_O4",
+     "text": "The main body of a casting"
+    }
+   ],
+   "answer": 1,
+   "explanation": "By convention, solid shafts, bolts, keys, ribs and webs are shown unsectioned when cut lengthwise.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B8-T3-008",
+   "unit": "B8",
+   "part": "B",
+   "subject": "Engineering Drawing",
+   "topic": "Perspective",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A perspective drawing with two vanishing points is called:",
+   "options": [
+    {
+     "id": "B8-T3-008_O1",
+     "text": "isometric projection"
+    },
+    {
+     "id": "B8-T3-008_O2",
+     "text": "oblique projection"
+    },
+    {
+     "id": "B8-T3-008_O3",
+     "text": "one-point (parallel) perspective"
+    },
+    {
+     "id": "B8-T3-008_O4",
+     "text": "two-point (angular) perspective"
+    }
+   ],
+   "answer": 3,
+   "explanation": "One-point: one face parallel to the picture plane. Two-point: vertical edges parallel to it.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B8-T3-009",
+   "unit": "B8",
+   "part": "B",
+   "subject": "Engineering Drawing",
+   "topic": "Sheet layout",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "On a drawing sheet the title block is normally placed at the:",
+   "options": [
+    {
+     "id": "B8-T3-009_O1",
+     "text": "bottom left-hand corner"
+    },
+    {
+     "id": "B8-T3-009_O2",
+     "text": "top left-hand corner"
+    },
+    {
+     "id": "B8-T3-009_O3",
+     "text": "bottom right-hand corner"
+    },
+    {
+     "id": "B8-T3-009_O4",
+     "text": "centre of the sheet"
+    }
+   ],
+   "answer": 2,
+   "explanation": "It remains visible when the sheet is folded and filed.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B8-T3-010",
+   "unit": "B8",
+   "part": "B",
+   "subject": "Engineering Drawing",
+   "topic": "Sheet layout",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The wider margin on the left-hand side of a drawing sheet is provided for:",
+   "options": [
+    {
+     "id": "B8-T3-010_O1",
+     "text": "writing notes"
+    },
+    {
+     "id": "B8-T3-010_O2",
+     "text": "the scale bar"
+    },
+    {
+     "id": "B8-T3-010_O3",
+     "text": "the title block"
+    },
+    {
+     "id": "B8-T3-010_O4",
+     "text": "filing (binding)"
+    }
+   ],
+   "answer": 3,
+   "explanation": "The filing margin allows sheets to be bound without hiding the drawing.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B8-T3-011",
+   "unit": "B8",
+   "part": "B",
+   "subject": "Engineering Drawing",
+   "topic": "Conventional signs",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "On building drawings, concrete in section is conventionally represented by:",
+   "options": [
+    {
+     "id": "B8-T3-011_O1",
+     "text": "small dots and triangles (stone chips)"
+    },
+    {
+     "id": "B8-T3-011_O2",
+     "text": "parallel diagonal lines only"
+    },
+    {
+     "id": "B8-T3-011_O3",
+     "text": "cross-hatched squares"
+    },
+    {
+     "id": "B8-T3-011_O4",
+     "text": "wavy grain lines"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Brick is shown by diagonal hatching, timber by grain lines and earth by its own symbol.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B8-T3-012",
+   "unit": "B8",
+   "part": "B",
+   "subject": "Engineering Drawing",
+   "topic": "Maps",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The direction of the meridian through a point towards the geographic North Pole is:",
+   "options": [
+    {
+     "id": "B8-T3-012_O1",
+     "text": "grid north"
+    },
+    {
+     "id": "B8-T3-012_O2",
+     "text": "compass north"
+    },
+    {
+     "id": "B8-T3-012_O3",
+     "text": "magnetic north"
+    },
+    {
+     "id": "B8-T3-012_O4",
+     "text": "true north"
+    }
+   ],
+   "answer": 3,
+   "explanation": "Magnetic north differs by the declination; grid north follows the map grid lines.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B8-T3-013",
+   "unit": "B8",
+   "part": "B",
+   "subject": "Engineering Drawing",
+   "topic": "Building permit",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Drawings normally submitted to a municipality in Nepal for a building permit include:",
+   "options": [
+    {
+     "id": "B8-T3-013_O1",
+     "text": "site plan, floor plans, elevations, sections and structural details"
+    },
+    {
+     "id": "B8-T3-013_O2",
+     "text": "only a perspective view"
+    },
+    {
+     "id": "B8-T3-013_O3",
+     "text": "only the bill of quantities"
+    },
+    {
+     "id": "B8-T3-013_O4",
+     "text": "only the foundation plan"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Municipalities check bylaw compliance (setback, FAR, ground coverage) and NBC compliance.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B8-T3-014",
+   "unit": "B8",
+   "part": "B",
+   "subject": "Engineering Drawing",
+   "topic": "CAD",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The AutoCAD command that creates a parallel copy of a line or curve at a specified distance is:",
+   "options": [
+    {
+     "id": "B8-T3-014_O1",
+     "text": "OFFSET"
+    },
+    {
+     "id": "B8-T3-014_O2",
+     "text": "MIRROR"
+    },
+    {
+     "id": "B8-T3-014_O3",
+     "text": "EXTEND"
+    },
+    {
+     "id": "B8-T3-014_O4",
+     "text": "COPY"
+    }
+   ],
+   "answer": 0,
+   "explanation": "OFFSET is used for wall thicknesses and parallel lines.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B8-T3-015",
+   "unit": "B8",
+   "part": "B",
+   "subject": "Engineering Drawing",
+   "topic": "CAD",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The AutoCAD command used to create a rounded corner between two lines is:",
+   "options": [
+    {
+     "id": "B8-T3-015_O1",
+     "text": "TRIM"
+    },
+    {
+     "id": "B8-T3-015_O2",
+     "text": "CHAMFER"
+    },
+    {
+     "id": "B8-T3-015_O3",
+     "text": "BREAK"
+    },
+    {
+     "id": "B8-T3-015_O4",
+     "text": "FILLET"
+    }
+   ],
+   "answer": 3,
+   "explanation": "CHAMFER creates a bevelled (straight) corner.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B8-T3-016",
+   "unit": "B8",
+   "part": "B",
+   "subject": "Engineering Drawing",
+   "topic": "CAD",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "In AutoCAD, the ORTHO mode, which restricts the cursor to horizontal and vertical movement, is toggled with the function key:",
+   "options": [
+    {
+     "id": "B8-T3-016_O1",
+     "text": "F8"
+    },
+    {
+     "id": "B8-T3-016_O2",
+     "text": "F7"
+    },
+    {
+     "id": "B8-T3-016_O3",
+     "text": "F9"
+    },
+    {
+     "id": "B8-T3-016_O4",
+     "text": "F3"
+    }
+   ],
+   "answer": 0,
+   "explanation": "F3: object snap. F7: grid. F8: ortho. F9: snap.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B8-T3-017",
+   "unit": "B8",
+   "part": "B",
+   "subject": "Engineering Drawing",
+   "topic": "Drawing practice",
+   "level": 2,
+   "format": "statements",
+   "difficulty": "hard",
+   "question": "Consider the following statements:\nI. In third-angle projection the top view is placed above the front view.\nII. In first-angle projection the top view is placed above the front view.\nWhich of the statements given above is/are correct?",
+   "options": [
+    {
+     "id": "B8-T3-017_O1",
+     "text": "II only"
+    },
+    {
+     "id": "B8-T3-017_O2",
+     "text": "I only"
+    },
+    {
+     "id": "B8-T3-017_O3",
+     "text": "Both I and II"
+    },
+    {
+     "id": "B8-T3-017_O4",
+     "text": "Neither I nor II"
+    }
+   ],
+   "answer": 1,
+   "explanation": "First angle: plan below elevation. Third angle: plan above elevation.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B3-T3-001",
+   "unit": "B3",
+   "part": "B",
+   "subject": "Construction Materials",
+   "topic": "Pozzolana",
+   "level": 2,
+   "format": "odd",
+   "difficulty": "hard",
+   "question": "Which of the following is NOT a pozzolanic material?",
+   "options": [
+    {
+     "id": "B3-T3-001_O1",
+     "text": "Surkhi (burnt clay powder)"
+    },
+    {
+     "id": "B3-T3-001_O2",
+     "text": "Gypsum"
+    },
+    {
+     "id": "B3-T3-001_O3",
+     "text": "Fly ash"
+    },
+    {
+     "id": "B3-T3-001_O4",
+     "text": "Rice husk ash"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Pozzolanas are siliceous/aluminous materials that react with lime. Gypsum is a set retarder.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B3-T3-002",
+   "unit": "B3",
+   "part": "B",
+   "subject": "Construction Materials",
+   "topic": "Cement hydration",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The main strength-giving product of cement hydration is:",
+   "options": [
+    {
+     "id": "B3-T3-002_O1",
+     "text": "calcium carbonate"
+    },
+    {
+     "id": "B3-T3-002_O2",
+     "text": "calcium silicate hydrate (C–S–H gel)"
+    },
+    {
+     "id": "B3-T3-002_O3",
+     "text": "ettringite"
+    },
+    {
+     "id": "B3-T3-002_O4",
+     "text": "calcium hydroxide"
+    }
+   ],
+   "answer": 1,
+   "explanation": "C–S–H gel binds the aggregates. Ca(OH)₂ adds little strength but keeps the alkalinity that protects steel.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B3-T3-003",
+   "unit": "B3",
+   "part": "B",
+   "subject": "Construction Materials",
+   "topic": "Aggregates",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "As per IS 383, the aggregate crushing value for aggregates used in concrete wearing surfaces should not exceed:",
+   "options": [
+    {
+     "id": "B3-T3-003_O1",
+     "text": "45%"
+    },
+    {
+     "id": "B3-T3-003_O2",
+     "text": "30%"
+    },
+    {
+     "id": "B3-T3-003_O3",
+     "text": "10%"
+    },
+    {
+     "id": "B3-T3-003_O4",
+     "text": "60%"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Crushing value and impact value limits are 30% for wearing surfaces and 45% for other concrete.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B3-T3-004",
+   "unit": "B3",
+   "part": "B",
+   "subject": "Construction Materials",
+   "topic": "Aggregates",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "As per IS 383, the Los Angeles abrasion value for coarse aggregate used in concrete wearing surfaces should not exceed:",
+   "options": [
+    {
+     "id": "B3-T3-004_O1",
+     "text": "10%"
+    },
+    {
+     "id": "B3-T3-004_O2",
+     "text": "50%"
+    },
+    {
+     "id": "B3-T3-004_O3",
+     "text": "30%"
+    },
+    {
+     "id": "B3-T3-004_O4",
+     "text": "70%"
+    }
+   ],
+   "answer": 2,
+   "explanation": "The limit is 30% for wearing surfaces and 50% for other concrete.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B3-T3-005",
+   "unit": "B3",
+   "part": "B",
+   "subject": "Construction Materials",
+   "topic": "Aggregates",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Compared with fine aggregate (sand), the fineness modulus of coarse aggregate is:",
+   "options": [
+    {
+     "id": "B3-T3-005_O1",
+     "text": "always zero"
+    },
+    {
+     "id": "B3-T3-005_O2",
+     "text": "higher"
+    },
+    {
+     "id": "B3-T3-005_O3",
+     "text": "the same"
+    },
+    {
+     "id": "B3-T3-005_O4",
+     "text": "lower"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Coarse aggregate FM is typically 6–7.5; sand 2.2–3.2.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B3-T3-006",
+   "unit": "B3",
+   "part": "B",
+   "subject": "Construction Materials",
+   "topic": "Bricks",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "When two good bricks are struck together they should produce:",
+   "options": [
+    {
+     "id": "B3-T3-006_O1",
+     "text": "no sound"
+    },
+    {
+     "id": "B3-T3-006_O2",
+     "text": "a crumbling noise"
+    },
+    {
+     "id": "B3-T3-006_O3",
+     "text": "a clear metallic ringing sound"
+    },
+    {
+     "id": "B3-T3-006_O4",
+     "text": "a dull sound"
+    }
+   ],
+   "answer": 2,
+   "explanation": "The soundness field test checks for proper burning and absence of cracks.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B3-T3-007",
+   "unit": "B3",
+   "part": "B",
+   "subject": "Construction Materials",
+   "topic": "Bricks",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The nominal size of a modular brick (including mortar) as per IS is:",
+   "options": [
+    {
+     "id": "B3-T3-007_O1",
+     "text": "200 × 100 × 100 mm"
+    },
+    {
+     "id": "B3-T3-007_O2",
+     "text": "250 × 125 × 75 mm"
+    },
+    {
+     "id": "B3-T3-007_O3",
+     "text": "230 × 115 × 75 mm"
+    },
+    {
+     "id": "B3-T3-007_O4",
+     "text": "190 × 90 × 40 mm"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Actual modular size is 190 × 90 × 90 mm; with 10 mm joints the nominal size is 200 × 100 × 100 mm.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B3-T3-008",
+   "unit": "B3",
+   "part": "B",
+   "subject": "Construction Materials",
+   "topic": "Bricks",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "In Nepal, the brick kiln design promoted after 2015 for lower fuel use and emissions than the fixed-chimney Bull's trench kiln is the:",
+   "options": [
+    {
+     "id": "B3-T3-008_O1",
+     "text": "scove kiln"
+    },
+    {
+     "id": "B3-T3-008_O2",
+     "text": "induced-draught zig-zag kiln"
+    },
+    {
+     "id": "B3-T3-008_O3",
+     "text": "clamp"
+    },
+    {
+     "id": "B3-T3-008_O4",
+     "text": "Hoffmann kiln with no chimney"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Zig-zag kilns improve combustion efficiency and reduce black carbon emissions.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B3-T3-009",
+   "unit": "B3",
+   "part": "B",
+   "subject": "Construction Materials",
+   "topic": "Blocks",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Autoclaved aerated concrete (AAC) blocks are preferred in framed buildings mainly because they are:",
+   "options": [
+    {
+     "id": "B3-T3-009_O1",
+     "text": "heavier than bricks"
+    },
+    {
+     "id": "B3-T3-009_O2",
+     "text": "lightweight and good thermal insulators"
+    },
+    {
+     "id": "B3-T3-009_O3",
+     "text": "impervious to water"
+    },
+    {
+     "id": "B3-T3-009_O4",
+     "text": "cheaper than mud blocks"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Low density reduces dead load and seismic mass.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B3-T3-010",
+   "unit": "B3",
+   "part": "B",
+   "subject": "Construction Materials",
+   "topic": "Blocks",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Compressed stabilised earth blocks (CSEB), used in Nepal's post-earthquake reconstruction, are made from:",
+   "options": [
+    {
+     "id": "B3-T3-010_O1",
+     "text": "crushed stone and bitumen"
+    },
+    {
+     "id": "B3-T3-010_O2",
+     "text": "fly ash only"
+    },
+    {
+     "id": "B3-T3-010_O3",
+     "text": "soil stabilised with a small percentage of cement or lime and pressed in a machine"
+    },
+    {
+     "id": "B3-T3-010_O4",
+     "text": "fired clay"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Stabilisation and compaction give strength without firing.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B3-T3-011",
+   "unit": "B3",
+   "part": "B",
+   "subject": "Construction Materials",
+   "topic": "Steel",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Stainless steel resists corrosion mainly because it contains at least about 10.5% of:",
+   "options": [
+    {
+     "id": "B3-T3-011_O1",
+     "text": "carbon"
+    },
+    {
+     "id": "B3-T3-011_O2",
+     "text": "manganese"
+    },
+    {
+     "id": "B3-T3-011_O3",
+     "text": "copper"
+    },
+    {
+     "id": "B3-T3-011_O4",
+     "text": "chromium"
+    }
+   ],
+   "answer": 3,
+   "explanation": "Chromium forms a thin passive oxide film.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B3-T3-012",
+   "unit": "B3",
+   "part": "B",
+   "subject": "Construction Materials",
+   "topic": "Steel",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Galvanising protects steel from corrosion by coating it with:",
+   "options": [
+    {
+     "id": "B3-T3-012_O1",
+     "text": "zinc"
+    },
+    {
+     "id": "B3-T3-012_O2",
+     "text": "lead"
+    },
+    {
+     "id": "B3-T3-012_O3",
+     "text": "tin"
+    },
+    {
+     "id": "B3-T3-012_O4",
+     "text": "copper"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Zinc acts as a barrier and sacrificial anode. GI pipes and gabion wire are galvanised.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B3-T3-013",
+   "unit": "B3",
+   "part": "B",
+   "subject": "Construction Materials",
+   "topic": "Plastics",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Which of the following is a thermosetting plastic?",
+   "options": [
+    {
+     "id": "B3-T3-013_O1",
+     "text": "PVC"
+    },
+    {
+     "id": "B3-T3-013_O2",
+     "text": "Bakelite"
+    },
+    {
+     "id": "B3-T3-013_O3",
+     "text": "Polystyrene"
+    },
+    {
+     "id": "B3-T3-013_O4",
+     "text": "Polyethylene (HDPE)"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Thermoplastics soften on reheating; thermosetting plastics do not.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B3-T3-014",
+   "unit": "B3",
+   "part": "B",
+   "subject": "Construction Materials",
+   "topic": "Glass",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Glass reinforced with embedded wire mesh to hold fragments together in fire or impact is:",
+   "options": [
+    {
+     "id": "B3-T3-014_O1",
+     "text": "wired glass"
+    },
+    {
+     "id": "B3-T3-014_O2",
+     "text": "frosted glass"
+    },
+    {
+     "id": "B3-T3-014_O3",
+     "text": "tinted glass"
+    },
+    {
+     "id": "B3-T3-014_O4",
+     "text": "float glass"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Toughened (tempered) glass breaks into small blunt pieces; laminated glass is held by a plastic interlayer.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B3-T3-015",
+   "unit": "B3",
+   "part": "B",
+   "subject": "Construction Materials",
+   "topic": "Finishes",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Distemper is essentially a mixture of:",
+   "options": [
+    {
+     "id": "B3-T3-015_O1",
+     "text": "chalk (whiting), glue/size and water with pigment"
+    },
+    {
+     "id": "B3-T3-015_O2",
+     "text": "bitumen and solvent"
+    },
+    {
+     "id": "B3-T3-015_O3",
+     "text": "resin dissolved in spirit"
+    },
+    {
+     "id": "B3-T3-015_O4",
+     "text": "linseed oil and white lead"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Distemper is a cheap water-based finish for interior walls. Varnish is resin in a solvent.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B3-T3-016",
+   "unit": "B3",
+   "part": "B",
+   "subject": "Construction Materials",
+   "topic": "Finishes",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "French polish, used on fine timber furniture, is made by dissolving:",
+   "options": [
+    {
+     "id": "B3-T3-016_O1",
+     "text": "bitumen in kerosene"
+    },
+    {
+     "id": "B3-T3-016_O2",
+     "text": "lime in water"
+    },
+    {
+     "id": "B3-T3-016_O3",
+     "text": "zinc oxide in linseed oil"
+    },
+    {
+     "id": "B3-T3-016_O4",
+     "text": "shellac in methylated spirit"
+    }
+   ],
+   "answer": 3,
+   "explanation": "It gives a glossy transparent finish.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B3-T3-017",
+   "unit": "B3",
+   "part": "B",
+   "subject": "Construction Materials",
+   "topic": "Damp proofing",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Which of the following is commonly used as a damp-proof course material?",
+   "options": [
+    {
+     "id": "B3-T3-017_O1",
+     "text": "Bitumen felt or rich cement concrete with waterproofing compound"
+    },
+    {
+     "id": "B3-T3-017_O2",
+     "text": "Gypsum board"
+    },
+    {
+     "id": "B3-T3-017_O3",
+     "text": "Timber planks"
+    },
+    {
+     "id": "B3-T3-017_O4",
+     "text": "Lime plaster"
+    }
+   ],
+   "answer": 0,
+   "explanation": "DPC prevents rising damp at plinth level.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B3-T3-018",
+   "unit": "B3",
+   "part": "B",
+   "subject": "Construction Materials",
+   "topic": "Mortar",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "In rural stone masonry buildings in Nepal, the low-strength mortar commonly used is:",
+   "options": [
+    {
+     "id": "B3-T3-018_O1",
+     "text": "epoxy mortar"
+    },
+    {
+     "id": "B3-T3-018_O2",
+     "text": "mud mortar"
+    },
+    {
+     "id": "B3-T3-018_O3",
+     "text": "gypsum mortar"
+    },
+    {
+     "id": "B3-T3-018_O4",
+     "text": "high-alumina cement mortar"
+    }
+   ],
+   "answer": 1,
+   "explanation": "NBC 203 gives earthquake-resistant guidelines for low-strength masonry in mud mortar.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B3-T3-019",
+   "unit": "B3",
+   "part": "B",
+   "subject": "Construction Materials",
+   "topic": "Timber",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Seasoning of timber primarily aims to:",
+   "options": [
+    {
+     "id": "B3-T3-019_O1",
+     "text": "increase moisture for flexibility"
+    },
+    {
+     "id": "B3-T3-019_O2",
+     "text": "change the colour"
+    },
+    {
+     "id": "B3-T3-019_O3",
+     "text": "reduce moisture content, improving strength, durability and dimensional stability"
+    },
+    {
+     "id": "B3-T3-019_O4",
+     "text": "make it fire-proof"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Seasoned timber shrinks less and resists decay better.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B3-T3-020",
+   "unit": "B3",
+   "part": "B",
+   "subject": "Construction Materials",
+   "topic": "Timber",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A common wood preservative applied by pressure treatment is:",
+   "options": [
+    {
+     "id": "B3-T3-020_O1",
+     "text": "turpentine"
+    },
+    {
+     "id": "B3-T3-020_O2",
+     "text": "copper–chrome–arsenic (CCA/ASCU)"
+    },
+    {
+     "id": "B3-T3-020_O3",
+     "text": "lime wash"
+    },
+    {
+     "id": "B3-T3-020_O4",
+     "text": "linseed oil"
+    }
+   ],
+   "answer": 1,
+   "explanation": "CCA/ASCU and creosote protect timber from fungi and insects.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B3-T3-021",
+   "unit": "B3",
+   "part": "B",
+   "subject": "Construction Materials",
+   "topic": "Bitumen",
+   "level": 2,
+   "format": "statements",
+   "difficulty": "hard",
+   "question": "Consider the following statements:\nI. Bitumen emulsion contains bitumen dispersed in water with an emulsifying agent.\nII. Bitumen emulsions can be used on damp surfaces and in wet weather.\nWhich of the statements given above is/are correct?",
+   "options": [
+    {
+     "id": "B3-T3-021_O1",
+     "text": "I only"
+    },
+    {
+     "id": "B3-T3-021_O2",
+     "text": "Neither I nor II"
+    },
+    {
+     "id": "B3-T3-021_O3",
+     "text": "Both I and II"
+    },
+    {
+     "id": "B3-T3-021_O4",
+     "text": "II only"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Emulsions are used for tack coats, patching and surface dressing, even on damp surfaces.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B3-T3-022",
+   "unit": "B3",
+   "part": "B",
+   "subject": "Construction Materials",
+   "topic": "Stone",
+   "level": 2,
+   "format": "statements",
+   "difficulty": "hard",
+   "question": "Consider the following statements:\nI. Laterite is a metamorphic rock.\nII. Quartzite is formed from sandstone by metamorphism.\nWhich of the statements given above is/are correct?",
+   "options": [
+    {
+     "id": "B3-T3-022_O1",
+     "text": "I only"
+    },
+    {
+     "id": "B3-T3-022_O2",
+     "text": "II only"
+    },
+    {
+     "id": "B3-T3-022_O3",
+     "text": "Neither I nor II"
+    },
+    {
+     "id": "B3-T3-022_O4",
+     "text": "Both I and II"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Laterite is a residual (weathered) sedimentary material rich in iron and aluminium. Quartzite comes from sandstone.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B4-T3-001",
+   "unit": "B4",
+   "part": "B",
+   "subject": "Concrete Technology",
+   "topic": "Classification",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "As per IS 456:2000 (as amended), 'standard concrete' covers the grades:",
+   "options": [
+    {
+     "id": "B4-T3-001_O1",
+     "text": "M60 to M80"
+    },
+    {
+     "id": "B4-T3-001_O2",
+     "text": "M5 to M15"
+    },
+    {
+     "id": "B4-T3-001_O3",
+     "text": "M10 to M20"
+    },
+    {
+     "id": "B4-T3-001_O4",
+     "text": "M25 to M55"
+    }
+   ],
+   "answer": 3,
+   "explanation": "Ordinary: M10–M20. Standard: M25–M55. High strength: M60–M80.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B4-T3-002",
+   "unit": "B4",
+   "part": "B",
+   "subject": "Concrete Technology",
+   "topic": "Testing",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "As per IS 516, the rate of loading for cube compression tests is about:",
+   "options": [
+    {
+     "id": "B4-T3-002_O1",
+     "text": "1.4 N/mm² per minute"
+    },
+    {
+     "id": "B4-T3-002_O2",
+     "text": "140 N/mm² per minute"
+    },
+    {
+     "id": "B4-T3-002_O3",
+     "text": "0.14 N/mm² per minute"
+    },
+    {
+     "id": "B4-T3-002_O4",
+     "text": "14 N/mm² per minute (140 kg/cm²/min)"
+    }
+   ],
+   "answer": 3,
+   "explanation": "Load is applied steadily, without shock, at about 14 N/mm²/min.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B4-T3-003",
+   "unit": "B4",
+   "part": "B",
+   "subject": "Concrete Technology",
+   "topic": "Testing",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The compressive strength of a standard cylinder (150 × 300 mm) is approximately ___ of the cube strength.",
+   "options": [
+    {
+     "id": "B4-T3-003_O1",
+     "text": "0.5"
+    },
+    {
+     "id": "B4-T3-003_O2",
+     "text": "0.8"
+    },
+    {
+     "id": "B4-T3-003_O3",
+     "text": "1.25"
+    },
+    {
+     "id": "B4-T3-003_O4",
+     "text": "1.0"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Cylinders have a higher height/width ratio, so they show lower strength (about 0.8 of cube strength).",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B4-T3-004",
+   "unit": "B4",
+   "part": "B",
+   "subject": "Concrete Technology",
+   "topic": "Testing",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "As per IS 456:2000, for 1–5 m³ of concrete placed, the minimum number of samples to be taken is:",
+   "options": [
+    {
+     "id": "B4-T3-004_O1",
+     "text": "1"
+    },
+    {
+     "id": "B4-T3-004_O2",
+     "text": "2"
+    },
+    {
+     "id": "B4-T3-004_O3",
+     "text": "4"
+    },
+    {
+     "id": "B4-T3-004_O4",
+     "text": "3"
+    }
+   ],
+   "answer": 0,
+   "explanation": "1–5 m³: 1; 6–15: 2; 16–30: 3; 31–50: 4; above 50: 4 + 1 per additional 50 m³. Each sample has 3 cubes.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B4-T3-005",
+   "unit": "B4",
+   "part": "B",
+   "subject": "Concrete Technology",
+   "topic": "Testing",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The tensile strength of concrete is commonly measured indirectly by the:",
+   "options": [
+    {
+     "id": "B4-T3-005_O1",
+     "text": "rebound hammer test"
+    },
+    {
+     "id": "B4-T3-005_O2",
+     "text": "Vee-Bee test"
+    },
+    {
+     "id": "B4-T3-005_O3",
+     "text": "slump test"
+    },
+    {
+     "id": "B4-T3-005_O4",
+     "text": "split cylinder (Brazilian) test"
+    }
+   ],
+   "answer": 3,
+   "explanation": "The cylinder is loaded along its length on its side, inducing tension across the diameter.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B4-T3-006",
+   "unit": "B4",
+   "part": "B",
+   "subject": "Concrete Technology",
+   "topic": "Beams",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "As per IS 456:2000, the maximum spacing of vertical stirrups in a beam is the lesser of:",
+   "options": [
+    {
+     "id": "B4-T3-006_O1",
+     "text": "d and 450 mm"
+    },
+    {
+     "id": "B4-T3-006_O2",
+     "text": "0.5d and 200 mm"
+    },
+    {
+     "id": "B4-T3-006_O3",
+     "text": "0.75d and 300 mm"
+    },
+    {
+     "id": "B4-T3-006_O4",
+     "text": "16 times bar diameter and 300 mm"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Clause 26.5.1.5.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B4-T3-007",
+   "unit": "B4",
+   "part": "B",
+   "subject": "Concrete Technology",
+   "topic": "Beams",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A doubly reinforced beam is generally provided when:",
+   "options": [
+    {
+     "id": "B4-T3-007_O1",
+     "text": "the span is very short"
+    },
+    {
+     "id": "B4-T3-007_O2",
+     "text": "the depth of the beam is restricted and the moment exceeds the limiting moment of a singly reinforced section"
+    },
+    {
+     "id": "B4-T3-007_O3",
+     "text": "the beam is very deep"
+    },
+    {
+     "id": "B4-T3-007_O4",
+     "text": "no compression exists"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Compression steel adds moment capacity without increasing depth.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B4-T3-008",
+   "unit": "B4",
+   "part": "B",
+   "subject": "Concrete Technology",
+   "topic": "Beams",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "As per IS 456:2000, the effective flange width of a T-beam is:",
+   "options": [
+    {
+     "id": "B4-T3-008_O1",
+     "text": "l₀/6 + bw + 6Df"
+    },
+    {
+     "id": "B4-T3-008_O2",
+     "text": "l₀/12 + bw + 3Df"
+    },
+    {
+     "id": "B4-T3-008_O3",
+     "text": "l₀/3 + bw"
+    },
+    {
+     "id": "B4-T3-008_O4",
+     "text": "bw + 12Df only"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Clause 23.1.2(a) for T-beams; for L-beams it is l₀/12 + bw + 3Df.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B4-T3-009",
+   "unit": "B4",
+   "part": "B",
+   "subject": "Concrete Technology",
+   "topic": "Slabs",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A slab supported on all four edges is designed as a one-way slab when the ratio of longer to shorter span is:",
+   "options": [
+    {
+     "id": "B4-T3-009_O1",
+     "text": "less than 2"
+    },
+    {
+     "id": "B4-T3-009_O2",
+     "text": "less than 1.5"
+    },
+    {
+     "id": "B4-T3-009_O3",
+     "text": "greater than 2"
+    },
+    {
+     "id": "B4-T3-009_O4",
+     "text": "equal to 1"
+    }
+   ],
+   "answer": 2,
+   "explanation": "For ly/lx > 2 the load is carried mainly along the short span.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B4-T3-010",
+   "unit": "B4",
+   "part": "B",
+   "subject": "Concrete Technology",
+   "topic": "Columns",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "As per IS 456:2000 (Table 28), the recommended effective length of a column effectively held in position and restrained against rotation at both ends is:",
+   "options": [
+    {
+     "id": "B4-T3-010_O1",
+     "text": "2.0 L"
+    },
+    {
+     "id": "B4-T3-010_O2",
+     "text": "0.8 L"
+    },
+    {
+     "id": "B4-T3-010_O3",
+     "text": "1.0 L"
+    },
+    {
+     "id": "B4-T3-010_O4",
+     "text": "0.65 L"
+    }
+   ],
+   "answer": 3,
+   "explanation": "Theoretical 0.5L; recommended 0.65L. Fixed–hinged: 0.8L; hinged–hinged: 1.0L; fixed–free: 2.0L.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B4-T3-011",
+   "unit": "B4",
+   "part": "B",
+   "subject": "Concrete Technology",
+   "topic": "Columns",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A column is treated as a short column when the ratio of effective length to least lateral dimension is less than:",
+   "options": [
+    {
+     "id": "B4-T3-011_O1",
+     "text": "50"
+    },
+    {
+     "id": "B4-T3-011_O2",
+     "text": "12"
+    },
+    {
+     "id": "B4-T3-011_O3",
+     "text": "30"
+    },
+    {
+     "id": "B4-T3-011_O4",
+     "text": "20"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Clause 25.1.2: lex/D and ley/b both less than 12.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B4-T3-012",
+   "unit": "B4",
+   "part": "B",
+   "subject": "Concrete Technology",
+   "topic": "Columns",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "As per IS 456:2000, the minimum eccentricity for column design is:",
+   "options": [
+    {
+     "id": "B4-T3-012_O1",
+     "text": "D/10 only"
+    },
+    {
+     "id": "B4-T3-012_O2",
+     "text": "l/300 + D/20"
+    },
+    {
+     "id": "B4-T3-012_O3",
+     "text": "l/500 + D/30, subject to a minimum of 20 mm"
+    },
+    {
+     "id": "B4-T3-012_O4",
+     "text": "25 mm always"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Clause 25.4.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B4-T3-013",
+   "unit": "B4",
+   "part": "B",
+   "subject": "Concrete Technology",
+   "topic": "Footings",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "In an isolated footing, the critical section for one-way shear is taken at:",
+   "options": [
+    {
+     "id": "B4-T3-013_O1",
+     "text": "the face of the column"
+    },
+    {
+     "id": "B4-T3-013_O2",
+     "text": "d/2 from the face of the column"
+    },
+    {
+     "id": "B4-T3-013_O3",
+     "text": "a distance d from the face of the column"
+    },
+    {
+     "id": "B4-T3-013_O4",
+     "text": "the edge of the footing"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Punching (two-way) shear is checked at d/2 from the column face; bending moment at the column face.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B4-T3-014",
+   "unit": "B4",
+   "part": "B",
+   "subject": "Concrete Technology",
+   "topic": "Footings",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "As per IS 456:2000, the thickness at the edge of a reinforced concrete footing on soil should not be less than:",
+   "options": [
+    {
+     "id": "B4-T3-014_O1",
+     "text": "50 mm"
+    },
+    {
+     "id": "B4-T3-014_O2",
+     "text": "75 mm"
+    },
+    {
+     "id": "B4-T3-014_O3",
+     "text": "300 mm"
+    },
+    {
+     "id": "B4-T3-014_O4",
+     "text": "150 mm"
+    }
+   ],
+   "answer": 3,
+   "explanation": "Clause 34.1.2 (300 mm for footings on piles).",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B4-T3-015",
+   "unit": "B4",
+   "part": "B",
+   "subject": "Concrete Technology",
+   "topic": "Bond",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "As per IS 456:2000, the design bond stress for deformed bars in tension is higher than that for plain bars by:",
+   "options": [
+    {
+     "id": "B4-T3-015_O1",
+     "text": "25%"
+    },
+    {
+     "id": "B4-T3-015_O2",
+     "text": "100%"
+    },
+    {
+     "id": "B4-T3-015_O3",
+     "text": "60%"
+    },
+    {
+     "id": "B4-T3-015_O4",
+     "text": "10%"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Clause 26.2.1.1; bars in compression get a further 25% increase.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B4-T3-016",
+   "unit": "B4",
+   "part": "B",
+   "subject": "Concrete Technology",
+   "topic": "Earthquake detailing",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Ductile detailing of reinforced concrete structures subjected to seismic forces is covered by:",
+   "options": [
+    {
+     "id": "B4-T3-016_O1",
+     "text": "IS 875"
+    },
+    {
+     "id": "B4-T3-016_O2",
+     "text": "IS 13920"
+    },
+    {
+     "id": "B4-T3-016_O3",
+     "text": "IS 456 only"
+    },
+    {
+     "id": "B4-T3-016_O4",
+     "text": "IS 383"
+    }
+   ],
+   "answer": 1,
+   "explanation": "IS 13920 requires 135° hooks, confining reinforcement and lap location rules.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B4-T3-017",
+   "unit": "B4",
+   "part": "B",
+   "subject": "Concrete Technology",
+   "topic": "Earthquake detailing",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "In earthquake-resistant RC frames, stirrups and ties should have hooks bent at:",
+   "options": [
+    {
+     "id": "B4-T3-017_O1",
+     "text": "90°"
+    },
+    {
+     "id": "B4-T3-017_O2",
+     "text": "180° only for columns"
+    },
+    {
+     "id": "B4-T3-017_O3",
+     "text": "135°"
+    },
+    {
+     "id": "B4-T3-017_O4",
+     "text": "45°"
+    }
+   ],
+   "answer": 2,
+   "explanation": "135° hooks with adequate extension stay anchored in the core after cover spalls.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B4-T3-018",
+   "unit": "B4",
+   "part": "B",
+   "subject": "Concrete Technology",
+   "topic": "Earthquake detailing",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "As per IS 13920, lap splices of column longitudinal bars should be provided:",
+   "options": [
+    {
+     "id": "B4-T3-018_O1",
+     "text": "anywhere"
+    },
+    {
+     "id": "B4-T3-018_O2",
+     "text": "just above the floor slab"
+    },
+    {
+     "id": "B4-T3-018_O3",
+     "text": "only in the central half of the column height"
+    },
+    {
+     "id": "B4-T3-018_O4",
+     "text": "at the beam–column joint"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Ends of columns are potential plastic hinge zones, so laps are kept away from them.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B4-T3-019",
+   "unit": "B4",
+   "part": "B",
+   "subject": "Concrete Technology",
+   "topic": "Seismic behaviour",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The 'strong column – weak beam' principle ensures that:",
+   "options": [
+    {
+     "id": "B4-T3-019_O1",
+     "text": "plastic hinges form in beams before columns"
+    },
+    {
+     "id": "B4-T3-019_O2",
+     "text": "columns fail before beams"
+    },
+    {
+     "id": "B4-T3-019_O3",
+     "text": "beams are made larger than columns"
+    },
+    {
+     "id": "B4-T3-019_O4",
+     "text": "no hinges form at all"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Beam hinging gives a ductile mechanism; column hinging can cause storey collapse.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B4-T3-020",
+   "unit": "B4",
+   "part": "B",
+   "subject": "Concrete Technology",
+   "topic": "Seismic behaviour",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A building with an open ground storey for parking and infilled upper storeys suffers from the:",
+   "options": [
+    {
+     "id": "B4-T3-020_O1",
+     "text": "torsional irregularity only"
+    },
+    {
+     "id": "B4-T3-020_O2",
+     "text": "soft storey effect"
+    },
+    {
+     "id": "B4-T3-020_O3",
+     "text": "pounding effect"
+    },
+    {
+     "id": "B4-T3-020_O4",
+     "text": "short column effect"
+    }
+   ],
+   "answer": 1,
+   "explanation": "The flexible ground storey concentrates deformation, as seen in many failures during the 2015 earthquake.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B4-T3-021",
+   "unit": "B4",
+   "part": "B",
+   "subject": "Concrete Technology",
+   "topic": "Seismic behaviour",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Columns partially restrained by infill walls or mid-height beams, failing in shear during earthquakes, show the:",
+   "options": [
+    {
+     "id": "B4-T3-021_O1",
+     "text": "short column effect"
+    },
+    {
+     "id": "B4-T3-021_O2",
+     "text": "P-delta effect"
+    },
+    {
+     "id": "B4-T3-021_O3",
+     "text": "soft storey effect"
+    },
+    {
+     "id": "B4-T3-021_O4",
+     "text": "strong column effect"
+    }
+   ],
+   "answer": 0,
+   "explanation": "A shorter effective height makes the column much stiffer, attracting large shear forces.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B4-T3-022",
+   "unit": "B4",
+   "part": "B",
+   "subject": "Concrete Technology",
+   "topic": "Columns",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The design axial load capacity of a short axially loaded column as per IS 456 (with minimum eccentricity) is:",
+   "options": [
+    {
+     "id": "B4-T3-022_O1",
+     "text": "Pu = 0.67 fck Ag"
+    },
+    {
+     "id": "B4-T3-022_O2",
+     "text": "Pu = 0.4 fck Ac + 0.67 fy Asc"
+    },
+    {
+     "id": "B4-T3-022_O3",
+     "text": "Pu = 0.36 fck b xu"
+    },
+    {
+     "id": "B4-T3-022_O4",
+     "text": "Pu = 0.45 fck Ac + 0.75 fy Asc"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Clause 39.3.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B4-T3-023",
+   "unit": "B4",
+   "part": "B",
+   "subject": "Concrete Technology",
+   "topic": "Workability",
+   "level": 2,
+   "format": "statements",
+   "difficulty": "hard",
+   "question": "Consider the following statements:\nI. The compaction factor for very low workability concrete is about 0.75–0.80.\nII. A higher compaction factor indicates lower workability.\nWhich of the statements given above is/are correct?",
+   "options": [
+    {
+     "id": "B4-T3-023_O1",
+     "text": "II only"
+    },
+    {
+     "id": "B4-T3-023_O2",
+     "text": "Both I and II"
+    },
+    {
+     "id": "B4-T3-023_O3",
+     "text": "Neither I nor II"
+    },
+    {
+     "id": "B4-T3-023_O4",
+     "text": "I only"
+    }
+   ],
+   "answer": 3,
+   "explanation": "Compaction factor rises with workability, approaching 0.95 for high workability.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B6-T3-001",
+   "unit": "B6",
+   "part": "B",
+   "subject": "Construction Management",
+   "topic": "Floats",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Interfering float of an activity equals:",
+   "options": [
+    {
+     "id": "B6-T3-001_O1",
+     "text": "total float − free float"
+    },
+    {
+     "id": "B6-T3-001_O2",
+     "text": "total float + free float"
+    },
+    {
+     "id": "B6-T3-001_O3",
+     "text": "free float − independent float"
+    },
+    {
+     "id": "B6-T3-001_O4",
+     "text": "LS − ES of the successor"
+    }
+   ],
+   "answer": 0,
+   "explanation": "It is the part of total float shared with following activities.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B6-T3-002",
+   "unit": "B6",
+   "part": "B",
+   "subject": "Construction Management",
+   "topic": "PERT",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "In PERT, the probability of completing a project in a time equal to the expected project duration is:",
+   "options": [
+    {
+     "id": "B6-T3-002_O1",
+     "text": "84%"
+    },
+    {
+     "id": "B6-T3-002_O2",
+     "text": "50%"
+    },
+    {
+     "id": "B6-T3-002_O3",
+     "text": "100%"
+    },
+    {
+     "id": "B6-T3-002_O4",
+     "text": "16%"
+    }
+   ],
+   "answer": 1,
+   "explanation": "The project time is assumed normal; at T = Te, Z = 0, so the probability is 0.5.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B6-T3-003",
+   "unit": "B6",
+   "part": "B",
+   "subject": "Construction Management",
+   "topic": "PERT",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "In PERT, the probability of meeting a scheduled date Ts is found from the normal variate:",
+   "options": [
+    {
+     "id": "B6-T3-003_O1",
+     "text": "Z = Ts/Te"
+    },
+    {
+     "id": "B6-T3-003_O2",
+     "text": "Z = (Ts − Te)/σ"
+    },
+    {
+     "id": "B6-T3-003_O3",
+     "text": "Z = σ/(Ts − Te)"
+    },
+    {
+     "id": "B6-T3-003_O4",
+     "text": "Z = (Te − Ts) × σ"
+    }
+   ],
+   "answer": 1,
+   "explanation": "σ is the standard deviation of the critical path.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B6-T3-004",
+   "unit": "B6",
+   "part": "B",
+   "subject": "Construction Management",
+   "topic": "Network",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Fulkerson's rule is used for:",
+   "options": [
+    {
+     "id": "B6-T3-004_O1",
+     "text": "numbering events in a network"
+    },
+    {
+     "id": "B6-T3-004_O2",
+     "text": "resource levelling"
+    },
+    {
+     "id": "B6-T3-004_O3",
+     "text": "crashing activities"
+    },
+    {
+     "id": "B6-T3-004_O4",
+     "text": "calculating floats"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Numbers are assigned so that an arrow always goes from a lower to a higher event number.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B6-T3-005",
+   "unit": "B6",
+   "part": "B",
+   "subject": "Construction Management",
+   "topic": "Network",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A dangling activity in a network is:",
+   "options": [
+    {
+     "id": "B6-T3-005_O1",
+     "text": "a critical activity"
+    },
+    {
+     "id": "B6-T3-005_O2",
+     "text": "an activity forming a loop"
+    },
+    {
+     "id": "B6-T3-005_O3",
+     "text": "an activity that does not lead to any following event except the end, breaking the network logic"
+    },
+    {
+     "id": "B6-T3-005_O4",
+     "text": "a dummy activity"
+    }
+   ],
+   "answer": 2,
+   "explanation": "All activities except the last must have successors; dangling and looping are network errors.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B6-T3-006",
+   "unit": "B6",
+   "part": "B",
+   "subject": "Construction Management",
+   "topic": "Crashing",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "As project duration is shortened by crashing, indirect costs:",
+   "options": [
+    {
+     "id": "B6-T3-006_O1",
+     "text": "increase while direct costs decrease"
+    },
+    {
+     "id": "B6-T3-006_O2",
+     "text": "decrease while direct costs increase"
+    },
+    {
+     "id": "B6-T3-006_O3",
+     "text": "and direct costs both increase"
+    },
+    {
+     "id": "B6-T3-006_O4",
+     "text": "and direct costs both decrease"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Total cost is minimum at the optimum duration.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B6-T3-007",
+   "unit": "B6",
+   "part": "B",
+   "subject": "Construction Management",
+   "topic": "Equipment",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Which of the following is an operating cost (not an ownership cost) of construction equipment?",
+   "options": [
+    {
+     "id": "B6-T3-007_O1",
+     "text": "Insurance"
+    },
+    {
+     "id": "B6-T3-007_O2",
+     "text": "Fuel and lubricants"
+    },
+    {
+     "id": "B6-T3-007_O3",
+     "text": "Depreciation"
+    },
+    {
+     "id": "B6-T3-007_O4",
+     "text": "Interest on investment"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Ownership costs: depreciation, interest, taxes and insurance. Operating costs: fuel, operator, repairs, tyres.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B6-T3-008",
+   "unit": "B6",
+   "part": "B",
+   "subject": "Construction Management",
+   "topic": "Materials management",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The economic order quantity (EOQ) is given by:",
+   "options": [
+    {
+     "id": "B6-T3-008_O1",
+     "text": "√(2DS/H)"
+    },
+    {
+     "id": "B6-T3-008_O2",
+     "text": "√(2H/DS)"
+    },
+    {
+     "id": "B6-T3-008_O3",
+     "text": "2DS/H"
+    },
+    {
+     "id": "B6-T3-008_O4",
+     "text": "√(DS/2H)"
+    }
+   ],
+   "answer": 0,
+   "explanation": "D = annual demand, S = ordering cost per order, H = holding cost per unit per year.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B6-T3-009",
+   "unit": "B6",
+   "part": "B",
+   "subject": "Construction Management",
+   "topic": "Materials management",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "ABC analysis in inventory management classifies items on the basis of their:",
+   "options": [
+    {
+     "id": "B6-T3-009_O1",
+     "text": "alphabetical order"
+    },
+    {
+     "id": "B6-T3-009_O2",
+     "text": "weight"
+    },
+    {
+     "id": "B6-T3-009_O3",
+     "text": "date of purchase"
+    },
+    {
+     "id": "B6-T3-009_O4",
+     "text": "annual consumption value"
+    }
+   ],
+   "answer": 3,
+   "explanation": "A items: few items with high value (tight control); C items: many items with low value.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B6-T3-010",
+   "unit": "B6",
+   "part": "B",
+   "subject": "Construction Management",
+   "topic": "Materials management",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A record kept with each item in a store showing receipts, issues and balance is called a:",
+   "options": [
+    {
+     "id": "B6-T3-010_O1",
+     "text": "running bill"
+    },
+    {
+     "id": "B6-T3-010_O2",
+     "text": "measurement book"
+    },
+    {
+     "id": "B6-T3-010_O3",
+     "text": "muster roll"
+    },
+    {
+     "id": "B6-T3-010_O4",
+     "text": "bin card"
+    }
+   ],
+   "answer": 3,
+   "explanation": "The muster roll records attendance; the MB records measurements.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B6-T3-011",
+   "unit": "B6",
+   "part": "B",
+   "subject": "Construction Management",
+   "topic": "Quality",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The international standard for quality management systems is:",
+   "options": [
+    {
+     "id": "B6-T3-011_O1",
+     "text": "ISO 45001"
+    },
+    {
+     "id": "B6-T3-011_O2",
+     "text": "ISO 31000"
+    },
+    {
+     "id": "B6-T3-011_O3",
+     "text": "ISO 14001"
+    },
+    {
+     "id": "B6-T3-011_O4",
+     "text": "ISO 9001"
+    }
+   ],
+   "answer": 3,
+   "explanation": "ISO 14001: environmental management. ISO 45001: occupational health and safety. ISO 31000: risk management.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B6-T3-012",
+   "unit": "B6",
+   "part": "B",
+   "subject": "Construction Management",
+   "topic": "Quality",
+   "level": 2,
+   "format": "order",
+   "difficulty": "hard",
+   "question": "The Deming cycle for continuous improvement is:",
+   "options": [
+    {
+     "id": "B6-T3-012_O1",
+     "text": "Check → Plan → Do → Act"
+    },
+    {
+     "id": "B6-T3-012_O2",
+     "text": "Plan → Do → Check → Act"
+    },
+    {
+     "id": "B6-T3-012_O3",
+     "text": "Do → Plan → Act → Check"
+    },
+    {
+     "id": "B6-T3-012_O4",
+     "text": "Plan → Act → Do → Check"
+    }
+   ],
+   "answer": 1,
+   "explanation": "PDCA repeats in a cycle of improvement.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B6-T3-013",
+   "unit": "B6",
+   "part": "B",
+   "subject": "Construction Management",
+   "topic": "Quality",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A cause-and-effect (fishbone) diagram used in quality control was developed by:",
+   "options": [
+    {
+     "id": "B6-T3-013_O1",
+     "text": "Kaoru Ishikawa"
+    },
+    {
+     "id": "B6-T3-013_O2",
+     "text": "W. E. Deming"
+    },
+    {
+     "id": "B6-T3-013_O3",
+     "text": "Henry Gantt"
+    },
+    {
+     "id": "B6-T3-013_O4",
+     "text": "Vilfredo Pareto"
+    }
+   ],
+   "answer": 0,
+   "explanation": "The Pareto principle (80/20) underlies Pareto charts.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B6-T3-014",
+   "unit": "B6",
+   "part": "B",
+   "subject": "Construction Management",
+   "topic": "Safety",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Heinrich's accident pyramid suggests that for every major injury there are about:",
+   "options": [
+    {
+     "id": "B6-T3-014_O1",
+     "text": "10 minor injuries and 30 near misses"
+    },
+    {
+     "id": "B6-T3-014_O2",
+     "text": "100 minor injuries and 1000 near misses"
+    },
+    {
+     "id": "B6-T3-014_O3",
+     "text": "29 minor injuries and 300 no-injury incidents"
+    },
+    {
+     "id": "B6-T3-014_O4",
+     "text": "no warning incidents"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Ratio 1 : 29 : 300; reducing near misses reduces serious accidents.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B6-T3-015",
+   "unit": "B6",
+   "part": "B",
+   "subject": "Construction Management",
+   "topic": "Safety",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Trench excavations deeper than about ___ in soil generally require shoring or sloping of the sides for worker safety.",
+   "options": [
+    {
+     "id": "B6-T3-015_O1",
+     "text": "10 m"
+    },
+    {
+     "id": "B6-T3-015_O2",
+     "text": "1.5 m"
+    },
+    {
+     "id": "B6-T3-015_O3",
+     "text": "0.3 m"
+    },
+    {
+     "id": "B6-T3-015_O4",
+     "text": "5 m"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Collapse of unsupported trench walls is a major cause of construction fatalities.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B6-T3-016",
+   "unit": "B6",
+   "part": "B",
+   "subject": "Construction Management",
+   "topic": "Project management",
+   "level": 2,
+   "format": "order",
+   "difficulty": "hard",
+   "question": "The phases of a project life cycle in sequence are:",
+   "options": [
+    {
+     "id": "B6-T3-016_O1",
+     "text": "execution → planning → initiation → closure"
+    },
+    {
+     "id": "B6-T3-016_O2",
+     "text": "planning → initiation → closure → execution"
+    },
+    {
+     "id": "B6-T3-016_O3",
+     "text": "initiation → planning → execution → monitoring and control → closure"
+    },
+    {
+     "id": "B6-T3-016_O4",
+     "text": "initiation → execution → planning → closure"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Monitoring and control runs alongside execution.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B6-T3-017",
+   "unit": "B6",
+   "part": "B",
+   "subject": "Construction Management",
+   "topic": "Project management",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The 'triple constraint' of project management refers to:",
+   "options": [
+    {
+     "id": "B6-T3-017_O1",
+     "text": "planning, organising and controlling"
+    },
+    {
+     "id": "B6-T3-017_O2",
+     "text": "scope, time and cost"
+    },
+    {
+     "id": "B6-T3-017_O3",
+     "text": "quality, safety and environment"
+    },
+    {
+     "id": "B6-T3-017_O4",
+     "text": "labour, material and equipment"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Changing one affects the others; quality sits at the centre.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B6-T3-018",
+   "unit": "B6",
+   "part": "B",
+   "subject": "Construction Management",
+   "topic": "Monitoring",
+   "level": 2,
+   "format": "statements",
+   "difficulty": "hard",
+   "question": "Consider the following statements:\nI. A cost performance index (CPI) greater than 1 indicates that the project is under budget.\nII. A schedule performance index (SPI) less than 1 indicates that the project is ahead of schedule.\nWhich of the statements given above is/are correct?",
+   "options": [
+    {
+     "id": "B6-T3-018_O1",
+     "text": "I only"
+    },
+    {
+     "id": "B6-T3-018_O2",
+     "text": "Both I and II"
+    },
+    {
+     "id": "B6-T3-018_O3",
+     "text": "Neither I nor II"
+    },
+    {
+     "id": "B6-T3-018_O4",
+     "text": "II only"
+    }
+   ],
+   "answer": 0,
+   "explanation": "SPI < 1 means behind schedule.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B1-T3-001",
+   "unit": "B1",
+   "part": "B",
+   "subject": "Structural Engineering",
+   "topic": "Mechanical properties",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The factor of safety in working stress design is defined as:",
+   "options": [
+    {
+     "id": "B1-T3-001_O1",
+     "text": "load / area"
+    },
+    {
+     "id": "B1-T3-001_O2",
+     "text": "ultimate (or yield) stress / working stress"
+    },
+    {
+     "id": "B1-T3-001_O3",
+     "text": "working stress / ultimate stress"
+    },
+    {
+     "id": "B1-T3-001_O4",
+     "text": "strain / stress"
+    }
+   ],
+   "answer": 1,
+   "explanation": "It provides a margin against uncertainties in loads, materials and analysis.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B1-T3-002",
+   "unit": "B1",
+   "part": "B",
+   "subject": "Structural Engineering",
+   "topic": "Mechanical properties",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The strain energy stored per unit volume of a material up to its elastic limit is called:",
+   "options": [
+    {
+     "id": "B1-T3-002_O1",
+     "text": "modulus of rigidity"
+    },
+    {
+     "id": "B1-T3-002_O2",
+     "text": "modulus of resilience"
+    },
+    {
+     "id": "B1-T3-002_O3",
+     "text": "proof resilience"
+    },
+    {
+     "id": "B1-T3-002_O4",
+     "text": "toughness"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Proof resilience is the total strain energy up to the elastic limit; toughness is energy up to fracture.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B1-T3-003",
+   "unit": "B1",
+   "part": "B",
+   "subject": "Structural Engineering",
+   "topic": "Mechanical properties",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A mild steel specimen failing in tension shows a cup-and-cone fracture, which indicates:",
+   "options": [
+    {
+     "id": "B1-T3-003_O1",
+     "text": "brittle failure"
+    },
+    {
+     "id": "B1-T3-003_O2",
+     "text": "fatigue failure"
+    },
+    {
+     "id": "B1-T3-003_O3",
+     "text": "ductile failure with shear at about 45°"
+    },
+    {
+     "id": "B1-T3-003_O4",
+     "text": "creep failure"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Brittle materials such as cast iron fail on a flat plane normal to the load.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B1-T3-004",
+   "unit": "B1",
+   "part": "B",
+   "subject": "Structural Engineering",
+   "topic": "Thin cylinders",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "For a thin cylindrical shell under internal pressure p, the hoop stress is:",
+   "options": [
+    {
+     "id": "B1-T3-004_O1",
+     "text": "pd/2t"
+    },
+    {
+     "id": "B1-T3-004_O2",
+     "text": "2pd/t"
+    },
+    {
+     "id": "B1-T3-004_O3",
+     "text": "pd/t"
+    },
+    {
+     "id": "B1-T3-004_O4",
+     "text": "pd/4t"
+    }
+   ],
+   "answer": 0,
+   "explanation": "The longitudinal stress is pd/4t, half the hoop stress, so failure tends to occur along the length.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B1-T3-005",
+   "unit": "B1",
+   "part": "B",
+   "subject": "Structural Engineering",
+   "topic": "Torsion",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The maximum shear stress in a solid circular shaft of diameter d under torque T is:",
+   "options": [
+    {
+     "id": "B1-T3-005_O1",
+     "text": "16T/πd⁴"
+    },
+    {
+     "id": "B1-T3-005_O2",
+     "text": "T/πd²"
+    },
+    {
+     "id": "B1-T3-005_O3",
+     "text": "16T/πd³"
+    },
+    {
+     "id": "B1-T3-005_O4",
+     "text": "32T/πd³"
+    }
+   ],
+   "answer": 2,
+   "explanation": "τ = T r / J with J = πd⁴/32.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B1-T3-006",
+   "unit": "B1",
+   "part": "B",
+   "subject": "Structural Engineering",
+   "topic": "Properties of sections",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The elastic section modulus of a solid circular section of diameter d is:",
+   "options": [
+    {
+     "id": "B1-T3-006_O1",
+     "text": "πd⁴/64"
+    },
+    {
+     "id": "B1-T3-006_O2",
+     "text": "πd³/16"
+    },
+    {
+     "id": "B1-T3-006_O3",
+     "text": "πd²/4"
+    },
+    {
+     "id": "B1-T3-006_O4",
+     "text": "πd³/32"
+    }
+   ],
+   "answer": 3,
+   "explanation": "Z = I/(d/2) = (πd⁴/64)/(d/2).",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B1-T3-007",
+   "unit": "B1",
+   "part": "B",
+   "subject": "Structural Engineering",
+   "topic": "Bending",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "In simple bending theory, the neutral axis of a beam of homogeneous material passes through the:",
+   "options": [
+    {
+     "id": "B1-T3-007_O1",
+     "text": "shear centre in all cases"
+    },
+    {
+     "id": "B1-T3-007_O2",
+     "text": "bottom fibre"
+    },
+    {
+     "id": "B1-T3-007_O3",
+     "text": "centroid of the cross-section"
+    },
+    {
+     "id": "B1-T3-007_O4",
+     "text": "top fibre"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Zero net axial force puts the neutral axis at the centroid in elastic bending.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B1-T3-008",
+   "unit": "B1",
+   "part": "B",
+   "subject": "Structural Engineering",
+   "topic": "SFD and BMD",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "For a simply supported beam with a uniformly distributed load, the shapes of the SFD and BMD are respectively:",
+   "options": [
+    {
+     "id": "B1-T3-008_O1",
+     "text": "constant and linear"
+    },
+    {
+     "id": "B1-T3-008_O2",
+     "text": "linear and parabolic"
+    },
+    {
+     "id": "B1-T3-008_O3",
+     "text": "rectangular and triangular"
+    },
+    {
+     "id": "B1-T3-008_O4",
+     "text": "parabolic and cubic"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Under UDL, shear varies linearly and moment parabolically. Under point loads the SFD is stepped and the BMD linear.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B1-T3-009",
+   "unit": "B1",
+   "part": "B",
+   "subject": "Structural Engineering",
+   "topic": "Trusses",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The method of sections (Ritter's method) for truss analysis is most useful when:",
+   "options": [
+    {
+     "id": "B1-T3-009_O1",
+     "text": "forces in only a few members in the middle of the truss are required"
+    },
+    {
+     "id": "B1-T3-009_O2",
+     "text": "all member forces are needed"
+    },
+    {
+     "id": "B1-T3-009_O3",
+     "text": "the truss is indeterminate"
+    },
+    {
+     "id": "B1-T3-009_O4",
+     "text": "the truss is a space truss"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Cutting through at most three unknown members gives their forces directly by moments.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B1-T3-010",
+   "unit": "B1",
+   "part": "B",
+   "subject": "Structural Engineering",
+   "topic": "Determinacy",
+   "level": 2,
+   "format": "statements",
+   "difficulty": "hard",
+   "question": "Consider the following statements:\nI. A simply supported beam and a cantilever are both statically determinate.\nII. A propped cantilever is statically determinate.\nWhich of the statements given above is/are correct?",
+   "options": [
+    {
+     "id": "B1-T3-010_O1",
+     "text": "Both I and II"
+    },
+    {
+     "id": "B1-T3-010_O2",
+     "text": "I only"
+    },
+    {
+     "id": "B1-T3-010_O3",
+     "text": "Neither I nor II"
+    },
+    {
+     "id": "B1-T3-010_O4",
+     "text": "II only"
+    }
+   ],
+   "answer": 1,
+   "explanation": "A propped cantilever has 4 reactions (3 at the fixed end + 1 prop) with 3 equations: indeterminate to degree 1.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B2-T3-001",
+   "unit": "B2",
+   "part": "B",
+   "subject": "Engineering Survey",
+   "topic": "Levelling",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Levelling carried out to establish the reduced level of a temporary benchmark far away, without intermediate sights, is called:",
+   "options": [
+    {
+     "id": "B2-T3-001_O1",
+     "text": "fly levelling"
+    },
+    {
+     "id": "B2-T3-001_O2",
+     "text": "profile levelling"
+    },
+    {
+     "id": "B2-T3-001_O3",
+     "text": "reciprocal levelling"
+    },
+    {
+     "id": "B2-T3-001_O4",
+     "text": "check levelling"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Profile levelling gives a longitudinal section; check levelling verifies earlier work.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B2-T3-002",
+   "unit": "B2",
+   "part": "B",
+   "subject": "Engineering Survey",
+   "topic": "Levelling",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The sensitivity of a level tube is expressed as the:",
+   "options": [
+    {
+     "id": "B2-T3-002_O1",
+     "text": "focal length of the telescope"
+    },
+    {
+     "id": "B2-T3-002_O2",
+     "text": "angle subtended at the centre of curvature by one division of the bubble"
+    },
+    {
+     "id": "B2-T3-002_O3",
+     "text": "number of graduations"
+    },
+    {
+     "id": "B2-T3-002_O4",
+     "text": "length of the bubble"
+    }
+   ],
+   "answer": 1,
+   "explanation": "A larger radius of curvature gives a more sensitive tube.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B2-T3-003",
+   "unit": "B2",
+   "part": "B",
+   "subject": "Engineering Survey",
+   "topic": "Levelling",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The effect of earth's curvature on a staff reading is to make the observed reading:",
+   "options": [
+    {
+     "id": "B2-T3-003_O1",
+     "text": "unchanged"
+    },
+    {
+     "id": "B2-T3-003_O2",
+     "text": "zero"
+    },
+    {
+     "id": "B2-T3-003_O3",
+     "text": "smaller than the true reading"
+    },
+    {
+     "id": "B2-T3-003_O4",
+     "text": "greater than the true reading, so the correction is negative"
+    }
+   ],
+   "answer": 3,
+   "explanation": "Curvature correction = −0.0785d²; refraction partly offsets it.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B2-T3-004",
+   "unit": "B2",
+   "part": "B",
+   "subject": "Engineering Survey",
+   "topic": "Plane table",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Orientation of a plane table by back-sighting is:",
+   "options": [
+    {
+     "id": "B2-T3-004_O1",
+     "text": "less accurate than compass orientation"
+    },
+    {
+     "id": "B2-T3-004_O2",
+     "text": "not possible in practice"
+    },
+    {
+     "id": "B2-T3-004_O3",
+     "text": "used only for radiation"
+    },
+    {
+     "id": "B2-T3-004_O4",
+     "text": "more accurate than orientation by trough compass"
+    }
+   ],
+   "answer": 3,
+   "explanation": "Compass orientation is affected by local attraction.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B2-T3-005",
+   "unit": "B2",
+   "part": "B",
+   "subject": "Engineering Survey",
+   "topic": "Chain survey",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Chain surveying is most suitable for:",
+   "options": [
+    {
+     "id": "B2-T3-005_O1",
+     "text": "small, fairly level and open areas with simple details"
+    },
+    {
+     "id": "B2-T3-005_O2",
+     "text": "underwater surveys"
+    },
+    {
+     "id": "B2-T3-005_O3",
+     "text": "long narrow tunnels"
+    },
+    {
+     "id": "B2-T3-005_O4",
+     "text": "large hilly areas with dense forest"
+    }
+   ],
+   "answer": 0,
+   "explanation": "It needs clear lines of sight and level ground.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B2-T3-006",
+   "unit": "B2",
+   "part": "B",
+   "subject": "Engineering Survey",
+   "topic": "Chain survey",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A line joining two points on main survey lines, used to check the accuracy of the framework, is called a:",
+   "options": [
+    {
+     "id": "B2-T3-006_O1",
+     "text": "check (proof) line"
+    },
+    {
+     "id": "B2-T3-006_O2",
+     "text": "offset"
+    },
+    {
+     "id": "B2-T3-006_O3",
+     "text": "ranging line"
+    },
+    {
+     "id": "B2-T3-006_O4",
+     "text": "base line"
+    }
+   ],
+   "answer": 0,
+   "explanation": "The base line is the longest and most important line of the framework.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B2-T3-007",
+   "unit": "B2",
+   "part": "B",
+   "subject": "Engineering Survey",
+   "topic": "EDM",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Electronic distance measurement (EDM) instruments measure distance using:",
+   "options": [
+    {
+     "id": "B2-T3-007_O1",
+     "text": "stadia hairs"
+    },
+    {
+     "id": "B2-T3-007_O2",
+     "text": "steel tapes"
+    },
+    {
+     "id": "B2-T3-007_O3",
+     "text": "electromagnetic waves (infrared, visible light or microwaves)"
+    },
+    {
+     "id": "B2-T3-007_O4",
+     "text": "sound waves"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Distance is found from phase difference or travel time of the modulated wave.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B2-T3-008",
+   "unit": "B2",
+   "part": "B",
+   "subject": "Engineering Survey",
+   "topic": "Benchmarks",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A benchmark of known elevation established by a national survey agency is a:",
+   "options": [
+    {
+     "id": "B2-T3-008_O1",
+     "text": "arbitrary benchmark"
+    },
+    {
+     "id": "B2-T3-008_O2",
+     "text": "permanent (GTS) benchmark"
+    },
+    {
+     "id": "B2-T3-008_O3",
+     "text": "temporary benchmark"
+    },
+    {
+     "id": "B2-T3-008_O4",
+     "text": "change point"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Temporary benchmarks are set at the end of a day's work; arbitrary benchmarks are assumed levels.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B2-T3-009",
+   "unit": "B2",
+   "part": "B",
+   "subject": "Engineering Survey",
+   "topic": "Theodolite",
+   "level": 2,
+   "format": "statements",
+   "difficulty": "hard",
+   "question": "Consider the following statements:\nI. Measuring a horizontal angle by repetition reduces errors due to graduation and reading.\nII. Swinging the telescope in the vertical plane through 180° about the horizontal axis is called transiting.\nWhich of the statements given above is/are correct?",
+   "options": [
+    {
+     "id": "B2-T3-009_O1",
+     "text": "Neither I nor II"
+    },
+    {
+     "id": "B2-T3-009_O2",
+     "text": "Both I and II"
+    },
+    {
+     "id": "B2-T3-009_O3",
+     "text": "I only"
+    },
+    {
+     "id": "B2-T3-009_O4",
+     "text": "II only"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Repetition averages readings; transiting (plunging) changes face.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B5-T3-001",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Permeability",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Among the following soils, the coefficient of permeability is highest for:",
+   "options": [
+    {
+     "id": "B5-T3-001_O1",
+     "text": "silty clay"
+    },
+    {
+     "id": "B5-T3-001_O2",
+     "text": "silt"
+    },
+    {
+     "id": "B5-T3-001_O3",
+     "text": "gravel"
+    },
+    {
+     "id": "B5-T3-001_O4",
+     "text": "clay"
+    }
+   ],
+   "answer": 2,
+   "explanation": "k is proportional to the square of grain size: gravel > sand > silt > clay.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B5-T3-002",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Capillarity",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The height of capillary rise in soil is greatest in:",
+   "options": [
+    {
+     "id": "B5-T3-002_O1",
+     "text": "clay"
+    },
+    {
+     "id": "B5-T3-002_O2",
+     "text": "coarse sand"
+    },
+    {
+     "id": "B5-T3-002_O3",
+     "text": "gravel"
+    },
+    {
+     "id": "B5-T3-002_O4",
+     "text": "medium sand"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Capillary rise is inversely proportional to pore size.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B5-T3-003",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Grain size",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Hydrometer (sedimentation) analysis of soil is based on:",
+   "options": [
+    {
+     "id": "B5-T3-003_O1",
+     "text": "Coulomb's law"
+    },
+    {
+     "id": "B5-T3-003_O2",
+     "text": "Stokes' law"
+    },
+    {
+     "id": "B5-T3-003_O3",
+     "text": "Terzaghi's theory"
+    },
+    {
+     "id": "B5-T3-003_O4",
+     "text": "Darcy's law"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Velocity of settling ∝ D², valid for particles roughly 0.2 mm to 0.0002 mm.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B5-T3-004",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Settlement",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The total settlement of a foundation on saturated clay consists of:",
+   "options": [
+    {
+     "id": "B5-T3-004_O1",
+     "text": "immediate (elastic), primary consolidation and secondary compression"
+    },
+    {
+     "id": "B5-T3-004_O2",
+     "text": "only immediate settlement"
+    },
+    {
+     "id": "B5-T3-004_O3",
+     "text": "only creep"
+    },
+    {
+     "id": "B5-T3-004_O4",
+     "text": "heave and swell only"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Secondary compression (creep) continues after excess pore pressure has dissipated.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B5-T3-005",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Slope stability",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "For an infinite slope in dry cohesionless soil, the factor of safety is:",
+   "options": [
+    {
+     "id": "B5-T3-005_O1",
+     "text": "tan β / tan φ"
+    },
+    {
+     "id": "B5-T3-005_O2",
+     "text": "tan φ / tan β"
+    },
+    {
+     "id": "B5-T3-005_O3",
+     "text": "c / γH"
+    },
+    {
+     "id": "B5-T3-005_O4",
+     "text": "sin φ / sin β"
+    }
+   ],
+   "answer": 1,
+   "explanation": "FS is independent of depth; the slope is stable while β < φ.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B5-T3-006",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Slope stability",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Bishop's simplified method is used for:",
+   "options": [
+    {
+     "id": "B5-T3-006_O1",
+     "text": "consolidation settlement"
+    },
+    {
+     "id": "B5-T3-006_O2",
+     "text": "slope stability analysis using circular slip surfaces"
+    },
+    {
+     "id": "B5-T3-006_O3",
+     "text": "bearing capacity of piles"
+    },
+    {
+     "id": "B5-T3-006_O4",
+     "text": "permeability tests"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Swedish (Fellenius) and Bishop's methods use slices on a circular slip surface.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B5-T3-007",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Bearing capacity",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The net safe bearing capacity of a soil is obtained by:",
+   "options": [
+    {
+     "id": "B5-T3-007_O1",
+     "text": "multiplying the ultimate bearing capacity by the factor of safety"
+    },
+    {
+     "id": "B5-T3-007_O2",
+     "text": "adding the overburden pressure"
+    },
+    {
+     "id": "B5-T3-007_O3",
+     "text": "taking the SPT N value directly"
+    },
+    {
+     "id": "B5-T3-007_O4",
+     "text": "dividing the net ultimate bearing capacity by a factor of safety"
+    }
+   ],
+   "answer": 3,
+   "explanation": "A factor of safety of 2.5–3 is commonly used.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B5-T3-008",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Rock mechanics",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "In the RMR classification, a rock mass rating of 81–100 indicates:",
+   "options": [
+    {
+     "id": "B5-T3-008_O1",
+     "text": "Class III, fair rock"
+    },
+    {
+     "id": "B5-T3-008_O2",
+     "text": "Class IV, poor rock"
+    },
+    {
+     "id": "B5-T3-008_O3",
+     "text": "Class I, very good rock"
+    },
+    {
+     "id": "B5-T3-008_O4",
+     "text": "Class V, very poor rock"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Classes: I 81–100, II 61–80, III 41–60, IV 21–40, V < 20.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B5-T3-009",
+   "unit": "B5",
+   "part": "B",
+   "subject": "Geotechnical Engineering",
+   "topic": "Soil behaviour",
+   "level": 2,
+   "format": "statements",
+   "difficulty": "hard",
+   "question": "Consider the following statements:\nI. Loose saturated sand under undrained cyclic loading tends to develop positive excess pore pressure.\nII. Dense sand tends to dilate when sheared.\nWhich of the statements given above is/are correct?",
+   "options": [
+    {
+     "id": "B5-T3-009_O1",
+     "text": "Both I and II"
+    },
+    {
+     "id": "B5-T3-009_O2",
+     "text": "Neither I nor II"
+    },
+    {
+     "id": "B5-T3-009_O3",
+     "text": "I only"
+    },
+    {
+     "id": "B5-T3-009_O4",
+     "text": "II only"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Loose sand contracts (pore pressure rises, possibly liquefaction); dense sand dilates.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B7-T3-001",
+   "unit": "B7",
+   "part": "B",
+   "subject": "Estimating, Costing, Specification and Valuation",
+   "topic": "Contract items",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A provisional sum in a bill of quantities is:",
+   "options": [
+    {
+     "id": "B7-T3-001_O1",
+     "text": "the final account"
+    },
+    {
+     "id": "B7-T3-001_O2",
+     "text": "the retention money"
+    },
+    {
+     "id": "B7-T3-001_O3",
+     "text": "an amount included for work or supply that cannot be fully defined at the time of tender"
+    },
+    {
+     "id": "B7-T3-001_O4",
+     "text": "the contractor's profit"
+    }
+   ],
+   "answer": 2,
+   "explanation": "A prime cost (PC) sum covers specified supply by nominated suppliers.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B7-T3-002",
+   "unit": "B7",
+   "part": "B",
+   "subject": "Estimating, Costing, Specification and Valuation",
+   "topic": "Areas",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The carpet area of a building is:",
+   "options": [
+    {
+     "id": "B7-T3-002_O1",
+     "text": "the area including all walls"
+    },
+    {
+     "id": "B7-T3-002_O2",
+     "text": "the area of the roof"
+    },
+    {
+     "id": "B7-T3-002_O3",
+     "text": "the plot area"
+    },
+    {
+     "id": "B7-T3-002_O4",
+     "text": "the usable floor area excluding walls, columns, stairs, lifts and service areas"
+    }
+   ],
+   "answer": 3,
+   "explanation": "Plinth (built-up) area includes walls; carpet area is the net usable area.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B7-T3-003",
+   "unit": "B7",
+   "part": "B",
+   "subject": "Estimating, Costing, Specification and Valuation",
+   "topic": "Areas",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The plinth area of a building is the:",
+   "options": [
+    {
+     "id": "B7-T3-003_O1",
+     "text": "net usable area only"
+    },
+    {
+     "id": "B7-T3-003_O2",
+     "text": "area of the plot"
+    },
+    {
+     "id": "B7-T3-003_O3",
+     "text": "covered built-up area measured at floor level of any storey, including walls"
+    },
+    {
+     "id": "B7-T3-003_O4",
+     "text": "area of the foundation trench"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Used for plinth area estimates and bylaw checks.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B7-T3-004",
+   "unit": "B7",
+   "part": "B",
+   "subject": "Estimating, Costing, Specification and Valuation",
+   "topic": "Specifications",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "A specification that states the required result (e.g. strength, permeability) and leaves the method to the contractor is a:",
+   "options": [
+    {
+     "id": "B7-T3-004_O1",
+     "text": "prescriptive (method) specification"
+    },
+    {
+     "id": "B7-T3-004_O2",
+     "text": "brief specification"
+    },
+    {
+     "id": "B7-T3-004_O3",
+     "text": "performance specification"
+    },
+    {
+     "id": "B7-T3-004_O4",
+     "text": "general specification"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Prescriptive specifications define materials and methods.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B7-T3-005",
+   "unit": "B7",
+   "part": "B",
+   "subject": "Estimating, Costing, Specification and Valuation",
+   "topic": "Valuation",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Easement rights (e.g. right of way across a property) generally:",
+   "options": [
+    {
+     "id": "B7-T3-005_O1",
+     "text": "have no effect on value"
+    },
+    {
+     "id": "B7-T3-005_O2",
+     "text": "affect the market value of the property"
+    },
+    {
+     "id": "B7-T3-005_O3",
+     "text": "are part of the building cost"
+    },
+    {
+     "id": "B7-T3-005_O4",
+     "text": "only affect rental income"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Restrictions or rights over land change its utility and value.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B7-T3-006",
+   "unit": "B7",
+   "part": "B",
+   "subject": "Estimating, Costing, Specification and Valuation",
+   "topic": "Estimating",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Work paid on the basis of actual labour, material and plant used, for small unforeseen jobs, is called:",
+   "options": [
+    {
+     "id": "B7-T3-006_O1",
+     "text": "provisional sum"
+    },
+    {
+     "id": "B7-T3-006_O2",
+     "text": "lump sum work"
+    },
+    {
+     "id": "B7-T3-006_O3",
+     "text": "day work"
+    },
+    {
+     "id": "B7-T3-006_O4",
+     "text": "piece work"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Day work rates are usually included in the contract.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B7-T3-007",
+   "unit": "B7",
+   "part": "B",
+   "subject": "Estimating, Costing, Specification and Valuation",
+   "topic": "Estimating",
+   "level": 2,
+   "format": "statements",
+   "difficulty": "hard",
+   "question": "Consider the following statements:\nI. Contingency in an estimate is provided for unforeseen expenses.\nII. Work-charged establishment refers to staff employed for the actual execution of a specific work.\nWhich of the statements given above is/are correct?",
+   "options": [
+    {
+     "id": "B7-T3-007_O1",
+     "text": "Both I and II"
+    },
+    {
+     "id": "B7-T3-007_O2",
+     "text": "I only"
+    },
+    {
+     "id": "B7-T3-007_O3",
+     "text": "Neither I nor II"
+    },
+    {
+     "id": "B7-T3-007_O4",
+     "text": "II only"
+    }
+   ],
+   "answer": 0,
+   "explanation": "Both items are typical additions to the cost of works in a detailed estimate.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B9-T3-001",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Interest",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The capitalised cost of a project with initial cost P and uniform annual maintenance A forever, at interest i, is:",
+   "options": [
+    {
+     "id": "B9-T3-001_O1",
+     "text": "P × A × i"
+    },
+    {
+     "id": "B9-T3-001_O2",
+     "text": "(P + A)/i"
+    },
+    {
+     "id": "B9-T3-001_O3",
+     "text": "P + A × i"
+    },
+    {
+     "id": "B9-T3-001_O4",
+     "text": "P + A/i"
+    }
+   ],
+   "answer": 3,
+   "explanation": "Present worth of a perpetuity = A/i.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B9-T3-002",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Evaluation",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "The minimum attractive rate of return (MARR) is:",
+   "options": [
+    {
+     "id": "B9-T3-002_O1",
+     "text": "the inflation rate"
+    },
+    {
+     "id": "B9-T3-002_O2",
+     "text": "the maximum loan interest"
+    },
+    {
+     "id": "B9-T3-002_O3",
+     "text": "always zero for public projects"
+    },
+    {
+     "id": "B9-T3-002_O4",
+     "text": "the lowest rate of return an investor will accept, used as the discount rate"
+    }
+   ],
+   "answer": 3,
+   "explanation": "Projects with IRR ≥ MARR are acceptable.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B9-T3-003",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Evaluation",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "Benefits such as improved safety or environmental quality that are difficult to express in money are called:",
+   "options": [
+    {
+     "id": "B9-T3-003_O1",
+     "text": "direct benefits"
+    },
+    {
+     "id": "B9-T3-003_O2",
+     "text": "sunk benefits"
+    },
+    {
+     "id": "B9-T3-003_O3",
+     "text": "intangible benefits"
+    },
+    {
+     "id": "B9-T3-003_O4",
+     "text": "financial benefits"
+    }
+   ],
+   "answer": 2,
+   "explanation": "They are often listed separately or assessed by cost-effectiveness.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B9-T3-004",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Depreciation",
+   "level": 1,
+   "format": "mcq",
+   "difficulty": "medium",
+   "question": "In the sum-of-years'-digits method for an asset with a 5-year life, the depreciation fraction for the first year is:",
+   "options": [
+    {
+     "id": "B9-T3-004_O1",
+     "text": "1/5"
+    },
+    {
+     "id": "B9-T3-004_O2",
+     "text": "1/15"
+    },
+    {
+     "id": "B9-T3-004_O3",
+     "text": "5/15"
+    },
+    {
+     "id": "B9-T3-004_O4",
+     "text": "5/10"
+    }
+   ],
+   "answer": 2,
+   "explanation": "Sum of digits = 1+2+3+4+5 = 15; the first year uses 5/15 of the depreciable amount.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  },
+  {
+   "id": "B9-T3-005",
+   "unit": "B9",
+   "part": "B",
+   "subject": "Engineering Economics",
+   "topic": "Evaluation",
+   "level": 2,
+   "format": "statements",
+   "difficulty": "hard",
+   "question": "Consider the following statements:\nI. A positive NPV at the MARR indicates that the IRR is greater than the MARR.\nII. Payback period accounts for cash flows occurring after the payback period.\nWhich of the statements given above is/are correct?",
+   "options": [
+    {
+     "id": "B9-T3-005_O1",
+     "text": "Neither I nor II"
+    },
+    {
+     "id": "B9-T3-005_O2",
+     "text": "I only"
+    },
+    {
+     "id": "B9-T3-005_O3",
+     "text": "Both I and II"
+    },
+    {
+     "id": "B9-T3-005_O4",
+     "text": "II only"
+    }
+   ],
+   "answer": 1,
+   "explanation": "Payback ignores cash flows after payback.",
+   "source": "Authored in NEC/PSC exam style; references: IS 456:2000, IS 13920, IS 383, IS 516, IS SP 46, NBC, PPA 2063, Civil Code 2074, Nepali acts, standard texts",
+   "status": "generated"
+  }
+ ]
+}
